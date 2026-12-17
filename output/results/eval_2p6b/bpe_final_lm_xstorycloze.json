@@ -1,0 +1,169 @@
+{
+  "label": "bpe_final_lm_xstorycloze",
+  "tasks": [
+    "xstorycloze"
+  ],
+  "checkpoint": "checkpoints/pretrain_mix52b_bpe128k/final.pt",
+  "system": "bpe",
+  "tokenizer_checkpoint": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/tokenizers/bpe_128k.json",
+  "num_fewshot": 8,
+  "results": {
+    "xstorycloze_ar": {
+      "name": "xstorycloze_ar",
+      "alias": "xstorycloze_ar",
+      "sample_len": 1000,
+      "acc,none": 0.51,
+      "acc_stderr,none": 0.015816135752773183
+    },
+    "xstorycloze_en": {
+      "name": "xstorycloze_en",
+      "alias": "xstorycloze_en",
+      "sample_len": 1000,
+      "acc,none": 0.572,
+      "acc_stderr,none": 0.015654426245029267
+    },
+    "xstorycloze_es": {
+      "name": "xstorycloze_es",
+      "alias": "xstorycloze_es",
+      "sample_len": 1000,
+      "acc,none": 0.554,
+      "acc_stderr,none": 0.01572677116675039
+    },
+    "xstorycloze_eu": {
+      "name": "xstorycloze_eu",
+      "alias": "xstorycloze_eu",
+      "sample_len": 1000,
+      "acc,none": 0.556,
+      "acc_stderr,none": 0.015719768163402127
+    },
+    "xstorycloze_hi": {
+      "name": "xstorycloze_hi",
+      "alias": "xstorycloze_hi",
+      "sample_len": 1000,
+      "acc,none": 0.476,
+      "acc_stderr,none": 0.01580106558665186
+    },
+    "xstorycloze_id": {
+      "name": "xstorycloze_id",
+      "alias": "xstorycloze_id",
+      "sample_len": 1000,
+      "acc,none": 0.539,
+      "acc_stderr,none": 0.015771104201283047
+    },
+    "xstorycloze_my": {
+      "name": "xstorycloze_my",
+      "alias": "xstorycloze_my",
+      "sample_len": 1000,
+      "acc,none": 0.469,
+      "acc_stderr,none": 0.015788865959538965
+    },
+    "xstorycloze_ru": {
+      "name": "xstorycloze_ru",
+      "alias": "xstorycloze_ru",
+      "sample_len": 1000,
+      "acc,none": 0.536,
+      "acc_stderr,none": 0.015778243024904673
+    },
+    "xstorycloze_sw": {
+      "name": "xstorycloze_sw",
+      "alias": "xstorycloze_sw",
+      "sample_len": 1000,
+      "acc,none": 0.557,
+      "acc_stderr,none": 0.015716169953204184
+    },
+    "xstorycloze_te": {
+      "name": "xstorycloze_te",
+      "alias": "xstorycloze_te",
+      "sample_len": 1000,
+      "acc,none": 0.515,
+      "acc_stderr,none": 0.01581217964181488
+    },
+    "xstorycloze_zh": {
+      "name": "xstorycloze_zh",
+      "alias": "xstorycloze_zh",
+      "sample_len": 1000,
+      "acc,none": 0.531,
+      "acc_stderr,none": 0.015788865959538965
+    },
+    "xstorycloze": {
+      "alias": "xstorycloze",
+      "name": "xstorycloze",
+      "sample_len": 11000,
+      "acc,none": 0.5286363636363637,
+      "acc_stderr,none": 0.0047522135839175314,
+      "sample_count": {
+        "acc,none": 11000
+      }
+    }
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-27T22:12:38+00:00",
+    "git": {
+      "commit": "5729250fe3786f16cd8055530e741ea28ffdc249",
+      "branch": "main",
+      "dirty": false,
+      "untracked": 127
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/pretrain_mix52b_bpe128k/final.pt",
+      "sha256": "1cf03e5695b7ab93a917c9d7250453f8b170ed45d5ecb9a932d8202f021905f9",
+      "size_bytes": 38321264363
+    },
+    "vocab_json": null,
+    "lineage": null,
+    "wandb": {
+      "run_id": "8bhbao2a",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/8bhbao2a",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "8029918",
+      "job_name": "bpe_final_lm_xstorycloze",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n915",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": null,
+      "benchmarks": [
+        "xstorycloze"
+      ],
+      "num_fewshot": 8,
+      "limit": 1000
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7935958/shard_data",
+        "schema_version": 1,
+        "spec_name": null,
+        "spec_hash": null,
+        "spec_role": null,
+        "git_commit": null,
+        "tokenizer_checkpoint_sha256": null,
+        "vocab_json_sha256": null,
+        "vocab_size": 128001,
+        "total_tokens": 51832488404,
+        "num_docs": 88172528,
+        "per_source": null
+      },
+      "spec_hash": null,
+      "git": {
+        "commit": "9699e6a8eb4d062ca64ff15998ba788db09c60e9",
+        "branch": "main",
+        "dirty": false,
+        "untracked": 127
+      },
+      "step": 49432,
+      "vocab_json": null
+    },
+    "lineage_notes": [
+      "model's training shards_meta not available: tokenizer/vocab not verified against the training data"
+    ]
+  }
+}

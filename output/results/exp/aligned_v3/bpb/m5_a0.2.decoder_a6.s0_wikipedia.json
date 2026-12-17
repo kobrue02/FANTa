@@ -1,0 +1,1314 @@
+{
+  "languages": {
+    "af": {
+      "nats": 1264636.15725708,
+      "bytes": 1425701,
+      "targets": 361846.0,
+      "bits_per_byte": 1.2797103408103556,
+      "in_vocab_nats": 657311.1784667969,
+      "oov_decision_nats": 68958.9182434082,
+      "oov_byte_nats": 538366.060546875,
+      "oov_span_bytes": 516177.0,
+      "oov_targets": 66161.0
+    },
+    "als": {
+      "nats": 1225633.8330078125,
+      "bytes": 1227799,
+      "targets": 284887.0,
+      "bits_per_byte": 1.4401509146253606,
+      "in_vocab_nats": 593992.05078125,
+      "oov_decision_nats": 70096.6767578125,
+      "oov_byte_nats": 561545.10546875,
+      "oov_span_bytes": 570991.0,
+      "oov_targets": 72140.0
+    },
+    "am": {
+      "nats": 625627.6796875,
+      "bytes": 760497,
+      "targets": 113145.0,
+      "bits_per_byte": 1.1868422241350396,
+      "in_vocab_nats": 181084.794921875,
+      "oov_decision_nats": 30833.400390625,
+      "oov_byte_nats": 413709.484375,
+      "oov_span_bytes": 470909.0,
+      "oov_targets": 46155.0
+    },
+    "ar": {
+      "nats": 1461038.2260742188,
+      "bytes": 1850680,
+      "targets": 347611.0,
+      "bits_per_byte": 1.1389503335565756,
+      "in_vocab_nats": 668158.765625,
+      "oov_decision_nats": 91309.79248046875,
+      "oov_byte_nats": 701569.66796875,
+      "oov_span_bytes": 864303.0,
+      "oov_targets": 91514.0
+    },
+    "as": {
+      "nats": 871969.859375,
+      "bytes": 1700819,
+      "targets": 181292.0,
+      "bits_per_byte": 0.7396357824818275,
+      "in_vocab_nats": 306878.9609375,
+      "oov_decision_nats": 50817.03125,
+      "oov_byte_nats": 514273.8671875,
+      "oov_span_bytes": 961886.0,
+      "oov_targets": 65390.0
+    },
+    "az": {
+      "nats": 1305632.7410507202,
+      "bytes": 1409318,
+      "targets": 360773.0,
+      "bits_per_byte": 1.3365541919823192,
+      "in_vocab_nats": 596716.4506225586,
+      "oov_decision_nats": 76901.49568939209,
+      "oov_byte_nats": 632014.7947387695,
+      "oov_span_bytes": 702451.0,
+      "oov_targets": 88395.0
+    },
+    "azb": {
+      "nats": 254274.3779296875,
+      "bytes": 453105,
+      "targets": 75416.0,
+      "bits_per_byte": 0.8096145133341858,
+      "in_vocab_nats": 97642.27734375,
+      "oov_decision_nats": 15384.5126953125,
+      "oov_byte_nats": 141247.587890625,
+      "oov_span_bytes": 182131.0,
+      "oov_targets": 17828.0
+    },
+    "ba": {
+      "nats": 885247.4189453125,
+      "bytes": 1383301,
+      "targets": 221026.0,
+      "bits_per_byte": 0.9232568047533811,
+      "in_vocab_nats": 381933.62890625,
+      "oov_decision_nats": 55655.3759765625,
+      "oov_byte_nats": 447658.4140625,
+      "oov_span_bytes": 683973.0,
+      "oov_targets": 63860.0
+    },
+    "be": {
+      "nats": 513490.4306640625,
+      "bytes": 827360,
+      "targets": 124569.0,
+      "bits_per_byte": 0.8953902749262487,
+      "in_vocab_nats": 164737.22265625,
+      "oov_decision_nats": 28204.6142578125,
+      "oov_byte_nats": 320548.59375,
+      "oov_span_bytes": 481357.0,
+      "oov_targets": 45251.0
+    },
+    "bg": {
+      "nats": 1168010.7170410156,
+      "bytes": 1979359,
+      "targets": 299890.0,
+      "bits_per_byte": 0.8513277627657415,
+      "in_vocab_nats": 497759.72265625,
+      "oov_decision_nats": 64750.142822265625,
+      "oov_byte_nats": 605500.8515625,
+      "oov_span_bytes": 959656.0,
+      "oov_targets": 81784.0
+    },
+    "bn": {
+      "nats": 911086.146484375,
+      "bytes": 1840951,
+      "targets": 191547.0,
+      "bits_per_byte": 0.7139893812250535,
+      "in_vocab_nats": 333879.2734375,
+      "oov_decision_nats": 53733.404296875,
+      "oov_byte_nats": 523473.46875,
+      "oov_span_bytes": 1059479.0,
+      "oov_targets": 69759.0
+    },
+    "bo": {
+      "nats": 324133.39099121094,
+      "bytes": 707214,
+      "targets": 69951.0,
+      "bits_per_byte": 0.6612222548896706,
+      "in_vocab_nats": 137812.6923828125,
+      "oov_decision_nats": 17510.068725585938,
+      "oov_byte_nats": 168810.6298828125,
+      "oov_span_bytes": 309156.0,
+      "oov_targets": 19836.0
+    },
+    "br": {
+      "nats": 1134810.9287109375,
+      "bytes": 979841,
+      "targets": 253618.0,
+      "bits_per_byte": 1.6708691504007982,
+      "in_vocab_nats": 589959.4765625,
+      "oov_decision_nats": 62099.1044921875,
+      "oov_byte_nats": 482752.34765625,
+      "oov_span_bytes": 414920.0,
+      "oov_targets": 56199.0
+    },
+    "bs": {
+      "nats": 1274400.9411621094,
+      "bytes": 1235996,
+      "targets": 333562.0,
+      "bits_per_byte": 1.4875225469328404,
+      "in_vocab_nats": 677348.669921875,
+      "oov_decision_nats": 71362.61401367188,
+      "oov_byte_nats": 525689.6572265625,
+      "oov_span_bytes": 511716.0,
+      "oov_targets": 67599.0
+    },
+    "ca": {
+      "nats": 1494729.6052246094,
+      "bytes": 1523871,
+      "targets": 364840.0,
+      "bits_per_byte": 1.415105995801129,
+      "in_vocab_nats": 809606.8759765625,
+      "oov_decision_nats": 85904.02416992188,
+      "oov_byte_nats": 599218.705078125,
+      "oov_span_bytes": 625852.0,
+      "oov_targets": 78291.0
+    },
+    "ce": {
+      "nats": 491756.0359802246,
+      "bytes": 576574,
+      "targets": 99271.0,
+      "bits_per_byte": 1.2304647702391796,
+      "in_vocab_nats": 193301.13525390625,
+      "oov_decision_nats": 25922.67709350586,
+      "oov_byte_nats": 272532.2236328125,
+      "oov_span_bytes": 297082.0,
+      "oov_targets": 28276.0
+    },
+    "ceb": {
+      "nats": 202135.97607421875,
+      "bytes": 327714,
+      "targets": 73142.0,
+      "bits_per_byte": 0.8898630216210646,
+      "in_vocab_nats": 100708.2421875,
+      "oov_decision_nats": 11688.34423828125,
+      "oov_byte_nats": 89739.3896484375,
+      "oov_span_bytes": 94023.0,
+      "oov_targets": 11902.0
+    },
+    "ckb": {
+      "nats": 752176.7253417969,
+      "bytes": 1080838,
+      "targets": 169498.0,
+      "bits_per_byte": 1.004000258616657,
+      "in_vocab_nats": 299300.474609375,
+      "oov_decision_nats": 44420.324951171875,
+      "oov_byte_nats": 408455.92578125,
+      "oov_span_bytes": 578967.0,
+      "oov_targets": 53909.0
+    },
+    "cs": {
+      "nats": 1433924.095703125,
+      "bytes": 1326349,
+      "targets": 318042.0,
+      "bits_per_byte": 1.5597065190851653,
+      "in_vocab_nats": 648849.82421875,
+      "oov_decision_nats": 79565.708984375,
+      "oov_byte_nats": 705508.5625,
+      "oov_span_bytes": 689718.0,
+      "oov_targets": 87860.0
+    },
+    "cy": {
+      "nats": 1291490.5263671875,
+      "bytes": 1250570,
+      "targets": 323588.0,
+      "bits_per_byte": 1.4899021867988345,
+      "in_vocab_nats": 588715.65625,
+      "oov_decision_nats": 69497.4208984375,
+      "oov_byte_nats": 633277.44921875,
+      "oov_span_bytes": 561526.0,
+      "oov_targets": 76314.0
+    },
+    "da": {
+      "nats": 1200516.1840820312,
+      "bytes": 1084310,
+      "targets": 278734.0,
+      "bits_per_byte": 1.5973095750127624,
+      "in_vocab_nats": 635645.734375,
+      "oov_decision_nats": 63164.50048828125,
+      "oov_byte_nats": 501705.94921875,
+      "oov_span_bytes": 449542.0,
+      "oov_targets": 56830.0
+    },
+    "de": {
+      "nats": 2016042.92578125,
+      "bytes": 1839473,
+      "targets": 418633.0,
+      "bits_per_byte": 1.5811784849486163,
+      "in_vocab_nats": 900598.78125,
+      "oov_decision_nats": 104757.90234375,
+      "oov_byte_nats": 1010686.2421875,
+      "oov_span_bytes": 941490.0,
+      "oov_targets": 113012.0
+    },
+    "dv": {
+      "nats": 731182.7915039062,
+      "bytes": 1114239,
+      "targets": 214048.0,
+      "bits_per_byte": 0.9467212934442562,
+      "in_vocab_nats": 321212.92578125,
+      "oov_decision_nats": 51253.02001953125,
+      "oov_byte_nats": 358716.845703125,
+      "oov_span_bytes": 532853.0,
+      "oov_targets": 53230.0
+    },
+    "el": {
+      "nats": 1054925.8791503906,
+      "bytes": 1790070,
+      "targets": 245605.0,
+      "bits_per_byte": 0.8502105137540422,
+      "in_vocab_nats": 372385.341796875,
+      "oov_decision_nats": 52979.795166015625,
+      "oov_byte_nats": 629560.7421875,
+      "oov_span_bytes": 1071483.0,
+      "oov_targets": 92585.0
+    },
+    "en": {
+      "nats": 1756738.4873046875,
+      "bytes": 1897381,
+      "targets": 455906.0,
+      "bits_per_byte": 1.335755920278137,
+      "in_vocab_nats": 1177461.4765625,
+      "oov_decision_nats": 87603.9208984375,
+      "oov_byte_nats": 491673.08984375,
+      "oov_span_bytes": 475757.0,
+      "oov_targets": 61260.0
+    },
+    "es": {
+      "nats": 1569406.5595703125,
+      "bytes": 1597203,
+      "targets": 377992.0,
+      "bits_per_byte": 1.4175875331004886,
+      "in_vocab_nats": 852042.921875,
+      "oov_decision_nats": 85088.0947265625,
+      "oov_byte_nats": 632275.54296875,
+      "oov_span_bytes": 639151.0,
+      "oov_targets": 76780.0
+    },
+    "et": {
+      "nats": 1704867.4641723633,
+      "bytes": 1386700,
+      "targets": 360588.0,
+      "bits_per_byte": 1.773710129036137,
+      "in_vocab_nats": 747528.1111450195,
+      "oov_decision_nats": 89985.55969238281,
+      "oov_byte_nats": 867353.7933349609,
+      "oov_span_bytes": 739525.0,
+      "oov_targets": 96431.0
+    },
+    "eu": {
+      "nats": 1223088.5544433594,
+      "bytes": 1330657,
+      "targets": 334822.0,
+      "bits_per_byte": 1.3260695972466876,
+      "in_vocab_nats": 552632.9306640625,
+      "oov_decision_nats": 65191.471435546875,
+      "oov_byte_nats": 605264.15234375,
+      "oov_span_bytes": 599145.0,
+      "oov_targets": 77474.0
+    },
+    "fa": {
+      "nats": 1255185.8974609375,
+      "bytes": 1688769,
+      "targets": 317037.0,
+      "bits_per_byte": 1.0722902123740177,
+      "in_vocab_nats": 663100.484375,
+      "oov_decision_nats": 79197.7138671875,
+      "oov_byte_nats": 512887.69921875,
+      "oov_span_bytes": 680050.0,
+      "oov_targets": 69008.0
+    },
+    "fi": {
+      "nats": 1880648.4750976562,
+      "bytes": 1658266,
+      "targets": 425292.0,
+      "bits_per_byte": 1.6361682798047963,
+      "in_vocab_nats": 873485.05859375,
+      "oov_decision_nats": 103343.25244140625,
+      "oov_byte_nats": 903820.1640625,
+      "oov_span_bytes": 836853.0,
+      "oov_targets": 103454.0
+    },
+    "fr": {
+      "nats": 1651091.4323730469,
+      "bytes": 1748201,
+      "targets": 403077.0,
+      "bits_per_byte": 1.3625558053901412,
+      "in_vocab_nats": 901910.30859375,
+      "oov_decision_nats": 94712.16088867188,
+      "oov_byte_nats": 654468.962890625,
+      "oov_span_bytes": 714735.0,
+      "oov_targets": 86588.0
+    },
+    "fy": {
+      "nats": 1199635.828125,
+      "bytes": 1251353,
+      "targets": 325953.0,
+      "bits_per_byte": 1.383069893234493,
+      "in_vocab_nats": 568399.62890625,
+      "oov_decision_nats": 64782.6640625,
+      "oov_byte_nats": 566453.53515625,
+      "oov_span_bytes": 528520.0,
+      "oov_targets": 70050.0
+    },
+    "ga": {
+      "nats": 1082804.509765625,
+      "bytes": 1120034,
+      "targets": 259900.0,
+      "bits_per_byte": 1.39474042438986,
+      "in_vocab_nats": 529272.03515625,
+      "oov_decision_nats": 60641.224609375,
+      "oov_byte_nats": 492891.25,
+      "oov_span_bytes": 508884.0,
+      "oov_targets": 64413.0
+    },
+    "gd": {
+      "nats": 391244.7568359375,
+      "bytes": 439516,
+      "targets": 96283.0,
+      "bits_per_byte": 1.284246467616686,
+      "in_vocab_nats": 174565.390625,
+      "oov_decision_nats": 21670.3505859375,
+      "oov_byte_nats": 195009.015625,
+      "oov_span_bytes": 212908.0,
+      "oov_targets": 25935.0
+    },
+    "gl": {
+      "nats": 1178270.2944335938,
+      "bytes": 1281928,
+      "targets": 294872.0,
+      "bits_per_byte": 1.3260375860470515,
+      "in_vocab_nats": 679141.8359375,
+      "oov_decision_nats": 66403.87255859375,
+      "oov_byte_nats": 432724.5859375,
+      "oov_span_bytes": 487318.0,
+      "oov_targets": 58238.0
+    },
+    "gom": {
+      "nats": 1091174.0615234375,
+      "bytes": 1691440,
+      "targets": 201468.0,
+      "bits_per_byte": 0.9307048475302299,
+      "in_vocab_nats": 428753.291015625,
+      "oov_decision_nats": 56147.3017578125,
+      "oov_byte_nats": 606273.46875,
+      "oov_span_bytes": 873895.0,
+      "oov_targets": 60820.0
+    },
+    "gu": {
+      "nats": 757592.4736328125,
+      "bytes": 1452312,
+      "targets": 139096.0,
+      "bits_per_byte": 0.7525758271809787,
+      "in_vocab_nats": 222546.3935546875,
+      "oov_decision_nats": 33786.150390625,
+      "oov_byte_nats": 501259.9296875,
+      "oov_span_bytes": 899874.0,
+      "oov_targets": 56200.0
+    },
+    "he": {
+      "nats": 1705037.9135742188,
+      "bytes": 1909757,
+      "targets": 343745.0,
+      "bits_per_byte": 1.2880433177839854,
+      "in_vocab_nats": 652239.046875,
+      "oov_decision_nats": 94425.90185546875,
+      "oov_byte_nats": 958372.96484375,
+      "oov_span_bytes": 1101079.0,
+      "oov_targets": 114386.0
+    },
+    "hi": {
+      "nats": 831732.7797851562,
+      "bytes": 1688416,
+      "targets": 207542.0,
+      "bits_per_byte": 0.7106878617241469,
+      "in_vocab_nats": 425308.033203125,
+      "oov_decision_nats": 50328.23681640625,
+      "oov_byte_nats": 356096.509765625,
+      "oov_span_bytes": 642704.0,
+      "oov_targets": 47470.0
+    },
+    "hr": {
+      "nats": 1030668.1206054688,
+      "bytes": 968700,
+      "targets": 256272.0,
+      "bits_per_byte": 1.534984810983646,
+      "in_vocab_nats": 533487.3203125,
+      "oov_decision_nats": 56273.30029296875,
+      "oov_byte_nats": 440907.5,
+      "oov_span_bytes": 423622.0,
+      "oov_targets": 55700.0
+    },
+    "ht": {
+      "nats": 255871.2646484375,
+      "bytes": 226006,
+      "targets": 59343.0,
+      "bits_per_byte": 1.633338073388708,
+      "in_vocab_nats": 124494.6171875,
+      "oov_decision_nats": 13711.7333984375,
+      "oov_byte_nats": 117664.9140625,
+      "oov_span_bytes": 97877.0,
+      "oov_targets": 13775.0
+    },
+    "hu": {
+      "nats": 1893687.1733398438,
+      "bytes": 1674682,
+      "targets": 385742.0,
+      "bits_per_byte": 1.6313623087681313,
+      "in_vocab_nats": 770679.26171875,
+      "oov_decision_nats": 100451.40380859375,
+      "oov_byte_nats": 1022556.5078125,
+      "oov_span_bytes": 960438.0,
+      "oov_targets": 114834.0
+    },
+    "hy": {
+      "nats": 1130780.6538085938,
+      "bytes": 1684717,
+      "targets": 250336.0,
+      "bits_per_byte": 0.9683357154838694,
+      "in_vocab_nats": 364304.8203125,
+      "oov_decision_nats": 61360.75146484375,
+      "oov_byte_nats": 705115.08203125,
+      "oov_span_bytes": 1065329.0,
+      "oov_targets": 93601.0
+    },
+    "id": {
+      "nats": 1458940.1342773438,
+      "bytes": 1550236,
+      "targets": 376751.0,
+      "bits_per_byte": 1.3577324334332335,
+      "in_vocab_nats": 876988.5234375,
+      "oov_decision_nats": 79500.91552734375,
+      "oov_byte_nats": 502450.6953125,
+      "oov_span_bytes": 475276.0,
+      "oov_targets": 62994.0
+    },
+    "ilo": {
+      "nats": 411612.2150878906,
+      "bytes": 445210,
+      "targets": 110545.0,
+      "bits_per_byte": 1.3338220198931316,
+      "in_vocab_nats": 207835.89453125,
+      "oov_decision_nats": 20694.726806640625,
+      "oov_byte_nats": 183081.59375,
+      "oov_span_bytes": 160232.0,
+      "oov_targets": 20327.0
+    },
+    "is": {
+      "nats": 1301880.1053466797,
+      "bytes": 1237497,
+      "targets": 301937.0,
+      "bits_per_byte": 1.5177539596586143,
+      "in_vocab_nats": 581137.5146484375,
+      "oov_decision_nats": 68366.89538574219,
+      "oov_byte_nats": 652375.6953125,
+      "oov_span_bytes": 618512.0,
+      "oov_targets": 77498.0
+    },
+    "it": {
+      "nats": 1364636.4829101562,
+      "bytes": 1325542,
+      "targets": 319880.0,
+      "bits_per_byte": 1.4852447425359885,
+      "in_vocab_nats": 720876.234375,
+      "oov_decision_nats": 75820.84228515625,
+      "oov_byte_nats": 567939.40625,
+      "oov_span_bytes": 569521.0,
+      "oov_targets": 70757.0
+    },
+    "ja": {
+      "nats": 2340308.6416015625,
+      "bytes": 1829083,
+      "targets": 516215.0,
+      "bits_per_byte": 1.8459258936790517,
+      "in_vocab_nats": 823929.01953125,
+      "oov_decision_nats": 141502.1845703125,
+      "oov_byte_nats": 1374877.4375,
+      "oov_span_bytes": 1054171.0,
+      "oov_targets": 149924.0
+    },
+    "jv": {
+      "nats": 656602.3707885742,
+      "bytes": 571576,
+      "targets": 132179.0,
+      "bits_per_byte": 1.65730713706071,
+      "in_vocab_nats": 283915.14306640625,
+      "oov_decision_nats": 33910.37860107422,
+      "oov_byte_nats": 338776.84912109375,
+      "oov_span_bytes": 280467.0,
+      "oov_targets": 37610.0
+    },
+    "ka": {
+      "nats": 782297.0532226562,
+      "bytes": 1602692,
+      "targets": 155971.0,
+      "bits_per_byte": 0.7042002326001351,
+      "in_vocab_nats": 247960.015625,
+      "oov_decision_nats": 39558.24072265625,
+      "oov_byte_nats": 494778.796875,
+      "oov_span_bytes": 1034865.0,
+      "oov_targets": 62313.0
+    },
+    "kk": {
+      "nats": 1081155.072265625,
+      "bytes": 1655537,
+      "targets": 259513.0,
+      "bits_per_byte": 0.9421577779231549,
+      "in_vocab_nats": 464456.0703125,
+      "oov_decision_nats": 64209.369140625,
+      "oov_byte_nats": 552489.6328125,
+      "oov_span_bytes": 829942.0,
+      "oov_targets": 76058.0
+    },
+    "km": {
+      "nats": 655726.6572265625,
+      "bytes": 1129425,
+      "targets": 106384.0,
+      "bits_per_byte": 0.837606389587143,
+      "in_vocab_nats": 145765.396484375,
+      "oov_decision_nats": 29186.5576171875,
+      "oov_byte_nats": 480774.703125,
+      "oov_span_bytes": 834231.0,
+      "oov_targets": 46704.0
+    },
+    "kn": {
+      "nats": 944050.275390625,
+      "bytes": 1588520,
+      "targets": 214255.0,
+      "bits_per_byte": 0.8573871595295716,
+      "in_vocab_nats": 308439.060546875,
+      "oov_decision_nats": 51268.0859375,
+      "oov_byte_nats": 584343.12890625,
+      "oov_span_bytes": 999899.0,
+      "oov_targets": 67613.0
+    },
+    "ko": {
+      "nats": 1988572.37890625,
+      "bytes": 1704035,
+      "targets": 389213.0,
+      "bits_per_byte": 1.6835942392596488,
+      "in_vocab_nats": 606600.8828125,
+      "oov_decision_nats": 92682.11328125,
+      "oov_byte_nats": 1289289.3828125,
+      "oov_span_bytes": 1046248.0,
+      "oov_targets": 142159.0
+    },
+    "ky": {
+      "nats": 778963.8173828125,
+      "bytes": 1197206,
+      "targets": 175094.0,
+      "bits_per_byte": 0.9386916172906916,
+      "in_vocab_nats": 320015.619140625,
+      "oov_decision_nats": 44249.1591796875,
+      "oov_byte_nats": 414699.0390625,
+      "oov_span_bytes": 623135.0,
+      "oov_targets": 54756.0
+    },
+    "li": {
+      "nats": 1374796.4418945312,
+      "bytes": 1101300,
+      "targets": 284655.0,
+      "bits_per_byte": 1.8009734032080562,
+      "in_vocab_nats": 661985.328125,
+      "oov_decision_nats": 69247.84423828125,
+      "oov_byte_nats": 643563.26953125,
+      "oov_span_bytes": 493133.0,
+      "oov_targets": 65484.0
+    },
+    "lo": {
+      "nats": 541456.3734130859,
+      "bytes": 899950,
+      "targets": 103464.0,
+      "bits_per_byte": 0.8679998053011633,
+      "in_vocab_nats": 163380.349609375,
+      "oov_decision_nats": 28939.285522460938,
+      "oov_byte_nats": 349136.73828125,
+      "oov_span_bytes": 589272.0,
+      "oov_targets": 37669.0
+    },
+    "lt": {
+      "nats": 1593218.81640625,
+      "bytes": 1492556,
+      "targets": 385864.0,
+      "bits_per_byte": 1.5399950725334801,
+      "in_vocab_nats": 708008.6015625,
+      "oov_decision_nats": 88773.19921875,
+      "oov_byte_nats": 796437.015625,
+      "oov_span_bytes": 795037.0,
+      "oov_targets": 99880.0
+    },
+    "lv": {
+      "nats": 1493469.3134765625,
+      "bytes": 1466013,
+      "targets": 387337.0,
+      "bits_per_byte": 1.4697146425526115,
+      "in_vocab_nats": 725094.890625,
+      "oov_decision_nats": 89050.7783203125,
+      "oov_byte_nats": 679323.64453125,
+      "oov_span_bytes": 696068.0,
+      "oov_targets": 93941.0
+    },
+    "mai": {
+      "nats": 234309.16552734375,
+      "bytes": 424181,
+      "targets": 50245.0,
+      "bits_per_byte": 0.7969161069004271,
+      "in_vocab_nats": 93015.75390625,
+      "oov_decision_nats": 13855.57568359375,
+      "oov_byte_nats": 127437.8359375,
+      "oov_span_bytes": 215438.0,
+      "oov_targets": 15520.0
+    },
+    "mg": {
+      "nats": 643455.8277587891,
+      "bytes": 711865,
+      "targets": 172815.0,
+      "bits_per_byte": 1.304054184063984,
+      "in_vocab_nats": 309636.103515625,
+      "oov_decision_nats": 35119.70764160156,
+      "oov_byte_nats": 298700.0166015625,
+      "oov_span_bytes": 282421.0,
+      "oov_targets": 36013.0
+    },
+    "min": {
+      "nats": 532803.1193695068,
+      "bytes": 417721,
+      "targets": 98990.0,
+      "bits_per_byte": 1.8401574689435245,
+      "in_vocab_nats": 283908.8063964844,
+      "oov_decision_nats": 25944.61668395996,
+      "oov_byte_nats": 222949.6962890625,
+      "oov_span_bytes": 158328.0,
+      "oov_targets": 21266.0
+    },
+    "mk": {
+      "nats": 917858.8227539062,
+      "bytes": 1600864,
+      "targets": 224924.0,
+      "bits_per_byte": 0.8271723093424818,
+      "in_vocab_nats": 434733.0859375,
+      "oov_decision_nats": 53763.01025390625,
+      "oov_byte_nats": 429362.7265625,
+      "oov_span_bytes": 739107.0,
+      "oov_targets": 60865.0
+    },
+    "ml": {
+      "nats": 856977.6504516602,
+      "bytes": 1736522,
+      "targets": 165161.0,
+      "bits_per_byte": 0.7119733619610265,
+      "in_vocab_nats": 226309.1405029297,
+      "oov_decision_nats": 41038.89129638672,
+      "oov_byte_nats": 589629.6186523438,
+      "oov_span_bytes": 1221353.0,
+      "oov_targets": 64752.0
+    },
+    "mn": {
+      "nats": 986687.5018310547,
+      "bytes": 1487652,
+      "targets": 236666.0,
+      "bits_per_byte": 0.9568697288067254,
+      "in_vocab_nats": 476081.43359375,
+      "oov_decision_nats": 61918.71276855469,
+      "oov_byte_nats": 448687.35546875,
+      "oov_span_bytes": 646960.0,
+      "oov_targets": 62458.0
+    },
+    "mr": {
+      "nats": 760546.7290039062,
+      "bytes": 1439828,
+      "targets": 178875.0,
+      "bits_per_byte": 0.7620611589011034,
+      "in_vocab_nats": 298886.119140625,
+      "oov_decision_nats": 44668.25830078125,
+      "oov_byte_nats": 416992.3515625,
+      "oov_span_bytes": 760265.0,
+      "oov_targets": 52702.0
+    },
+    "ms": {
+      "nats": 1013847.8774414062,
+      "bytes": 1029704,
+      "targets": 248343.0,
+      "bits_per_byte": 1.4204793853384259,
+      "in_vocab_nats": 583868.67578125,
+      "oov_decision_nats": 53904.85400390625,
+      "oov_byte_nats": 376074.34765625,
+      "oov_span_bytes": 341200.0,
+      "oov_targets": 46068.0
+    },
+    "mt": {
+      "nats": 1111133.4723358154,
+      "bytes": 1048859,
+      "targets": 262638.0,
+      "bits_per_byte": 1.5283529533565667,
+      "in_vocab_nats": 519079.85040283203,
+      "oov_decision_nats": 61280.46238708496,
+      "oov_byte_nats": 530773.1595458984,
+      "oov_span_bytes": 508306.0,
+      "oov_targets": 66884.0
+    },
+    "my": {
+      "nats": 708759.40234375,
+      "bytes": 1367761,
+      "targets": 117817.0,
+      "bits_per_byte": 0.7475894362719464,
+      "in_vocab_nats": 150333.796875,
+      "oov_decision_nats": 31269.86328125,
+      "oov_byte_nats": 527155.7421875,
+      "oov_span_bytes": 1055547.0,
+      "oov_targets": 55973.0
+    },
+    "ne": {
+      "nats": 596043.0732421875,
+      "bytes": 1194905,
+      "targets": 140401.0,
+      "bits_per_byte": 0.7196458178036924,
+      "in_vocab_nats": 252570.951171875,
+      "oov_decision_nats": 36673.0283203125,
+      "oov_byte_nats": 306799.09375,
+      "oov_span_bytes": 593752.0,
+      "oov_targets": 40995.0
+    },
+    "nl": {
+      "nats": 1679894.0048828125,
+      "bytes": 1632160,
+      "targets": 407970.0,
+      "bits_per_byte": 1.48488797058103,
+      "in_vocab_nats": 917475.2734375,
+      "oov_decision_nats": 90612.4814453125,
+      "oov_byte_nats": 671806.25,
+      "oov_span_bytes": 632768.0,
+      "oov_targets": 78150.0
+    },
+    "no": {
+      "nats": 1668376.958984375,
+      "bytes": 1553639,
+      "targets": 409167.0,
+      "bits_per_byte": 1.5492396657525764,
+      "in_vocab_nats": 934050.89453125,
+      "oov_decision_nats": 89679.466796875,
+      "oov_byte_nats": 644646.59765625,
+      "oov_span_bytes": 607880.0,
+      "oov_targets": 76680.0
+    },
+    "or": {
+      "nats": 183670.92260742188,
+      "bytes": 603512,
+      "targets": 63601.0,
+      "bits_per_byte": 0.4390652202462058,
+      "in_vocab_nats": 60715.2236328125,
+      "oov_decision_nats": 9882.554443359375,
+      "oov_byte_nats": 113073.14453125,
+      "oov_span_bytes": 412531.0,
+      "oov_targets": 25942.0
+    },
+    "pa": {
+      "nats": 810346.4584960938,
+      "bytes": 1418901,
+      "targets": 176942.0,
+      "bits_per_byte": 0.8239354381131938,
+      "in_vocab_nats": 318322.72265625,
+      "oov_decision_nats": 44011.18701171875,
+      "oov_byte_nats": 448012.548828125,
+      "oov_span_bytes": 675125.0,
+      "oov_targets": 51484.0
+    },
+    "pl": {
+      "nats": 1532880.44140625,
+      "bytes": 1373566,
+      "targets": 333678.0,
+      "bits_per_byte": 1.610027484003304,
+      "in_vocab_nats": 640370.7626953125,
+      "oov_decision_nats": 82237.126953125,
+      "oov_byte_nats": 810272.5517578125,
+      "oov_span_bytes": 770689.0,
+      "oov_targets": 99492.0
+    },
+    "pt": {
+      "nats": 1630986.568359375,
+      "bytes": 1741178,
+      "targets": 404979.0,
+      "bits_per_byte": 1.3513932716405668,
+      "in_vocab_nats": 932729.35546875,
+      "oov_decision_nats": 91189.814453125,
+      "oov_byte_nats": 607067.3984375,
+      "oov_span_bytes": 683557.0,
+      "oov_targets": 81913.0
+    },
+    "qu": {
+      "nats": 536217.9272460938,
+      "bytes": 436342,
+      "targets": 94623.0,
+      "bits_per_byte": 1.772918821643799,
+      "in_vocab_nats": 187304.57421875,
+      "oov_decision_nats": 24574.20458984375,
+      "oov_byte_nats": 324339.1484375,
+      "oov_span_bytes": 240437.0,
+      "oov_targets": 30504.0
+    },
+    "rm": {
+      "nats": 443359.9443359375,
+      "bytes": 462382,
+      "targets": 109813.0,
+      "bits_per_byte": 1.3833436271789645,
+      "in_vocab_nats": 226375.283203125,
+      "oov_decision_nats": 26225.7158203125,
+      "oov_byte_nats": 190758.9453125,
+      "oov_span_bytes": 186952.0,
+      "oov_targets": 24048.0
+    },
+    "ro": {
+      "nats": 1307677.716796875,
+      "bytes": 1336949,
+      "targets": 319120.0,
+      "bits_per_byte": 1.4111085442330664,
+      "in_vocab_nats": 622629.4765625,
+      "oov_decision_nats": 75281.185546875,
+      "oov_byte_nats": 609767.0546875,
+      "oov_span_bytes": 659803.0,
+      "oov_targets": 84760.0
+    },
+    "ru": {
+      "nats": 1258184.8564453125,
+      "bytes": 1889041,
+      "targets": 274049.0,
+      "bits_per_byte": 0.9608987062299044,
+      "in_vocab_nats": 502804.140625,
+      "oov_decision_nats": 72210.7470703125,
+      "oov_byte_nats": 683169.96875,
+      "oov_span_bytes": 1049270.0,
+      "oov_targets": 89778.0
+    },
+    "scn": {
+      "nats": 552477.9558105469,
+      "bytes": 466293,
+      "targets": 114632.0,
+      "bits_per_byte": 1.7093484290957572,
+      "in_vocab_nats": 251309.73046875,
+      "oov_decision_nats": 27974.139404296875,
+      "oov_byte_nats": 273194.0859375,
+      "oov_span_bytes": 226388.0,
+      "oov_targets": 29025.0
+    },
+    "sd": {
+      "nats": 962044.8388671875,
+      "bytes": 1185216,
+      "targets": 247507.0,
+      "bits_per_byte": 1.171041665102828,
+      "in_vocab_nats": 519579.2265625,
+      "oov_decision_nats": 59469.4365234375,
+      "oov_byte_nats": 382996.17578125,
+      "oov_span_bytes": 441683.0,
+      "oov_targets": 52974.0
+    },
+    "si": {
+      "nats": 904202.7290039062,
+      "bytes": 1605132,
+      "targets": 158753.0,
+      "bits_per_byte": 0.8126987643958272,
+      "in_vocab_nats": 289825.04296875,
+      "oov_decision_nats": 45921.64697265625,
+      "oov_byte_nats": 568456.0390625,
+      "oov_span_bytes": 1018689.0,
+      "oov_targets": 66328.0
+    },
+    "sk": {
+      "nats": 996996.5753479004,
+      "bytes": 927890,
+      "targets": 229508.0,
+      "bits_per_byte": 1.5501428133051285,
+      "in_vocab_nats": 451685.12226867676,
+      "oov_decision_nats": 52974.1143951416,
+      "oov_byte_nats": 492337.33868408203,
+      "oov_span_bytes": 476727.0,
+      "oov_targets": 59935.0
+    },
+    "sl": {
+      "nats": 1361268.5151367188,
+      "bytes": 1226733,
+      "targets": 334408.0,
+      "bits_per_byte": 1.6009150614730565,
+      "in_vocab_nats": 696098.748046875,
+      "oov_decision_nats": 73637.62255859375,
+      "oov_byte_nats": 591532.14453125,
+      "oov_span_bytes": 545189.0,
+      "oov_targets": 72355.0
+    },
+    "so": {
+      "nats": 963775.4428710938,
+      "bytes": 832718,
+      "targets": 206846.0,
+      "bits_per_byte": 1.6697538085650743,
+      "in_vocab_nats": 450444.38671875,
+      "oov_decision_nats": 53184.80615234375,
+      "oov_byte_nats": 460146.25,
+      "oov_span_bytes": 381891.0,
+      "oov_targets": 50838.0
+    },
+    "sr": {
+      "nats": 1219216.5612792969,
+      "bytes": 1886548,
+      "targets": 268771.0,
+      "bits_per_byte": 0.9323683716117144,
+      "in_vocab_nats": 500691.5625,
+      "oov_decision_nats": 66836.15112304688,
+      "oov_byte_nats": 651688.84765625,
+      "oov_span_bytes": 1031626.0,
+      "oov_targets": 87713.0
+    },
+    "su": {
+      "nats": 1127384.181640625,
+      "bytes": 1072433,
+      "targets": 254267.0,
+      "bits_per_byte": 1.5166183510108249,
+      "in_vocab_nats": 637270.046875,
+      "oov_decision_nats": 60069.345703125,
+      "oov_byte_nats": 430044.7890625,
+      "oov_span_bytes": 383146.0,
+      "oov_targets": 49549.0
+    },
+    "sv": {
+      "nats": 1558215.0043945312,
+      "bytes": 1411587,
+      "targets": 347881.0,
+      "bits_per_byte": 1.592554379913363,
+      "in_vocab_nats": 793791.95703125,
+      "oov_decision_nats": 82828.95361328125,
+      "oov_byte_nats": 681594.09375,
+      "oov_span_bytes": 620701.0,
+      "oov_targets": 78303.0
+    },
+    "sw": {
+      "nats": 1137833.2829589844,
+      "bytes": 1113109,
+      "targets": 308020.0,
+      "bits_per_byte": 1.474740061111118,
+      "in_vocab_nats": 614149.732421875,
+      "oov_decision_nats": 66397.16577148438,
+      "oov_byte_nats": 457286.384765625,
+      "oov_span_bytes": 412650.0,
+      "oov_targets": 57442.0
+    },
+    "ta": {
+      "nats": 820942.4072265625,
+      "bytes": 1754844,
+      "targets": 147275.0,
+      "bits_per_byte": 0.6749144310042429,
+      "in_vocab_nats": 232358.76171875,
+      "oov_decision_nats": 39409.0087890625,
+      "oov_byte_nats": 549174.63671875,
+      "oov_span_bytes": 1189163.0,
+      "oov_targets": 58966.0
+    },
+    "te": {
+      "nats": 1021279.4951171875,
+      "bytes": 1917006,
+      "targets": 184564.0,
+      "bits_per_byte": 0.7685916804470881,
+      "in_vocab_nats": 260017.40625,
+      "oov_decision_nats": 46006.1669921875,
+      "oov_byte_nats": 715255.921875,
+      "oov_span_bytes": 1361374.0,
+      "oov_targets": 81077.0
+    },
+    "tg": {
+      "nats": 763892.2485351562,
+      "bytes": 1078613,
+      "targets": 152341.0,
+      "bits_per_byte": 1.021741401907069,
+      "in_vocab_nats": 286165.4921875,
+      "oov_decision_nats": 40215.98291015625,
+      "oov_byte_nats": 437510.7734375,
+      "oov_span_bytes": 609061.0,
+      "oov_targets": 54630.0
+    },
+    "th": {
+      "nats": 931905.6953125,
+      "bytes": 1587346,
+      "targets": 194688.0,
+      "bits_per_byte": 0.846983408282457,
+      "in_vocab_nats": 288558.15625,
+      "oov_decision_nats": 54521.734375,
+      "oov_byte_nats": 588825.8046875,
+      "oov_span_bytes": 1009843.0,
+      "oov_targets": 68746.0
+    },
+    "tl": {
+      "nats": 766546.1761016846,
+      "bytes": 838281,
+      "targets": 197233.0,
+      "bits_per_byte": 1.3192382588586624,
+      "in_vocab_nats": 394362.8503417969,
+      "oov_decision_nats": 41790.17964172363,
+      "oov_byte_nats": 330393.14611816406,
+      "oov_span_bytes": 340156.0,
+      "oov_targets": 41890.0
+    },
+    "tr": {
+      "nats": 1774099.0036621094,
+      "bytes": 1685159,
+      "targets": 439363.0,
+      "bits_per_byte": 1.518838183595362,
+      "in_vocab_nats": 851013.19140625,
+      "oov_decision_nats": 101549.75366210938,
+      "oov_byte_nats": 821536.05859375,
+      "oov_span_bytes": 827955.0,
+      "oov_targets": 105556.0
+    },
+    "tt": {
+      "nats": 463547.55859375,
+      "bytes": 327682,
+      "targets": 65341.0,
+      "bits_per_byte": 2.040874274447145,
+      "in_vocab_nats": 126995.56640625,
+      "oov_decision_nats": 17271.0859375,
+      "oov_byte_nats": 319280.90625,
+      "oov_span_bytes": 203661.0,
+      "oov_targets": 24587.0
+    },
+    "ug": {
+      "nats": 586297.513671875,
+      "bytes": 816663,
+      "targets": 143890.0,
+      "bits_per_byte": 1.0357375263235182,
+      "in_vocab_nats": 218363.28125,
+      "oov_decision_nats": 32827.0234375,
+      "oov_byte_nats": 335107.208984375,
+      "oov_span_bytes": 481428.0,
+      "oov_targets": 48350.0
+    },
+    "uk": {
+      "nats": 1003321.1279296875,
+      "bytes": 1928354,
+      "targets": 278595.0,
+      "bits_per_byte": 0.7506331387718652,
+      "in_vocab_nats": 388150.087890625,
+      "oov_decision_nats": 58957.6416015625,
+      "oov_byte_nats": 556213.3984375,
+      "oov_span_bytes": 1113714.0,
+      "oov_targets": 94513.0
+    },
+    "ur": {
+      "nats": 919798.7639160156,
+      "bytes": 1320112,
+      "targets": 245615.0,
+      "bits_per_byte": 1.005209493828883,
+      "in_vocab_nats": 511396.83203125,
+      "oov_decision_nats": 55080.369384765625,
+      "oov_byte_nats": 353321.5625,
+      "oov_span_bytes": 434807.0,
+      "oov_targets": 48204.0
+    },
+    "uz": {
+      "nats": 1608678.6752929688,
+      "bytes": 1460071,
+      "targets": 407140.0,
+      "bits_per_byte": 1.5895341714402882,
+      "in_vocab_nats": 753075.3359375,
+      "oov_decision_nats": 93590.93896484375,
+      "oov_byte_nats": 762012.400390625,
+      "oov_span_bytes": 728217.0,
+      "oov_targets": 99420.0
+    },
+    "vi": {
+      "nats": 1319099.1838378906,
+      "bytes": 1615597,
+      "targets": 366962.0,
+      "bits_per_byte": 1.1779285619889144,
+      "in_vocab_nats": 968335.46875,
+      "oov_decision_nats": 60478.428466796875,
+      "oov_byte_nats": 290285.28662109375,
+      "oov_span_bytes": 254180.0,
+      "oov_targets": 40931.0
+    },
+    "war": {
+      "nats": 319962.13916015625,
+      "bytes": 413662,
+      "targets": 94853.0,
+      "bits_per_byte": 1.1159057187718036,
+      "in_vocab_nats": 177465.48046875,
+      "oov_decision_nats": 16054.70751953125,
+      "oov_byte_nats": 126441.951171875,
+      "oov_span_bytes": 103178.0,
+      "oov_targets": 13590.0
+    },
+    "wuu": {
+      "nats": 961658.0864257812,
+      "bytes": 552680,
+      "targets": 198372.0,
+      "bits_per_byte": 2.510276022865392,
+      "in_vocab_nats": 372729.9245605469,
+      "oov_decision_nats": 56110.901611328125,
+      "oov_byte_nats": 532817.2602539062,
+      "oov_span_bytes": 302114.0,
+      "oov_targets": 53410.0
+    },
+    "yi": {
+      "nats": 764650.5073242188,
+      "bytes": 1075051,
+      "targets": 177171.0,
+      "bits_per_byte": 1.0261443363430018,
+      "in_vocab_nats": 350373.021484375,
+      "oov_decision_nats": 45093.89990234375,
+      "oov_byte_nats": 369183.5859375,
+      "oov_span_bytes": 483097.0,
+      "oov_targets": 46810.0
+    },
+    "yo": {
+      "nats": 813628.8481445312,
+      "bytes": 664066,
+      "targets": 155479.0,
+      "bits_per_byte": 1.7676229536556831,
+      "in_vocab_nats": 344215.06640625,
+      "oov_decision_nats": 41357.39501953125,
+      "oov_byte_nats": 428056.38671875,
+      "oov_span_bytes": 321003.0,
+      "oov_targets": 44738.0
+    },
+    "zh": {
+      "nats": 3011416.617919922,
+      "bytes": 1723029,
+      "targets": 667535.0,
+      "bits_per_byte": 2.52146413131972,
+      "in_vocab_nats": 1298106.21484375,
+      "oov_decision_nats": 187235.54956054688,
+      "oov_byte_nats": 1526074.853515625,
+      "oov_span_bytes": 883145.0,
+      "oov_targets": 164977.0
+    }
+  },
+  "pooled_bits_per_byte": 1.2252159902527286,
+  "mean_bits_per_byte": 1.2563157036850279,
+  "max_over_min": 5.742800875700902,
+  "gini": 0.17560366353007145,
+  "lossy": false,
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-25T11:34:59+00:00",
+    "git": {
+      "commit": "9699e6a8eb4d062ca64ff15998ba788db09c60e9",
+      "branch": "main",
+      "dirty": true,
+      "untracked": 139
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/exp/aligned_v3/models/m5_a0.2.decoder_a6.s0/final.pt",
+      "sha256": "1c5ac3197a98096c3faa0e2f73e556f7a6568ff616000e066c82a8a7979483e0",
+      "size_bytes": 5920577823
+    },
+    "vocab_json": {
+      "path": "vocab_out/exp/aligned_v3/final/m5_a0.2_128k.json",
+      "sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+      "size_bytes": 3155643,
+      "num_entries": 128000
+    },
+    "lineage": {
+      "schema_version": 2,
+      "spec_name": "mix_mid",
+      "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+      "spec_role": "heldout",
+      "git_commit": "14a46d99514af267eddae1962e71c7f083331bfd",
+      "tokenizer_checkpoint_sha256": "20869bc70fdfffb43a6ae212cf7d831be159296f1d913957de200a31acee82a3",
+      "vocab_json_sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+      "vocab_size": 128071,
+      "total_tokens": 26516991,
+      "num_docs": 53500,
+      "per_source": {
+        "wikipedia": {
+          "docs": 53500,
+          "tokens": 26516991,
+          "bytes": 550233450,
+          "languages": 107
+        }
+      }
+    },
+    "wandb": {
+      "run_id": "ehtzvv2r",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/ehtzvv2r",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "7940592",
+      "job_name": "aligned_v3.1.m5_a0.2.decoder_a6.s0.eval_bpb",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n907",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/aligned_v3/heldout/m5_a0.2_wikipedia",
+      "metric": "bits_per_byte",
+      "split": "heldout prefix layout (positions [0, 500) per source) when --spec is given"
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7937961/shard_data",
+        "schema_version": 2,
+        "spec_name": "mix_mid",
+        "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+        "spec_role": "pretrain",
+        "git_commit": "14a46d99514af267eddae1962e71c7f083331bfd",
+        "tokenizer_checkpoint_sha256": "20869bc70fdfffb43a6ae212cf7d831be159296f1d913957de200a31acee82a3",
+        "vocab_json_sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+        "vocab_size": 128071,
+        "total_tokens": 4743309449,
+        "num_docs": 10438140,
+        "per_source": {
+          "fineweb_edu_en": {
+            "docs": 442612,
+            "tokens": 287783387,
+            "bytes": 2149845394,
+            "languages": 1
+          },
+          "wikipedia": {
+            "docs": 918850,
+            "tokens": 234209320,
+            "bytes": 3112168533,
+            "languages": 107
+          },
+          "fineweb2": {
+            "docs": 8258832,
+            "tokens": 3921597874,
+            "bytes": 37771272944,
+            "languages": 106
+          },
+          "opus100_docs": {
+            "docs": 817846,
+            "tokens": 299718868,
+            "bytes": 1461797110,
+            "languages": 79
+          }
+        }
+      },
+      "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+      "git": {
+        "commit": "9699e6a8eb4d062ca64ff15998ba788db09c60e9",
+        "branch": "main",
+        "dirty": false,
+        "untracked": 127
+      },
+      "step": 19301,
+      "vocab_json": {
+        "path": "vocab_out/exp/aligned_v3/final/m5_a0.2_128k.json",
+        "sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+        "size_bytes": 3155643
+      }
+    },
+    "language_keys": {
+      "n": 107,
+      "status": {
+        "exact": 107
+      },
+      "mapped": {},
+      "no_canonical_key": []
+    },
+    "lineage_notes": [
+      "model's training shards_meta not available: tokenizer identity vs the model's training data unverified"
+    ]
+  }
+}

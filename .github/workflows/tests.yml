@@ -1,0 +1,62 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: test (${{ matrix.group }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      # every directory under tests/ must appear in exactly one group: tests/common/test_ci_groups.py enforces it
+      matrix:
+        include:
+          - group: tokenization
+            paths: tests/tokenization
+          - group: data
+            paths: tests/data tests/data_spec
+          - group: pretraining
+            paths: tests/pretraining
+          - group: experiments
+            paths: tests/experiments tests/common
+          - group: scripts
+            paths: tests/scripts
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+
+      - name: Set up Python
+        run: uv python install
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      - name: Run tests (${{ matrix.group }})
+        run: uv run pytest ${{ matrix.paths }}
+
+  all-tests:
+    # the single check to require in branch protection
+    name: all-tests
+    if: always()
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - name: All groups passed
+        run: |
+          if [ "${{ needs.test.result }}" != "success" ]; then
+            echo "test groups: ${{ needs.test.result }}"
+            exit 1
+          fi

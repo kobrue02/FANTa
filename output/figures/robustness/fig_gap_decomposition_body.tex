@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+\begin{axis}[
+    ybar stacked, bar width=0.5cm, xlabel={Resource level}, ylabel={Excess bits per byte over BPE}, xtick={0,1,2,3,4,5}, symbolic x coords={0,1,2,3,4,5}, enlarge x limits=0.12,
+]
+\addplot[hs bar ours] coordinates {(0,0.1189) (1,0.1354) (2,0.1441) (3,0.1170) (4,0.1290) (5,0.2054)};
+\addlegendentry{Out-of-vocabulary text}
+\addplot[hs bar bpe] coordinates {(0,0.0253) (1,0.0267) (2,0.0232) (3,0.0456) (4,0.0567) (5,0.0654)};
+\addlegendentry{In-vocabulary text}
+\end{axis}
+\end{tikzpicture}

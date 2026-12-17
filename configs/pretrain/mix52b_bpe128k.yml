@@ -1,0 +1,15 @@
+shard_dir: /pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/pretrain_data/mix_small_bpe/final
+model_size: xl
+seq_len: 2048
+per_device_batch_size: 4
+grad_accum_steps: 32
+total_steps: 49432
+learning_rate: 0.00016
+beta2: 0.95
+warmup_ratio: 0.01
+output_dir: checkpoints/pretrain_mix52b_bpe128k
+use_wandb: true
+run_name: mix52b_bpe128k
+resume_from: ""
+save_steps: 1000
+eval_interval: 1000

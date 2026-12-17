@@ -1,0 +1,288 @@
+{
+  "label": "fanta",
+  "benchmark": [
+    "xnli",
+    "xcopa",
+    "flores_mt"
+  ],
+  "checkpoint": "checkpoints/pretrain_fanta_culturax_large/final.pt",
+  "system": "fanta",
+  "tokenizer_checkpoint": "checkpoints/fanta_6284655.pt",
+  "results": {
+    "xnli": {
+      "accuracy": 0.333,
+      "n": 4000,
+      "ci_low": 0.3185,
+      "ci_high": 0.3475,
+      "per_language": {
+        "ar": {
+          "accuracy": 0.3408239700374532,
+          "n": 267,
+          "ci_low": 0.2846441947565543,
+          "ci_high": 0.40074906367041196
+        },
+        "bg": {
+          "accuracy": 0.3295880149812734,
+          "n": 267,
+          "ci_low": 0.27340823970037453,
+          "ci_high": 0.3895131086142322
+        },
+        "de": {
+          "accuracy": 0.3333333333333333,
+          "n": 267,
+          "ci_low": 0.2808988764044944,
+          "ci_high": 0.3895131086142322
+        },
+        "el": {
+          "accuracy": 0.3295880149812734,
+          "n": 267,
+          "ci_low": 0.27340823970037453,
+          "ci_high": 0.3857677902621723
+        },
+        "en": {
+          "accuracy": 0.3333333333333333,
+          "n": 267,
+          "ci_low": 0.2808988764044944,
+          "ci_high": 0.3895131086142322
+        },
+        "es": {
+          "accuracy": 0.3333333333333333,
+          "n": 267,
+          "ci_low": 0.2808988764044944,
+          "ci_high": 0.3895131086142322
+        },
+        "fr": {
+          "accuracy": 0.3333333333333333,
+          "n": 267,
+          "ci_low": 0.2808988764044944,
+          "ci_high": 0.3895131086142322
+        },
+        "hi": {
+          "accuracy": 0.3333333333333333,
+          "n": 267,
+          "ci_low": 0.2808988764044944,
+          "ci_high": 0.3895131086142322
+        },
+        "ru": {
+          "accuracy": 0.3295880149812734,
+          "n": 267,
+          "ci_low": 0.27715355805243447,
+          "ci_high": 0.3895131086142322
+        },
+        "sw": {
+          "accuracy": 0.3333333333333333,
+          "n": 267,
+          "ci_low": 0.2808988764044944,
+          "ci_high": 0.3895131086142322
+        },
+        "th": {
+          "accuracy": 0.3308270676691729,
+          "n": 266,
+          "ci_low": 0.2744360902255639,
+          "ci_high": 0.38721804511278196
+        },
+        "tr": {
+          "accuracy": 0.33458646616541354,
+          "n": 266,
+          "ci_low": 0.2781954887218045,
+          "ci_high": 0.39097744360902253
+        },
+        "ur": {
+          "accuracy": 0.3308270676691729,
+          "n": 266,
+          "ci_low": 0.2744360902255639,
+          "ci_high": 0.38721804511278196
+        },
+        "vi": {
+          "accuracy": 0.33458646616541354,
+          "n": 266,
+          "ci_low": 0.2781954887218045,
+          "ci_high": 0.39097744360902253
+        },
+        "zh": {
+          "accuracy": 0.33458646616541354,
+          "n": 266,
+          "ci_low": 0.2781954887218045,
+          "ci_high": 0.39097744360902253
+        }
+      }
+    },
+    "xcopa": {
+      "accuracy": 0.50975,
+      "n": 4000,
+      "ci_low": 0.4945,
+      "ci_high": 0.52625,
+      "per_language": {
+        "et": {
+          "accuracy": 0.5192307692307693,
+          "n": 364,
+          "ci_low": 0.4697802197802198,
+          "ci_high": 0.5714285714285714
+        },
+        "ht": {
+          "accuracy": 0.5164835164835165,
+          "n": 364,
+          "ci_low": 0.46703296703296704,
+          "ci_high": 0.5659340659340659
+        },
+        "id": {
+          "accuracy": 0.5027472527472527,
+          "n": 364,
+          "ci_low": 0.4478021978021978,
+          "ci_high": 0.554945054945055
+        },
+        "it": {
+          "accuracy": 0.5027472527472527,
+          "n": 364,
+          "ci_low": 0.45054945054945056,
+          "ci_high": 0.554945054945055
+        },
+        "qu": {
+          "accuracy": 0.5164835164835165,
+          "n": 364,
+          "ci_low": 0.46703296703296704,
+          "ci_high": 0.5659340659340659
+        },
+        "sw": {
+          "accuracy": 0.4807692307692308,
+          "n": 364,
+          "ci_low": 0.43131868131868134,
+          "ci_high": 0.532967032967033
+        },
+        "ta": {
+          "accuracy": 0.554945054945055,
+          "n": 364,
+          "ci_low": 0.5027472527472527,
+          "ci_high": 0.6043956043956044
+        },
+        "th": {
+          "accuracy": 0.5179063360881543,
+          "n": 363,
+          "ci_low": 0.465564738292011,
+          "ci_high": 0.5702479338842975
+        },
+        "tr": {
+          "accuracy": 0.5206611570247934,
+          "n": 363,
+          "ci_low": 0.46831955922865015,
+          "ci_high": 0.5674931129476584
+        },
+        "vi": {
+          "accuracy": 0.5013774104683195,
+          "n": 363,
+          "ci_low": 0.45179063360881544,
+          "ci_high": 0.5564738292011019
+        },
+        "zh": {
+          "accuracy": 0.4738292011019284,
+          "n": 363,
+          "ci_low": 0.4214876033057851,
+          "ci_high": 0.5234159779614325
+        }
+      }
+    },
+    "flores_mt": {
+      "bleu": 0.02542718952258812,
+      "chrf": 2.36422356465824,
+      "n": 3036,
+      "per_pair": {
+        "eng_Latn->spa_Latn": {
+          "bleu": 0.040544724595711734,
+          "chrf": 5.962550887288285,
+          "n": 1012,
+          "samples": [
+            {
+              "source": "\"We now have 4-month-old mice that are non-diabetic that used to be diabetic,\" he added.",
+              "hypothesis": "",
+              "reference": "\u00abActualmente, tenemos ratones de cuatro meses de edad que antes sol\u00edan ser diab\u00e9ticos y que ya no lo son\u00bb, agreg\u00f3."
+            },
+            {
+              "source": "Dr. Ehud Ur, professor of medicine at Dalhousie University in Halifax, Nova Scotia and chair of the clinical and scientific division of the Canadian Diabetes Association cautioned that the research is still in its early days.",
+              "hypothesis": "Dr. Ehud Ur, professor of medicine, Halifax, Kanada.",
+              "reference": "La investigaci\u00f3n todav\u00eda se ubica en su etapa inicial, conforme indicara el Dr. Ehud Ur, docente en la carrera de medicina de la Universidad de Dalhousie, en Halifax, Nueva Escocia, y director del departamento cl\u00ednico y cient\u00edfico de la Asociaci\u00f3n Canadiense de Diabetes."
+            },
+            {
+              "source": "Like some other experts, he is skeptical about whether diabetes can be cured, noting that these findings have no relevance to people who already have Type 1 diabetes.",
+              "hypothesis": "",
+              "reference": "Al igual que otros especialistas, es esc\u00e9ptico acerca de si la diabetes tiene cura y remarca que estos descubrimientos no son relevantes para quienes que ya padecen de diabetes de tipo 1."
+            },
+            {
+              "source": "On Monday, Sara Danius, permanent secretary of the Nobel Committee for Literature at the Swedish Academy, publicly announced during a radio program on Sveriges Radio in Sweden the committee, unable to reach Bob Dylan directly about winning the 2016 Nobel Prize in Literature, had abandoned its efforts to reach him.",
+              "hypothesis": "",
+              "reference": "El lunes, Sara Danius, secretaria permanente del Comit\u00e9 por el Nobel de Literatura de la Academia Sueca, declar\u00f3 p\u00fablicamente en un programa radiof\u00f3nico de Sveriges, en Suecia, que, al no poder contactar directamente con Bob Dylan para comunicarle el premio en Literatura 2016, el comit\u00e9 hab\u00eda abandonado sus esfuerzos por comunicarse con \u00e9l."
+            },
+            {
+              "source": "Danius said, \"Right now we are doing nothing. I have called and sent emails to his closest collaborator and received very friendly replies. For now, that is certainly enough.\"",
+              "hypothesis": " Posts Oscillating into lexicon | Manual of Lexicon | A Skew - SUBJECT AND enterprises",
+              "reference": "Danius declar\u00f3: \u00abActualmente no estamos haciendo nada. Llam\u00e9 y envi\u00e9 correos electr\u00f3nicos a su asistente m\u00e1s cercano y recib\u00ed contestaciones muy cordiales. Por el momento, eso es sin dudas suficiente\u00bb."
+            }
+          ]
+        },
+        "eng_Latn->arz_Arab": {
+          "bleu": 0.004917394751765872,
+          "chrf": 0.10987672121640302,
+          "n": 1012,
+          "samples": [
+            {
+              "source": "\"We now have 4-month-old mice that are non-diabetic that used to be diabetic,\" he added.",
+              "hypothesis": "",
+              "reference": "\u0648\u0643\u0645\u0627\u0646 \u0642\u0627\u0644 \"\u0639\u0646\u062f\u0646\u0627 \u0641\u0626\u0631\u0627\u0646 \u0639\u0645\u0631\u0647\u0627 4 \u0634\u0647\u0648\u0631 \u0645\u0639\u0646\u062f\u0647\u0627\u0634 \u0645\u0631\u0636 \u0627\u0644\u0633\u0643\u0631 \u0648\u0643\u0627\u0646\u062a \u0628\u062a\u0639\u0627\u0646\u064a \u0645\u0646\u0647\u0627 \u0642\u0628\u0644 \u0643\u062f\u0647\""
+            },
+            {
+              "source": "Dr. Ehud Ur, professor of medicine at Dalhousie University in Halifax, Nova Scotia and chair of the clinical and scientific division of the Canadian Diabetes Association cautioned that the research is still in its early days.",
+              "hypothesis": " stories of willingness forloom this year, they're focus on other research that seems to be  politikized by the world, created by parliament. In \u06a9\u0627\ufffd \u00e9taient plagiaristically possible. Perhaps in the Congo medical societ",
+              "reference": "\u062d\u0630\u0631 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0625\u064a\u0647\u0648\u062f \u0623\u0648\u0631 \u060c \u0623\u0633\u062a\u0627\u0630 \u0627\u0644\u0637\u0628 \u0628\u062c\u0627\u0645\u0639\u0629 \u062f\u0627\u0644\u0647\u0648\u0632\u064a \u0641\u064a \u0647\u0627\u0644\u064a\u0641\u0627\u0643\u0633 \u060c \u0646\u0648\u0641\u0627 \u0633\u0643\u0648\u062a\u064a\u0627 \u0648\u0631\u0626\u064a\u0633 \u0627\u0644\u0642\u0633\u0645 \u0627\u0644\u0633\u0631\u064a\u0631\u064a \u0648\u0627\u0644\u0639\u0644\u0645\u064a \u0641\u064a \u0627\u0644\u062c\u0645\u0639\u064a\u0629 \u0627\u0644\u0643\u0646\u062f\u064a\u0629 \u0644\u0645\u0631\u0636\u0649 \u0627\u0644\u0633\u0643\u0631 \u060c \u0645\u0646 \u0623\u0646 \u0627\u0644\u0628\u062d\u062b \u0644\u0633\u0647 \u0641\u0649 \u0623\u0648\u0644\u0647."
+            },
+            {
+              "source": "Like some other experts, he is skeptical about whether diabetes can be cured, noting that these findings have no relevance to people who already have Type 1 diabetes.",
+              "hypothesis": " 2020 recipes Type 1",
+              "reference": "\u0632\u064a \u0628\u0639\u0636 \u0627\u0644\u062e\u0628\u0631\u0627\u0621 \u0627\u0644\u062a\u0627\u0646\u064a\u064a\u0646\u060c \u0641\u0647\u0648 \u062f\u0627\u064a\u0645\u0627 \u0634\u0627\u0643\u0643 \u0625\u0630\u0627 \u0643\u0627\u0646 \u0645\u0631\u0636 \u0627\u0644\u0633\u0643\u0631 \u0645\u0645\u0643\u0646 \u064a\u062a\u0639\u0627\u0644\u062c \u0648\u0644\u0627 \u0644\u0627\u060c \u0645\u0639 \u0627\u0644\u0639\u0644\u0645 \u0623\u0646 \u0627\u0644\u0646\u062a\u0627\u0626\u062c \u062f\u064a \u0645\u0644\u0647\u0627\u0634 \u0639\u0644\u0627\u0642\u0629 \u0628\u0627\u0644\u0646\u0627\u0633 \u0627\u0644\u0644\u064a \u0639\u0646\u062f\u0647\u0645 \u0645\u0631\u0636 \u0627\u0644\u0633\u0643\u0631 \u0645\u0646 \u0627\u0644\u0646\u0648\u0639 \u0627\u0644\u0623\u0648\u0644."
+            },
+            {
+              "source": "On Monday, Sara Danius, permanent secretary of the Nobel Committee for Literature at the Swedish Academy, publicly announced during a radio program on Sveriges Radio in Sweden the committee, unable to reach Bob Dylan directly about winning the 2016 Nobel Prize in Literature, had abandoned its efforts to reach him.",
+              "hypothesis": "",
+              "reference": "\u0641\u064a \u064a\u0648\u0645 \u0627\u0644\u0627\u062a\u0646\u064a\u0646\u060c \u0633\u0627\u0631\u0629 \u062f\u0627\u0646\u064a\u0648\u0633 \u0625\u0644\u0644\u064a \u0634\u063a\u0627\u0644\u0629 \u0633\u0643\u0631\u062a\u064a\u0631\u0629 \u062f\u0627\u0626\u0645\u0629 \u0644\u0644\u062c\u0646\u0629 \u0646\u0648\u0628\u0644 \u0644\u0644\u0623\u062f\u0628 \u0641\u064a \u0627\u0644\u0623\u0643\u0627\u062f\u064a\u0645\u064a\u0629 \u0627\u0644\u0633\u0648\u064a\u062f\u064a\u0629 \u0642\u0627\u0644\u062a \u0642\u062f\u0627\u0645 \u0627\u0644\u0646\u0627\u0633 \u0643\u0644\u0647\u0627 \u0641\u064a \u0628\u0631\u0646\u0627\u0645\u062c \u0625\u0630\u0627\u0639\u064a \u0639\u0644\u0649 \u0631\u0627\u062f\u064a\u0648 \u0627\u0644\u0633\u0648\u064a\u062f \u0641\u064a \u0627\u0644\u0633\u0648\u064a\u062f\u060c \u0623\u0646 \u0627\u0644\u0644\u062c\u0646\u0629 -\u0627\u0644\u062a\u064a \u0645\u062a\u0645\u0643\u0646\u062a\u0634 \u0645\u0646 \u0627\u0644\u0648\u0635\u0648\u0644 \u0639\u0644\u0637\u0648\u0644 \u0644\u0628\u0648\u0628 \u062f\u064a\u0644\u0627\u0646 \u0628\u062e\u0635\u0648\u0635 \u0627\u0644\u0641\u0648\u0632 \u0628\u062c\u0627\u0626\u0632\u0629 \u0646\u0648\u0628\u0644 \u0641\u064a \u0627\u0644\u0623\u062f\u0628 \u0633\u0646\u0629 2016 \u0623\u0648\u0642\u0641\u062a \u062c\u0647\u0648\u062f\u0647\u0627 \u0639\u0634\u0627\u0646 \u062a\u0648\u0635\u0644 \u0644\u064a\u0647."
+            },
+            {
+              "source": "Danius said, \"Right now we are doing nothing. I have called and sent emails to his closest collaborator and received very friendly replies. For now, that is certainly enough.\"",
+              "hypothesis": "",
+              "reference": "\u0642\u0627\u0644 \u062f\u0627\u0646\u064a\u0648\u0633 \"\u0645\u0634 \u0647\u0646\u062a\u062d\u0631\u0643 \u062e\u0627\u0644\u0635 \u0641\u064a \u0627\u0644\u0645\u062f\u0629 \u062f\u064a\u060c \u0648\u0623\u0646\u0627 \u0627\u062a\u0635\u0644\u062a \u0648\u0628\u0639\u062a \u0625\u064a\u0645\u064a\u0644\u0627\u062a \u0644\u0644\u0645\u062a\u0639\u0627\u0648\u0646\u064a\u0646 \u0627\u0644\u0642\u0631\u064a\u0628\u064a\u0646 \u0645\u0646\u064a \u0648\u062c\u062a\u0646\u064a \u0631\u062f\u0648\u062f \u0643\u0648\u064a\u0633\u0629 \u062e\u0627\u0644\u0635\u060c \u0648\u062f\u0627 \u0643\u0641\u0627\u064a\u0629 \u0644\u064a\u0646\u0627 \u062f\u0644\u0648\u0642\u062a\u064a\"."
+            }
+          ]
+        },
+        "eng_Latn->ben_Beng": {
+          "bleu": 0.007634326621869183,
+          "chrf": 0.0683374934718568,
+          "n": 1012,
+          "samples": [
+            {
+              "source": "\"We now have 4-month-old mice that are non-diabetic that used to be diabetic,\" he added.",
+              "hypothesis": " [33]; *love love",
+              "reference": "\"\"\"\u0986\u09ae\u09be\u09a6\u09c7\u09b0 \u098f\u0996\u09a8 \u09ea-\u09ae\u09be\u09b8-\u09ac\u09df\u09b8\u09c0 \u09a1\u09be\u09df\u09be\u09ac\u09c7\u099f\u09bf\u09b8 \u09b0\u09cb\u0997 \u099b\u09be\u09dc\u09be \u0987\u09a6\u09c1\u09b0 \u0986\u099b\u09c7 \u09af\u09c7\u0997\u09c1\u09b2\u09cb\u09b0 \u0986\u0997\u09c7 \u09a1\u09be\u09df\u09be\u09ac\u09c7\u099f\u09bf\u09b8 \u09b0\u09cb\u0997 \u099b\u09bf\u09b2,\"\" \u09a4\u09bf\u09a8\u09bf \u09af\u09cb\u0997 \u0995\u09b0\u09b2\u09c7\u09a8\u0964\""
+            },
+            {
+              "source": "Dr. Ehud Ur, professor of medicine at Dalhousie University in Halifax, Nova Scotia and chair of the clinical and scientific division of the Canadian Diabetes Association cautioned that the research is still in its early days.",
+              "hypothesis": "",
+              "reference": "\u09b9\u09c7\u09b2\u09bf\u09ab\u09cd\u09af\u09be\u0995\u09cd\u09b8\u09c7 \u09a1\u09be\u09b2\u09b9\u09cc\u09b8\u09bf \u09ac\u09bf\u09b6\u09cd\u09ac\u09ac\u09bf\u09a6\u09cd\u09af\u09be\u09b2\u09df\u09c7\u09b0 \u09ae\u09c7\u09a1\u09bf\u09b8\u09bf\u09a8 \u09ac\u09bf\u09ad\u09be\u0997\u09c7\u09b0 \u09aa\u09cd\u09b0\u09ab\u09c7\u09b8\u09b0 \u09a1\u0983 \u0987\u09b9\u09c1\u09a1 \u0986\u09b0, \u09a8\u09cb\u09ad\u09be \u09b8\u09cd\u0995\u099f\u09bf\u09df\u09be \u098f\u09ac\u0982 \u0995\u09be\u09a8\u09be\u09a1\u09bf\u09df\u09be\u09a8 \u09a1\u09be\u09df\u09be\u09ac\u09c7\u099f\u09bf\u09b8 \u098f\u09b8\u09cb\u09b8\u09bf\u09df\u09c7\u09b6\u09a8\u09c7\u09b0 \u0995\u09cd\u09b2\u09bf\u09a8\u09bf\u0995\u09cd\u09af\u09be\u09b2 \u0993 \u09ac\u09c8\u099c\u09cd\u099e\u09be\u09a8\u09bf\u0995 \u09ac\u09bf\u09ad\u09be\u0997\u09c7\u09b0 \u099a\u09c7\u09df\u09be\u09b0, \u0986\u0997\u09c7 \u09a5\u09c7\u0995\u09c7\u0987 \u09b8\u09a4\u09b0\u09cd\u0995 \u0995\u09b0\u09c7 \u09a6\u09bf\u09df\u09c7\u099b\u09bf\u09b2\u09c7\u09a8 \u09af\u09c7 \u0997\u09ac\u09c7\u09b7\u09a3\u09be \u098f\u0996\u09a8\u0993 \u09a4\u09be\u09b0 \u09b6\u09c1\u09b0\u09c1\u09b0 \u09a6\u09bf\u0995\u09c7 \u09b0\u09df\u09c7\u099b\u09c7\u0964"
+            },
+            {
+              "source": "Like some other experts, he is skeptical about whether diabetes can be cured, noting that these findings have no relevance to people who already have Type 1 diabetes.",
+              "hypothesis": " Ale, first, youtube is \u201cget tickets for were\u2026?\u201d. And then post: https://www.facebook.com/bleklruenzoch/?rel=https://bengbleklraljerin.com/",
+              "reference": "\u09ac\u09b9\u09c1\u09ae\u09c2\u09a4\u09cd\u09b0 \u09a8\u09bf\u09b0\u09be\u09ae\u09af\u09bc\u09af\u09cb\u0997\u09cd\u09af \u0995\u09bf\u09a8\u09be \u09a4\u09be \u09a8\u09bf\u09af\u09bc\u09c7 \u0985\u09a8\u09cd\u09af\u09be\u09a8\u09cd\u09af \u09ac\u09bf\u09b6\u09c7\u09b7\u099c\u09cd\u099e\u09a6\u09c7\u09b0 \u09ae\u09a4\u09cb \u09a4\u09bf\u09a8\u09bf\u0993 \u09b8\u0982\u09b6\u09af\u09bc\u09c7 \u0986\u099b\u09c7\u09a8\u0964 \u098f\u09ae\u09a8 \u09b2\u09cb\u0995 \u09af\u09be\u09a6\u09c7\u09b0 \u0986\u0997\u09c7 \u09a5\u09c7\u0995\u09c7\u0987 \u099f\u09be\u0987\u09aa 1 \u09ac\u09b9\u09c1\u09ae\u09c2\u09a4\u09cd\u09b0 \u09b0\u09cb\u0997 \u0986\u099b\u09c7, \u09a4\u09be\u09a6\u09c7\u09b0 \u09b8\u09be\u09a5\u09c7 \u098f\u0987 \u0986\u09ac\u09bf\u09b8\u09cd\u0995\u09be\u09b0\u09c7\u09b0 \u0995\u09cb\u09a8\u0993 \u09b8\u09ae\u09cd\u09aa\u09b0\u09cd\u0995 \u09a8\u09c7\u0987\u0964"
+            },
+            {
+              "source": "On Monday, Sara Danius, permanent secretary of the Nobel Committee for Literature at the Swedish Academy, publicly announced during a radio program on Sveriges Radio in Sweden the committee, unable to reach Bob Dylan directly about winning the 2016 Nobel Prize in Literature, had abandoned its efforts to reach him.",
+              "hypothesis": "",
+              "reference": "\u09b8\u09cb\u09ae\u09ac\u09be\u09b0, \u09b8\u09c1\u0987\u09a1\u09c7\u09a8\u09c7\u09b0 \u09b8\u09c7\u09ad\u09bf\u09b0\u09b8 \u09b0\u09c7\u09a1\u09bf\u0993\u09a4\u09c7 \u098f\u0995\u099f\u09bf \u0985\u09a8\u09c1\u09b7\u09cd\u09a0\u09be\u09a8\u09c7\u09b0 \u09b8\u09ae\u09df \u09b8\u09c1\u0987\u09a1\u09bf\u09b6 \u0985\u09cd\u09af\u09be\u0995\u09be\u09a1\u09c7\u09ae\u09bf\u09a4\u09c7 \u09b8\u09be\u09b9\u09bf\u09a4\u09cd\u09af\u09c7\u09b0 \u09a8\u09cb\u09ac\u09c7\u09b2 \u0995\u09ae\u09bf\u099f\u09bf\u09b0 \u09b8\u09cd\u09a5\u09be\u09df\u09c0 \u09b8\u099a\u09bf\u09ac, \u09b8\u09be\u09b0\u09be \u09a1\u09be\u09a8\u09bf\u09df\u09be\u09b8,  \u09aa\u09cd\u09b0\u0995\u09be\u09b6\u09cd\u09af\u09c7 \u0998\u09cb\u09b7\u09a3\u09be \u0995\u09b0\u09c7\u099b\u09bf\u09b2\u09c7\u09a8 \u09af\u09c7 \u0995\u09ae\u09bf\u099f\u09bf, \u09e8\u09e6\u09e7\u09ec \u09b8\u09be\u09b2\u09c7 \u09b8\u09be\u09b9\u09bf\u09a4\u09cd\u09af\u09c7 \u09a8\u09cb\u09ac\u09c7\u09b2 \u09aa\u09c1\u09b0\u09b8\u09cd\u0995\u09be\u09b0 \u09aa\u09be\u0993\u09df\u09be\u09b0 \u09ac\u09bf\u09b7\u09df\u09c7 \u09ac\u09ac \u09a1\u09bf\u09b2\u09be\u09a8\u09c7\u09b0 \u09b8\u0999\u09cd\u0997\u09c7 \u09b8\u09b0\u09be\u09b8\u09b0\u09bf \u09af\u09cb\u0997\u09be\u09af\u09cb\u0997 \u0995\u09b0\u09a4\u09c7 \u09a8\u09be \u09aa\u09c7\u09b0\u09c7, \u09a4\u09be\u0981\u09b0 \u0995\u09be\u099b\u09c7 \u09aa\u09cc\u0981\u099b\u09be\u09a8\u09cb\u09b0 \u09aa\u09cd\u09b0\u099a\u09c7\u09b7\u09cd\u099f\u09be \u09a4\u09cd\u09af\u09be\u0997 \u0995\u09b0\u09c7\u099b\u09bf\u09b2\u0964"
+            },
+            {
+              "source": "Danius said, \"Right now we are doing nothing. I have called and sent emails to his closest collaborator and received very friendly replies. For now, that is certainly enough.\"",
+              "hypothesis": " \"I handle and run just another project;) It seems that on behalf of her my department is based and epic.",
+              "reference": "\"\"\"\u09a6\u09be\u09a8\u09bf\u09af\u09bc\u09be\u09b8 \u09ac\u09b2\u09c7\u099b\u09bf\u09b2\u09c7\u09a8, \"\"\"\"\u098f\u0996\u09a8 \u0986\u09ae\u09b0\u09be \u0995\u09bf\u099b\u09c1 \u0995\u09b0\u099b\u09bf \u09a8\u09be\u0964 \u0986\u09ae\u09bf \u09a4\u09be\u09b0 \u09a8\u09bf\u0995\u099f\u09a4\u09ae \u09b8\u09b9\u09af\u09cb\u0997\u09c0\u0995\u09c7 \u0995\u09b2 \u0995\u09b0\u09c7\u099b\u09bf \u098f\u09ac\u0982 \u0987\u09ae\u09c7\u09b2 \u09aa\u09be\u09a0\u09bf\u09af\u09bc\u09c7\u099b\u09bf \u098f\u09ac\u0982 \u0996\u09c1\u09ac \u09ac\u09a8\u09cd\u09a7\u09c1\u09a4\u09cd\u09ac\u09aa\u09c2\u09b0\u09cd\u09a3 \u099c\u09ac\u09be\u09ac \u09aa\u09c7\u09af\u09bc\u09c7\u099b\u09bf\u0964 \u0986\u09aa\u09be\u09a4\u09a4, \u098f\u099f\u09bf \u09a8\u09bf\u09b6\u09cd\u099a\u0987 \u09af\u09a5\u09c7\u09b7\u09cd\u099f\u0964\"\"\"\" \"\"\""
+            }
+          ]
+        }
+      }
+    }
+  }
+}

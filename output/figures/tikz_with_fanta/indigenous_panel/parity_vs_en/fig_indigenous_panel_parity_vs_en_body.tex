@@ -1,0 +1,40 @@
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+    ybar, width=10.0cm, height=4.4cm,
+    bar width=3pt,
+    symbolic x coords={chr,crk,iu,mi},
+    xtick=data,
+    xticklabels={{Cherokee}, {Plains Cree}, {Inuktitut}, {Māori}},
+    x tick label style={font=\small},
+    ylabel={mean token parity vs en},
+    ymode=log,
+    ymin=0.1, ymax=10,
+    log ticks with fixed point,
+    ytick={0.1,1,10},
+    enlarge x limits=0.125,
+    extra y ticks={1},
+    extra y tick labels={},
+    extra y tick style={grid=major, major grid style={dashed, gray, thick}},
+    legend style={at={(1.02,1)}, anchor=north west, font=\scriptsize, draw=none, fill=none},
+    axis y line*=left, axis x line*=bottom,
+]
+\addplot+[ybar, fill=openaiCol, draw=openaiCol] table [x=lang, y=parity] {figures/tikz_with_fanta/indigenous_panel/parity_vs_en/bar_indigenous_panel_parity_vs_en_OpenAI_tiktoken.dat};
+\addlegendentry{OpenAI/tiktoken}
+\addplot+[ybar, fill=chinaCol, draw=chinaCol] table [x=lang, y=parity] {figures/tikz_with_fanta/indigenous_panel/parity_vs_en/bar_indigenous_panel_parity_vs_en_Chinese_labs.dat};
+\addlegendentry{Chinese labs}
+\addplot+[ybar, fill=metaCol, draw=metaCol] table [x=lang, y=parity] {figures/tikz_with_fanta/indigenous_panel/parity_vs_en/bar_indigenous_panel_parity_vs_en_Meta_Llama.dat};
+\addlegendentry{Meta/Llama}
+\addplot+[ybar, fill=encCol, draw=encCol] table [x=lang, y=parity] {figures/tikz_with_fanta/indigenous_panel/parity_vs_en/bar_indigenous_panel_parity_vs_en_Encoder-only.dat};
+\addlegendentry{Encoder-only}
+\addplot+[ybar, fill=anthropicCol, draw=anthropicCol] table [x=lang, y=parity] {figures/tikz_with_fanta/indigenous_panel/parity_vs_en/bar_indigenous_panel_parity_vs_en_Anthropic.dat};
+\addlegendentry{Anthropic}
+\addplot+[ybar, fill=oursCol, draw=oursCol] table [x=lang, y=parity] {figures/tikz_with_fanta/indigenous_panel/parity_vs_en/bar_indigenous_panel_parity_vs_en_This_work.dat};
+\addlegendentry{This work}
+\addplot+[ybar, fill=reproCol, draw=reproCol] table [x=lang, y=parity] {figures/tikz_with_fanta/indigenous_panel/parity_vs_en/bar_indigenous_panel_parity_vs_en_Reproduced_baselines.dat};
+\addlegendentry{Reproduced baselines}
+\addplot+[ybar, fill=otherCol, draw=otherCol] table [x=lang, y=parity] {figures/tikz_with_fanta/indigenous_panel/parity_vs_en/bar_indigenous_panel_parity_vs_en_Other.dat};
+\addlegendentry{Other}
+\end{axis}
+\end{tikzpicture}%
+}

@@ -1,0 +1,159 @@
+% House style v2 for tables and pgfplots figures. ONE place for the palette, the sizes and the axis/series styles of every figure:
+% change a colour or a size here and every figure follows. Generated figure bodies use only the names defined below (col*, hs *, \hs*).
+% Usage in the preamble: \usepackage{house_style}   (needs booktabs, caption, pgfplots; loaded here)
+\ProvidesPackage{house_style}
+\RequirePackage{booktabs}
+\RequirePackage{caption}
+\RequirePackage{array}
+\RequirePackage{pgfplots}
+\RequirePackage{pgfplotstable}
+\RequirePackage{xcolor}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots, statistics, fillbetween}
+\usetikzlibrary{intersections, positioning, arrows.meta, fit, backgrounds, calc}
+
+% ---- tables: double rule above and below, a thin rule under the header, no vertical rules, caption above ----
+\renewcommand{\toprule}{\specialrule{0.5pt}{0pt}{1.4pt}\specialrule{0.5pt}{0pt}{3pt}}
+\renewcommand{\midrule}{\specialrule{0.4pt}{2pt}{3pt}}
+\renewcommand{\bottomrule}{\specialrule{0.5pt}{3pt}{1.4pt}\specialrule{0.5pt}{0pt}{0pt}}
+\renewcommand{\arraystretch}{1.15}
+\captionsetup[table]{position=above, skip=6pt}
+\captionsetup[figure]{position=below, skip=6pt}
+% significance / footnote helpers: \sig marks a value, tablenotes go in a small block under the table
+\newcommand{\sig}{\textsuperscript{*}}
+\newcommand{\tablenote}[1]{\par\vspace{3pt}{\footnotesize #1\par}}
+
+
+% ============================================================
+% FIGURES: palette (moved here from main.tex; \providecolor keeps an existing definition, so delete the block in main.tex)
+% ============================================================
+% ============================================================
+% FIGURE COLOURS
+% ============================================================
+
+% Tokenizer families
+\providecolor{openaiCol}{RGB}{46,110,107}
+\providecolor{anthropicCol}{RGB}{176,138,85}
+\providecolor{metaCol}{RGB}{74,111,165}
+\providecolor{chinaCol}{RGB}{166,80,65}
+\providecolor{otherCol}{RGB}{133,86,146}
+\providecolor{encCol}{RGB}{140,136,128}
+\providecolor{oursCol}{RGB}{28,43,54}
+\providecolor{reproCol}{RGB}{184,104,72}
+\providecolor{baseBpeCol}{RGB}{93,119,125}
+\providecolor{baseMagnetCol}{RGB}{116,128,76}
+\providecolor{baseMantaCol}{RGB}{177,105,113}
+\providecolor{baseParityBpeCol}{RGB}{155,128,61}
+\providecolor{baseSuperbpeCol}{RGB}{61,119,132}
+
+% Ordinal resource levels
+\providecolor{level0}{RGB}{22,55,112}
+\providecolor{level1}{RGB}{72,82,108}
+\providecolor{level2}{RGB}{108,109,114}
+\providecolor{level3}{RGB}{143,138,120}
+\providecolor{level4}{RGB}{182,169,111}
+\providecolor{level5}{RGB}{223,202,87}
+
+\colorlet{boxcolor0}{level0}
+\colorlet{boxcolor1}{level2}
+\colorlet{boxcolor2}{level3}
+\colorlet{boxcolor3}{level5}
+
+% Heatmap
+\providecolor{heat0}{RGB}{0,34,78}
+\providecolor{heat1}{RGB}{0,39,88}
+\providecolor{heat2}{RGB}{0,44,100}
+\providecolor{heat3}{RGB}{0,48,111}
+\providecolor{heat4}{RGB}{12,52,112}
+\providecolor{heat5}{RGB}{26,56,111}
+\providecolor{heat6}{RGB}{38,61,110}
+\providecolor{heat7}{RGB}{46,65,109}
+\providecolor{heat8}{RGB}{54,70,108}
+\providecolor{heat9}{RGB}{62,75,108}
+\providecolor{heat10}{RGB}{68,79,108}
+\providecolor{heat11}{RGB}{75,84,108}
+\providecolor{heat12}{RGB}{81,88,109}
+\providecolor{heat13}{RGB}{87,93,109}
+\providecolor{heat14}{RGB}{93,97,110}
+\providecolor{heat15}{RGB}{99,102,112}
+\providecolor{heat16}{RGB}{105,107,113}
+\providecolor{heat17}{RGB}{110,111,115}
+\providecolor{heat18}{RGB}{116,116,117}
+\providecolor{heat19}{RGB}{121,121,119}
+\providecolor{heat20}{RGB}{127,126,120}
+\providecolor{heat21}{RGB}{133,130,121}
+\providecolor{heat22}{RGB}{140,136,120}
+\providecolor{heat23}{RGB}{146,140,120}
+\providecolor{heat24}{RGB}{152,146,119}
+\providecolor{heat25}{RGB}{159,151,117}
+\providecolor{heat26}{RGB}{165,156,116}
+\providecolor{heat27}{RGB}{172,161,114}
+\providecolor{heat28}{RGB}{179,166,112}
+\providecolor{heat29}{RGB}{186,172,109}
+\providecolor{heat30}{RGB}{192,177,106}
+\providecolor{heat31}{RGB}{199,183,103}
+\providecolor{heat32}{RGB}{207,189,98}
+\providecolor{heat33}{RGB}{213,194,94}
+\providecolor{heat34}{RGB}{221,200,88}
+\providecolor{heat35}{RGB}{228,206,83}
+\providecolor{heat36}{RGB}{235,212,75}
+\providecolor{heat37}{RGB}{242,218,68}
+\providecolor{heat38}{RGB}{251,225,56}
+\providecolor{heat39}{RGB}{254,232,56}
+
+% Figure neutrals
+\providecolor{gridcol}{gray}{0.90}
+\providecolor{axiscol}{gray}{0.52}
+\providecolor{annotcol}{gray}{0.48}
+
+% Semantic names: figures refer to these, never to the raw palette entries.
+\colorlet{colFanta}{oursCol}            % FANTa, the method of the thesis, in every figure
+\colorlet{colBpe}{baseBpeCol}           % BPE (128k)
+\colorlet{colSuperbpe}{baseSuperbpeCol}
+\colorlet{colParity}{baseParityBpeCol}  % parity-aware BPE (official and extension)
+\colorlet{colRef}{annotcol}             % reference lines, chance levels
+\colorlet{colDataA}{oursCol!35}         % FANTa's training data: text set
+\colorlet{colDataB}{oursCol!75}         % FANTa's training data: parallel set
+\colorlet{colFill}{oursCol!35}          % fill of boxes and bars of the FANTa series
+
+% Sizes (change here): a full-width figure and a half-width panel
+\newcommand{\hsWidth}{\linewidth}
+\newcommand{\hsHalf}{0.48\linewidth}
+\newcommand{\hsHeight}{5.5cm}
+\newcommand{\hsPanelHeight}{4.2cm}
+
+% ============================================================
+% FIGURES: axis and series styles
+% ============================================================
+\pgfplotsset{
+  every axis/.append style={
+    width=\hsWidth, height=\hsHeight,
+    tick align=outside, tick pos=left, axis x line*=bottom, axis y line*=left,
+    axis line style={axiscol, line width=0.4pt}, tick style={axiscol, line width=0.4pt},
+    major tick length=3pt, minor tick length=0pt,
+    ymajorgrids=true, xmajorgrids=false, grid style={gridcol, line width=0.3pt},
+    label style={font=\small}, tick label style={font=\scriptsize, color=black!72},
+    title style={font=\small\bfseries, align=center},
+    legend cell align=left,
+    legend style={font=\scriptsize, draw=none, fill=none, row sep=1pt, column sep=6pt,
+                  at={(0.5,1.03)}, anchor=south, legend columns=3},
+  },
+  hs panel/.style={width=\hsHalf, height=\hsPanelHeight},          % a panel of a two-column figure
+  hs minipanel/.style={width=\linewidth, height=\hsPanelHeight},   % a panel inside a minipage of half the text width
+  hs ours/.style={solid, color=colFanta, line width=1.25pt, mark=*, mark size=2pt, mark options={solid, fill=colFanta}},
+  hs bpe/.style={solid, color=colBpe, line width=0.9pt, mark=square*, mark size=1.7pt, mark options={solid, fill=colBpe}},
+  hs superbpe/.style={solid, color=colSuperbpe, line width=0.9pt, mark=triangle*, mark size=1.9pt, mark options={solid, fill=colSuperbpe}},
+  hs parity/.style={solid, color=colParity, line width=0.9pt, mark=diamond*, mark size=2pt, mark options={solid, fill=colParity}},
+  hs ref/.style={color=colRef, line width=0.55pt, dashed, mark=none},
+  hs box/.style={fill=#1!35, draw=#1, line width=0.6pt, mark=*, mark size=1.1pt, mark options={fill=#1, draw=#1, solid}},  % hs box=<colour>
+  hs box ours/.style={hs box=colFanta},
+  hs box bpe/.style={hs box=colBpe},
+  hs bar ours/.style={fill=colFanta!35, draw=colFanta},
+  hs bar bpe/.style={fill=colBpe!35, draw=colBpe},
+  hs band/.style={fill opacity=0.18, draw=none},                    % a min-max band behind lines
+  % kept from the old main.tex block, so that figures written for it keep working
+  ours/.style={color=colFanta, line width=1.25pt, mark size=2.1pt},
+  competitor/.style={line width=0.75pt, mark size=1.7pt},
+  reference/.style={color=colRef, line width=0.55pt, dashed},
+}
+\tikzset{hs label/.style={font=\tiny, anchor=south west, inner sep=1pt}}  % \node[hs label] at (axis cs:x,y) {name};

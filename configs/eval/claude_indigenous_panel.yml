@@ -1,0 +1,9 @@
+model: "claude-opus-5"
+rpm: 90
+max_workers: 25
+eval_data_source: indigenous_panel
+max_samples_per_pair: 2000
+output: output/results/claude_indigenous_panel.json
+checkpoint_dir: output/results/claude_indigenous_panel.checkpoint
+use_wandb: true
+run_name: claude_tokenizer_indigenous_panel_v2_capped

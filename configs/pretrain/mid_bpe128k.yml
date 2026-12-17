@@ -1,0 +1,15 @@
+shard_dir: /pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/pretrain_data/mix_mid_bpe/final
+model_size: medium
+seq_len: 2048
+per_device_batch_size: 4
+grad_accum_steps: 16
+total_steps: 11460
+learning_rate: 0.0003
+beta2: 0.95
+warmup_ratio: 0.01
+output_dir: checkpoints/pretrain_mid_bpe128k
+use_wandb: true
+run_name: mid_bpe128k
+resume_from: ""
+save_steps: 2000
+eval_interval: 1000

@@ -1,0 +1,352 @@
+{
+  "label": "bpe_final_lm_mhellaswag",
+  "tasks": [
+    "hellaswag_multilingual"
+  ],
+  "checkpoint": "checkpoints/pretrain_mix52b_bpe128k/final.pt",
+  "system": "bpe",
+  "tokenizer_checkpoint": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/tokenizers/bpe_128k.json",
+  "num_fewshot": 8,
+  "results": {
+    "hellaswag_ar": {
+      "name": "hellaswag_ar",
+      "alias": "hellaswag_ar",
+      "sample_len": 1000,
+      "acc,none": 0.262,
+      "acc_stderr,none": 0.013912208651021217,
+      "acc_norm,none": 0.294,
+      "acc_norm_stderr,none": 0.014414290540008265
+    },
+    "hellaswag_bn": {
+      "name": "hellaswag_bn",
+      "alias": "hellaswag_bn",
+      "sample_len": 1000,
+      "acc,none": 0.251,
+      "acc_stderr,none": 0.013718133516888775,
+      "acc_norm,none": 0.257,
+      "acc_norm_stderr,none": 0.013825416526895026
+    },
+    "hellaswag_ca": {
+      "name": "hellaswag_ca",
+      "alias": "hellaswag_ca",
+      "sample_len": 1000,
+      "acc,none": 0.306,
+      "acc_stderr,none": 0.014580006055436896,
+      "acc_norm,none": 0.317,
+      "acc_norm_stderr,none": 0.014721675438880174
+    },
+    "hellaswag_da": {
+      "name": "hellaswag_da",
+      "alias": "hellaswag_da",
+      "sample_len": 1000,
+      "acc,none": 0.29,
+      "acc_stderr,none": 0.014356395999905621,
+      "acc_norm,none": 0.341,
+      "acc_norm_stderr,none": 0.01499813134840284
+    },
+    "hellaswag_de": {
+      "name": "hellaswag_de",
+      "alias": "hellaswag_de",
+      "sample_len": 1000,
+      "acc,none": 0.283,
+      "acc_stderr,none": 0.01425181090648182,
+      "acc_norm,none": 0.3,
+      "acc_norm_stderr,none": 0.014498627873361335
+    },
+    "hellaswag_es": {
+      "name": "hellaswag_es",
+      "alias": "hellaswag_es",
+      "sample_len": 1000,
+      "acc,none": 0.277,
+      "acc_stderr,none": 0.014158794845306273,
+      "acc_norm,none": 0.34,
+      "acc_norm_stderr,none": 0.014987482264363972
+    },
+    "hellaswag_eu": {
+      "name": "hellaswag_eu",
+      "alias": "hellaswag_eu",
+      "sample_len": 1000,
+      "acc,none": 0.253,
+      "acc_stderr,none": 0.013754278613587126,
+      "acc_norm,none": 0.293,
+      "acc_norm_stderr,none": 0.014399942998441292
+    },
+    "hellaswag_fr": {
+      "name": "hellaswag_fr",
+      "alias": "hellaswag_fr",
+      "sample_len": 1000,
+      "acc,none": 0.289,
+      "acc_stderr,none": 0.014341711358296287,
+      "acc_norm,none": 0.344,
+      "acc_norm_stderr,none": 0.015029633724408919
+    },
+    "hellaswag_gu": {
+      "name": "hellaswag_gu",
+      "alias": "hellaswag_gu",
+      "sample_len": 1000,
+      "acc,none": 0.236,
+      "acc_stderr,none": 0.013434451402438602,
+      "acc_norm,none": 0.288,
+      "acc_norm_stderr,none": 0.014326941797231579
+    },
+    "hellaswag_hi": {
+      "name": "hellaswag_hi",
+      "alias": "hellaswag_hi",
+      "sample_len": 1000,
+      "acc,none": 0.258,
+      "acc_stderr,none": 0.013842963108656601,
+      "acc_norm,none": 0.306,
+      "acc_norm_stderr,none": 0.014580006055436896
+    },
+    "hellaswag_hr": {
+      "name": "hellaswag_hr",
+      "alias": "hellaswag_hr",
+      "sample_len": 1000,
+      "acc,none": 0.295,
+      "acc_stderr,none": 0.014428554438445427,
+      "acc_norm,none": 0.33,
+      "acc_norm_stderr,none": 0.014876872027456621
+    },
+    "hellaswag_hu": {
+      "name": "hellaswag_hu",
+      "alias": "hellaswag_hu",
+      "sample_len": 1000,
+      "acc,none": 0.276,
+      "acc_stderr,none": 0.01414298497574059,
+      "acc_norm,none": 0.321,
+      "acc_norm_stderr,none": 0.01477082181793475
+    },
+    "hellaswag_hy": {
+      "name": "hellaswag_hy",
+      "alias": "hellaswag_hy",
+      "sample_len": 1000,
+      "acc,none": 0.24,
+      "acc_stderr,none": 0.013512312258920847,
+      "acc_norm,none": 0.285,
+      "acc_norm_stderr,none": 0.014282120955200562
+    },
+    "hellaswag_id": {
+      "name": "hellaswag_id",
+      "alias": "hellaswag_id",
+      "sample_len": 1000,
+      "acc,none": 0.279,
+      "acc_stderr,none": 0.014190150117611877,
+      "acc_norm,none": 0.323,
+      "acc_norm_stderr,none": 0.014794927843348541
+    },
+    "hellaswag_it": {
+      "name": "hellaswag_it",
+      "alias": "hellaswag_it",
+      "sample_len": 1000,
+      "acc,none": 0.285,
+      "acc_stderr,none": 0.014282120955200562,
+      "acc_norm,none": 0.327,
+      "acc_norm_stderr,none": 0.014842213153411162
+    },
+    "hellaswag_kn": {
+      "name": "hellaswag_kn",
+      "alias": "hellaswag_kn",
+      "sample_len": 1000,
+      "acc,none": 0.258,
+      "acc_stderr,none": 0.013842963108656601,
+      "acc_norm,none": 0.283,
+      "acc_norm_stderr,none": 0.01425181090648182
+    },
+    "hellaswag_ml": {
+      "name": "hellaswag_ml",
+      "alias": "hellaswag_ml",
+      "sample_len": 1000,
+      "acc,none": 0.228,
+      "acc_stderr,none": 0.013273740700804434,
+      "acc_norm,none": 0.273,
+      "acc_norm_stderr,none": 0.014095022868717513
+    },
+    "hellaswag_mr": {
+      "name": "hellaswag_mr",
+      "alias": "hellaswag_mr",
+      "sample_len": 1000,
+      "acc,none": 0.24,
+      "acc_stderr,none": 0.013512312258920847,
+      "acc_norm,none": 0.272,
+      "acc_norm_stderr,none": 0.014078856992462642
+    },
+    "hellaswag_ne": {
+      "name": "hellaswag_ne",
+      "alias": "hellaswag_ne",
+      "sample_len": 1000,
+      "acc,none": 0.258,
+      "acc_stderr,none": 0.013842963108656601,
+      "acc_norm,none": 0.295,
+      "acc_norm_stderr,none": 0.014428554438445427
+    },
+    "hellaswag_nl": {
+      "name": "hellaswag_nl",
+      "alias": "hellaswag_nl",
+      "sample_len": 1000,
+      "acc,none": 0.291,
+      "acc_stderr,none": 0.014370995982378034,
+      "acc_norm,none": 0.323,
+      "acc_norm_stderr,none": 0.014794927843348541
+    },
+    "hellaswag_pt": {
+      "name": "hellaswag_pt",
+      "alias": "hellaswag_pt",
+      "sample_len": 1000,
+      "acc,none": 0.279,
+      "acc_stderr,none": 0.014190150117611877,
+      "acc_norm,none": 0.333,
+      "acc_norm_stderr,none": 0.014910846164230029
+    },
+    "hellaswag_ro": {
+      "name": "hellaswag_ro",
+      "alias": "hellaswag_ro",
+      "sample_len": 1000,
+      "acc,none": 0.27,
+      "acc_stderr,none": 0.01404625563263382,
+      "acc_norm,none": 0.297,
+      "acc_norm_stderr,none": 0.01445683229480096
+    },
+    "hellaswag_ru": {
+      "name": "hellaswag_ru",
+      "alias": "hellaswag_ru",
+      "sample_len": 1000,
+      "acc,none": 0.242,
+      "acc_stderr,none": 0.013550631705556003,
+      "acc_norm,none": 0.292,
+      "acc_norm_stderr,none": 0.014385511563477432
+    },
+    "hellaswag_sk": {
+      "name": "hellaswag_sk",
+      "alias": "hellaswag_sk",
+      "sample_len": 1000,
+      "acc,none": 0.301,
+      "acc_stderr,none": 0.01451239503354321,
+      "acc_norm,none": 0.326,
+      "acc_norm_stderr,none": 0.014830507204541047
+    },
+    "hellaswag_sr": {
+      "name": "hellaswag_sr",
+      "alias": "hellaswag_sr",
+      "sample_len": 1000,
+      "acc,none": 0.295,
+      "acc_stderr,none": 0.014428554438445427,
+      "acc_norm,none": 0.338,
+      "acc_norm_stderr,none": 0.014965960710224385
+    },
+    "hellaswag_sv": {
+      "name": "hellaswag_sv",
+      "alias": "hellaswag_sv",
+      "sample_len": 1000,
+      "acc,none": 0.288,
+      "acc_stderr,none": 0.014326941797231579,
+      "acc_norm,none": 0.317,
+      "acc_norm_stderr,none": 0.014721675438880174
+    },
+    "hellaswag_ta": {
+      "name": "hellaswag_ta",
+      "alias": "hellaswag_ta",
+      "sample_len": 1000,
+      "acc,none": 0.244,
+      "acc_stderr,none": 0.013588548437881386,
+      "acc_norm,none": 0.279,
+      "acc_norm_stderr,none": 0.014190150117611877
+    },
+    "hellaswag_te": {
+      "name": "hellaswag_te",
+      "alias": "hellaswag_te",
+      "sample_len": 1000,
+      "acc,none": 0.25,
+      "acc_stderr,none": 0.013699915608779773,
+      "acc_norm,none": 0.276,
+      "acc_norm_stderr,none": 0.01414298497574059
+    },
+    "hellaswag_uk": {
+      "name": "hellaswag_uk",
+      "alias": "hellaswag_uk",
+      "sample_len": 1000,
+      "acc,none": 0.255,
+      "acc_stderr,none": 0.013790038620872863,
+      "acc_norm,none": 0.282,
+      "acc_norm_stderr,none": 0.014236526215291378
+    },
+    "hellaswag_vi": {
+      "name": "hellaswag_vi",
+      "alias": "hellaswag_vi",
+      "sample_len": 1000,
+      "acc,none": 0.296,
+      "acc_stderr,none": 0.01444273494157504,
+      "acc_norm,none": 0.301,
+      "acc_norm_stderr,none": 0.01451239503354321
+    }
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-11-18T08:59:13+00:00",
+    "git": {
+      "commit": "510f355b37a8be3984937db62ee5b4a1f2d2b692",
+      "branch": "main",
+      "dirty": false,
+      "untracked": 139
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/pretrain_mix52b_bpe128k/final.pt",
+      "sha256": "1cf03e5695b7ab93a917c9d7250453f8b170ed45d5ecb9a932d8202f021905f9",
+      "size_bytes": 38321264363
+    },
+    "vocab_json": null,
+    "lineage": null,
+    "wandb": {
+      "run_id": "qfyws4cc",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/qfyws4cc",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "8896184",
+      "job_name": "bpe_final_lm_mhellaswag",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n916",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": null,
+      "benchmarks": [
+        "hellaswag_multilingual"
+      ],
+      "num_fewshot": 8,
+      "limit": 1000
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7935958/shard_data",
+        "schema_version": 1,
+        "spec_name": null,
+        "spec_hash": null,
+        "spec_role": null,
+        "git_commit": null,
+        "tokenizer_checkpoint_sha256": null,
+        "vocab_json_sha256": null,
+        "vocab_size": 128001,
+        "total_tokens": 51832488404,
+        "num_docs": 88172528,
+        "per_source": null
+      },
+      "spec_hash": null,
+      "git": {
+        "commit": "9699e6a8eb4d062ca64ff15998ba788db09c60e9",
+        "branch": "main",
+        "dirty": false,
+        "untracked": 127
+      },
+      "step": 49432,
+      "vocab_json": null
+    },
+    "lineage_notes": [
+      "model's training shards_meta not available: tokenizer/vocab not verified against the training data"
+    ]
+  }
+}

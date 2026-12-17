@@ -1,0 +1,153 @@
+{
+ "gate": "G0b",
+ "promote": [
+  {
+   "candidate": "m5_a0.2",
+   "run": "m5_a0.2_s0",
+   "metrics": {
+    "oov_token_share": 0.2570249722356052,
+    "oov_byte_share": 0.4597673714666388,
+    "oov_token_share_worst": 0.42713613235279757,
+    "oov_token_share_p90": 0.3445492595913608,
+    "oov_byte_share_worst": 0.7280355409995148,
+    "compression": 6.100930220870349,
+    "compression_flores": 6.653755446455939,
+    "heldout_compression": 5.509400062907361,
+    "compression_worst": 3.515544479767308,
+    "compression_best": 17.178172160331467,
+    "compression_max_over_median": 3.2830013545292225,
+    "compression_p10": 4.3375444759583734,
+    "heldout_compression_worst": 2.7999656414062284,
+    "heldout_compression_best": 10.500464277186746,
+    "tokens_per_kb": 167.84325716380965,
+    "tokens_per_kb_heldout": 185.8641573143675,
+    "fertility": 1.7379198667688698,
+    "fertility_worst": 16.744962884411454,
+    "fertility_heldout": 2.208453220109694,
+    "renyi_macro": 0.4035934840830637,
+    "gini": 0.07905250284668125,
+    "gini_flores": 0.07120386632405493,
+    "parity_spread": 2.6355447352404138,
+    "parity_spread_flores": 2.027306468716861,
+    "parity_worst": 1.5717604355716877,
+    "parity_best": 0.5963702359346642,
+    "parity_max_over_min": 2.6355447352404138,
+    "morph_f1": 0.0016264028830199207,
+    "morph_med": 0.995426058460222,
+    "morph_precision": 0.05106199506399199,
+    "morph_recall": 0.0010420138339011314,
+    "morphscore": 0.07743108119100761,
+    "morphscore_precision": 0.06086527415344149,
+    "morphscore_all_boundaries": 0.06789878629039545,
+    "morphscore_kept": null,
+    "morphscore_excluded": null,
+    "morphscore_languages": 53.0,
+    "morph_f1_all": 0.0073968865701849115,
+    "morph_f1_outside_mix": 0.01875170930944505,
+    "morph_languages_in_mix": 61.0,
+    "morph_languages_outside_mix": 31.0,
+    "morph_med_all": 0.9833647578500901,
+    "morph_med_outside_mix": 0.9596312308430567,
+    "morph_precision_all": 0.07508593753385184,
+    "morph_precision_outside_mix": 0.12235885658744707,
+    "morph_recall_all": 0.005185100511981246,
+    "morph_recall_outside_mix": 0.013337625910784055,
+    "morphscore_all": 0.06824302841505252,
+    "morphscore_outside_mix": 0.04699565637065637
+   }
+  },
+  {
+   "candidate": "m5_a0.5",
+   "run": "m5_a0.5_s0",
+   "metrics": {
+    "oov_token_share": 0.26522042654677525,
+    "oov_byte_share": 0.47397966374636274,
+    "oov_token_share_worst": 0.4257563771204457,
+    "oov_token_share_p90": 0.35619658807155014,
+    "oov_byte_share_worst": 0.7121859599828136,
+    "compression": 5.825443566235673,
+    "compression_flores": 6.24153966922145,
+    "heldout_compression": 5.854080199222045,
+    "compression_worst": 3.6098487852646635,
+    "compression_best": 15.277530927410437,
+    "compression_max_over_median": 2.996650890048948,
+    "compression_p10": 4.061052992265889,
+    "heldout_compression_worst": 3.3970467197414105,
+    "heldout_compression_best": 11.421551140730205,
+    "tokens_per_kb": 175.78060594992522,
+    "tokens_per_kb_heldout": 174.92073308733976,
+    "fertility": 1.8181554045662485,
+    "fertility_worst": 17.34764397905759,
+    "fertility_heldout": 2.059278641914882,
+    "renyi_macro": 0.38633167976712224,
+    "gini": 0.1062974841984317,
+    "gini_flores": 0.08679737718029762,
+    "parity_spread": 3.468346573982125,
+    "parity_spread_flores": 2.1977719528178246,
+    "parity_worst": 2.071698672796026,
+    "parity_best": 0.5973159338622378,
+    "parity_max_over_min": 3.468346573982125,
+    "morph_f1": 0.0018821165344228704,
+    "morph_med": 0.9951618974946556,
+    "morph_precision": 0.03944021614552415,
+    "morph_recall": 0.0011142599800669933,
+    "morphscore": 0.03502423546638972,
+    "morphscore_precision": 0.04372707691925833,
+    "morphscore_all_boundaries": 0.04391117271800299,
+    "morphscore_kept": null,
+    "morphscore_excluded": null,
+    "morphscore_languages": 54.0,
+    "morph_f1_all": 0.006995395033869515,
+    "morph_f1_outside_mix": 0.017057007565038716,
+    "morph_languages_in_mix": 61.0,
+    "morph_languages_outside_mix": 31.0,
+    "morph_med_all": 0.9837010306955009,
+    "morph_med_outside_mix": 0.9611490024778093,
+    "morph_precision_all": 0.0694283217938186,
+    "morph_precision_outside_mix": 0.1284371748436883,
+    "morph_recall_all": 0.004609581704329623,
+    "morph_recall_outside_mix": 0.011487472839168992,
+    "morphscore_all": 0.0431752726206095,
+    "morphscore_outside_mix": 0.06253398586188146
+   }
+  }
+ ],
+ "rule": {
+  "promote": 2,
+  "constraints": [
+   {
+    "name": "oov_token_share_below_10pct",
+    "metric": "oov_token_share",
+    "compare": "absolute",
+    "op": "<=",
+    "value": 0.1
+   }
+  ],
+  "rank_by": {
+   "metric": "morph_f1",
+   "direction": "max"
+  },
+  "tie_break": [
+   {
+    "metric": "oov_token_share",
+    "direction": "min"
+   }
+  ],
+  "tie_epsilon": 0.005
+ },
+ "ranked": [
+  "m0_a0.2",
+  "m5_a0.2",
+  "m5_a0.5"
+ ],
+ "partial": false,
+ "manual": true,
+ "chosen": [
+  "m5_a0.2",
+  "m5_a0.5"
+ ],
+ "rule_suggestion": [],
+ "decided_at": "2026-10-21T08:43:55+00:00",
+ "manifest_hash": "19ac2916e6de4000f6bbf2d5e0a6f0c515dcb6bfddf9cc94b5847c5abb64c9ed",
+ "auto": false
+}

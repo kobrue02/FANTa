@@ -1,0 +1,52 @@
+{
+  "label": "oovenc_smoke_t963",
+  "results": {
+    "sib200_eng_Latn": {
+      "acc,none": 0.42424242424242425,
+      "macro_f1,none": 0.3629621673230696
+    },
+    "sib200_deu_Latn": {
+      "acc,none": 0.24242424242424243,
+      "macro_f1,none": 0.1931018410031456
+    },
+    "sib200_tur_Latn": {
+      "acc,none": 0.1717171717171717,
+      "macro_f1,none": 0.11741704254218158
+    },
+    "sib200_rus_Cyrl": {
+      "acc,none": 0.26262626262626265,
+      "macro_f1,none": 0.1852081741787624
+    },
+    "sib200_arb_Arab": {
+      "acc,none": 0.12745098039215685,
+      "macro_f1,none": 0.0905281338466688
+    },
+    "sib200_hin_Deva": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.10253968253968253
+    },
+    "sib200_kan_Knda": {
+      "acc,none": 0.08080808080808081,
+      "macro_f1,none": 0.06330497459529717
+    },
+    "sib200_swh_Latn": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.12277001649823949
+    },
+    "sib200_cym_Latn": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.13884726384726384
+    },
+    "sib200_amh_Ethi": {
+      "acc,none": 0.1717171717171717,
+      "macro_f1,none": 0.07974199713330148
+    },
+    "sib200_sin_Sinh": {
+      "acc,none": 0.10101010101010101,
+      "macro_f1,none": 0.04881932015151675
+    }
+  },
+  "checkpoint": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/checkpoints/oovenc_smoke_t963/final.pt",
+  "train_config": "eng_Latn",
+  "epochs": 10
+}

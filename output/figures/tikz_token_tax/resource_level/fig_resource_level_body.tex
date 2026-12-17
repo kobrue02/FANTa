@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={Linguistic resource level (Joshi et al. 2020)},
+    ylabel={Mean token parity vs English},
+    xtick={0,1,2,3,4,5},
+    xticklabels={{0: Left-Behinds}, {1: Scraping-Bys}, {2: Hopefuls}, {3: Rising Stars}, {4: Underdogs}, {5: Winners}},
+]
+\addplot+[solid, color=openaiCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_token_tax/resource_level/resourcelevel_family_OpenAI_tiktoken.dat};
+\addlegendentry{OpenAI/tiktoken}
+\addplot+[solid, color=chinaCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_token_tax/resource_level/resourcelevel_family_Chinese_labs.dat};
+\addlegendentry{Chinese labs}
+\addplot+[solid, color=metaCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_token_tax/resource_level/resourcelevel_family_Meta_Llama.dat};
+\addlegendentry{Meta/Llama}
+\addplot+[solid, color=encCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_token_tax/resource_level/resourcelevel_family_Encoder-only.dat};
+\addlegendentry{Encoder-only}
+\addplot+[solid, color=anthropicCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_token_tax/resource_level/resourcelevel_family_Anthropic.dat};
+\addlegendentry{Anthropic}
+\addplot+[solid, color=otherCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_token_tax/resource_level/resourcelevel_family_Other.dat};
+\addlegendentry{Other}
+\end{axis}
+\end{tikzpicture}

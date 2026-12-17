@@ -1,0 +1,8 @@
+model: "claude-opus-5"
+rpm: 90
+max_workers: 25
+eval_data_source: bouquet_test
+output: output/results/claude_comparison.json
+checkpoint_dir: output/results/claude_comparison.checkpoint
+use_wandb: true
+run_name: claude_tokenizer_v1

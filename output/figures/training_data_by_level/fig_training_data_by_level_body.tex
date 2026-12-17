@@ -1,0 +1,13 @@
+\begin{tikzpicture}
+\begin{axis}[
+    ybar stacked, bar width=18pt,
+    xtick={0,1,2,3,4,5}, xticklabels={{0\\{\tiny(45 lang.)}},{1\\{\tiny(114 lang.)}},{2\\{\tiny(17 lang.)}},{3\\{\tiny(28 lang.)}},{4\\{\tiny(18 lang.)}},{5\\{\tiny(17 lang.)}}}, xticklabel style={align=center},
+    xlabel={Resource level}, ylabel={Training samples}, ymin=0, scaled y ticks=false,
+    yticklabel={\pgfmathprintnumber[fixed, precision=0, 1000 sep={\,}]{\tick}},
+]
+\addplot+[ybar stacked, fill=colDataA, draw=colDataA] coordinates {(0,1700) (1,23357) (2,5700) (3,15400) (4,10800) (5,4100)};
+\addlegendentry{Non-parallel (text set)}
+\addplot+[ybar stacked, fill=colDataB, draw=colDataB] coordinates {(0,11818) (1,22008) (2,6084) (3,5678) (4,5189) (5,58990)};
+\addlegendentry{Parallel (anchor set)}
+\end{axis}
+\end{tikzpicture}

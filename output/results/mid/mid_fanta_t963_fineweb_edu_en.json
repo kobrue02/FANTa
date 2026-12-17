@@ -1,0 +1,20 @@
+{
+  "languages": {
+    "en": {
+      "nats": 1149771.4907226562,
+      "bytes": 1277461,
+      "targets": 248726.0,
+      "bits_per_byte": 1.2984894472873043,
+      "in_vocab_nats": 503568.5859375,
+      "oov_decision_nats": 68750.19384765625,
+      "oov_byte_nats": 577452.7109375,
+      "oov_span_bytes": 656481.0,
+      "oov_targets": 82483.0
+    }
+  },
+  "pooled_bits_per_byte": 1.2984894472873043,
+  "mean_bits_per_byte": 1.2984894472873043,
+  "max_over_min": 1.0,
+  "gini": 0.0,
+  "lossy": false
+}

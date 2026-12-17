@@ -1,0 +1,13 @@
+% overview per seed (s0, s1): bpe bpb [1.005, 1.004], blimp [0.744, 0.741], sib_in [0.578, 0.579], sib_zero [0.327, 0.338]; m5_a0.2 bpb [1.188, 1.188], blimp [0.689, 0.684], sib_in [0.488, 0.479], sib_zero [0.251, 0.249]; m5_a0.5 bpb [1.177, 1.178], blimp [0.676, 0.701], sib_in [0.492, 0.504], sib_zero [0.286, 0.254]
+
+% numbers for the text (s0, fineweb2, 107 languages)
+% largest bpb ratios:  zh 1.45 (L5), wuu 1.44 (L1), ja 1.39 (L5), my 1.38 (L1), kn 1.34 (L1), dv 1.30 (L1)
+% smallest bpb ratios: war 1.04 (L1), scn 1.08 (L1), qu 1.08 (L1), min 1.10 (L1), ht 1.11 (L0), gom 1.12 (L2)
+% Spearman(ratio, OOV byte share) = 0.55
+% Spearman(ratio, token share)    = -0.10
+% largest token savings:  ta 0.30, ml 0.33, km 0.34, te 0.35, or 0.35, si 0.36
+% smallest token savings: fa 1.05, en 1.05, ms 1.05, id 1.05, ja 1.10, zh 1.20
+% languages without a Joshi level: none
+
+% original-FANTA seed spread |s0-s1| (fineweb2): zh 0.009, wuu 0.014, ja 0.004, ko 0.004, th 0.000, km 0.002
+% nosplit aggregates: {'Level 5 mean': {'fineweb2': [1.2896681222773916, 1.6201652114565768, 1.548075163188358, -0.07209004826821878], 'wikipedia_delta': -0.0756651050302569, 'n': (6, 7)}, 'Levels 0--4 mean': {'fineweb2': [1.0583888155287133, 1.2452275309021068, 1.2400652363577829, -0.005162294544323772], 'wikipedia_delta': -0.002951180697922868, 'n': (100, 100)}, 'All languages': {'fineweb2': [1.0714800970427896, 1.2664504184806613, 1.2574997605180043, -0.008950657962657451], 'wikipedia_delta': -0.007708166401907338, 'n': (106, 107)}}

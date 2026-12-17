@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+\begin{axis}[
+    boxplot/draw direction=y, ymin=0.95, ymax=1.54,
+    xtick={1,2,3,4,5,6}, xticklabels={{0\\{\tiny(3 lang.)}},{1\\{\tiny(43 lang.)}},{2\\{\tiny(10 lang.)}},{3\\{\tiny(26 lang.)}},{4\\{\tiny(18 lang.)}},{5\\{\tiny(7 lang.)}}},
+    xticklabel style={align=center}, xlabel={Linguistic resource level (Joshi et al.\ 2020)},
+    ylabel={Bits per byte relative to BPE},
+]
+\addplot+[hs box ours, solid, boxplot prepared={median=1.1712,upper quartile=1.2029,lower quartile=1.1688,upper whisker=1.2346,lower whisker=1.1665}] coordinates {};
+\addplot+[hs box ours, solid, boxplot prepared={median=1.2407,upper quartile=1.2979,lower quartile=1.2168,upper whisker=1.4112,lower whisker=1.1346}] coordinates {(0,1.4482) (0,1.4541) (0,1.4884)};
+\addplot+[hs box ours, solid, boxplot prepared={median=1.2483,upper quartile=1.2691,lower quartile=1.2201,upper whisker=1.3402,lower whisker=1.2113}] coordinates {};
+\addplot+[hs box ours, solid, boxplot prepared={median=1.2175,upper quartile=1.2429,lower quartile=1.2015,upper whisker=1.3003,lower whisker=1.1575}] coordinates {(0,1.3281)};
+\addplot+[hs box ours, solid, boxplot prepared={median=1.2040,upper quartile=1.2410,lower quartile=1.1859,upper whisker=1.2730,lower whisker=1.1390}] coordinates {(0,1.3514)};
+\addplot+[hs box ours, solid, boxplot prepared={median=1.2110,upper quartile=1.3425,lower quartile=1.1795,upper whisker=1.4650,lower whisker=1.1604}] coordinates {};
+\addplot[hs ref, color=colBpe, forget plot] coordinates {(0.4,1) (6.6,1)};
+\end{axis}
+\end{tikzpicture}

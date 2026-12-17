@@ -1,0 +1,6 @@
+data_spec: configs/data/mix_mid.yml
+data_role: vocab_harvest
+data_cache_dir: ${B}/harvest_cache
+vocab_size: 128000
+data_dev_role: tuning_dev
+use_wandb: true

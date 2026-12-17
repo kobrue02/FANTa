@@ -1,0 +1,138 @@
+{
+  "fanta_morph3_s1": {
+    "morphology_heldout": {
+      "aym": {
+        "med": 0.4427083333333333,
+        "consistency_f1": 0.6857772877618522,
+        "precision": 1.0,
+        "recall": 0.5218120805369127,
+        "n_words": 576,
+        "source": "unimorph_aligned_approx"
+      },
+      "cat_Latn": {
+        "med": 0.9446327683615819,
+        "consistency_f1": 0.10793650793650794,
+        "precision": 0.85,
+        "recall": 0.0576271186440678,
+        "n_words": 590,
+        "source": "morphynet"
+      },
+      "ces_Latn": {
+        "med": 0.9072,
+        "consistency_f1": 0.16751269035532992,
+        "precision": 0.4049079754601227,
+        "recall": 0.1056,
+        "n_words": 625,
+        "source": "morphynet"
+      },
+      "cni": {
+        "med": 0.4297658862876254,
+        "consistency_f1": 0.14057507987220447,
+        "precision": 1.0,
+        "recall": 0.07560137457044673,
+        "n_words": 598,
+        "source": "unimorph_aligned_approx"
+      },
+      "deu_Latn": {
+        "med": 0.8201754385964916,
+        "consistency_f1": 0.30147058823529416,
+        "precision": 0.7235294117647059,
+        "recall": 0.19040247678018576,
+        "n_words": 608,
+        "source": "morphynet"
+      },
+      "eng_Latn": {
+        "med": 0.8288906838987615,
+        "consistency_f1": 0.014906832298136647,
+        "precision": 0.75,
+        "recall": 0.0075282308657465494,
+        "n_words": 619,
+        "source": "sigmorphon2022segmentation"
+      },
+      "fin_Latn": {
+        "med": 0.6781429316640595,
+        "consistency_f1": 0.5588697017268446,
+        "precision": 0.9621621621621622,
+        "recall": 0.3938053097345133,
+        "n_words": 639,
+        "source": "morphynet"
+      },
+      "fra_Latn": {
+        "med": 0.9636650868878357,
+        "consistency_f1": 0.06980273141122913,
+        "precision": 0.8846153846153846,
+        "recall": 0.036334913112164295,
+        "n_words": 633,
+        "source": "morphynet"
+      },
+      "hun_Latn": {
+        "med": 0.988673139158576,
+        "consistency_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "n_words": 618,
+        "source": "sigmorphon2022segmentation"
+      },
+      "ita_Latn": {
+        "med": 0.6832,
+        "consistency_f1": 0.4805825242718447,
+        "precision": 0.9949748743718593,
+        "recall": 0.3168,
+        "n_words": 625,
+        "source": "morphynet"
+      },
+      "khk_Cyrl": {
+        "med": 0.9862068965517241,
+        "consistency_f1": 0.03305785123966942,
+        "precision": 0.0821917808219178,
+        "recall": 0.020689655172413793,
+        "n_words": 580,
+        "source": "morphynet"
+      },
+      "por_Latn_braz1246": {
+        "med": 0.8045375218150087,
+        "consistency_f1": 0.3227665706051873,
+        "precision": 0.9256198347107438,
+        "recall": 0.19546247818499127,
+        "n_words": 573,
+        "source": "morphynet"
+      },
+      "rus_Cyrl": {
+        "med": 0.9982578397212544,
+        "consistency_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "n_words": 574,
+        "source": "sigmorphon2022segmentation"
+      },
+      "shp": {
+        "med": 0.6988906497622821,
+        "consistency_f1": 0.12476370510396975,
+        "precision": 0.8461538461538461,
+        "recall": 0.0673469387755102,
+        "n_words": 631,
+        "source": "unimorph_aligned_approx"
+      },
+      "spa_Latn": {
+        "med": 0.23310423825887747,
+        "consistency_f1": 0.8679611650485437,
+        "precision": 0.9977678571428571,
+        "recall": 0.7680412371134021,
+        "n_words": 582,
+        "source": "morphynet"
+      },
+      "swe_Latn": {
+        "med": 0.6672051696284333,
+        "consistency_f1": 0.5461538461538461,
+        "precision": 0.993006993006993,
+        "recall": 0.376657824933687,
+        "n_words": 619,
+        "source": "morphynet"
+      }
+    },
+    "mean": {
+      "med": 0.7547035364953654,
+      "consistency_f1": 0.27638356762627875
+    }
+  }
+}

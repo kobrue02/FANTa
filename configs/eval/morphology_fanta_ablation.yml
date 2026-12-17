@@ -1,0 +1,10 @@
+morphology_gold_dir: data/morphology_gold
+output_dir: output/results/fanta_ablation_morphology
+combined_output: output/results/morphology_fanta_ablation.json
+systems:
+  - name: fanta
+    label: fanta_ablation_anchor_only
+    args: ["--checkpoint", "checkpoints/fanta_ablation_anchor_only_7007118.pt", "--eval-data-source", "bouquet_test"]
+  - name: fanta
+    label: fanta_ablation_gini_only
+    args: ["--checkpoint", "checkpoints/fanta_ablation_gini_only_7007119.pt", "--eval-data-source", "bouquet_test"]

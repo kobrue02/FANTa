@@ -1,0 +1,1132 @@
+{
+  "label": "aligned_v3.1.sibft.tkfanta-lm5-af0.2-evzero_shot-ontrig.s0",
+  "results": {
+    "sib200_ace_Arab": {
+      "acc,none": 0.1323529411764706,
+      "macro_f1,none": 0.0928204936642137
+    },
+    "sib200_ace_Latn": {
+      "acc,none": 0.2222222222222222,
+      "macro_f1,none": 0.18470054688542084
+    },
+    "sib200_acm_Arab": {
+      "acc,none": 0.15151515151515152,
+      "macro_f1,none": 0.12476979855510215
+    },
+    "sib200_acq_Arab": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.14917084049737112
+    },
+    "sib200_aeb_Arab": {
+      "acc,none": 0.1111111111111111,
+      "macro_f1,none": 0.1161100803957947
+    },
+    "sib200_afr_Latn": {
+      "acc,none": 0.31313131313131315,
+      "macro_f1,none": 0.2983222274417013
+    },
+    "sib200_ajp_Arab": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.16890081573755045
+    },
+    "sib200_aka_Latn": {
+      "acc,none": 0.26262626262626265,
+      "macro_f1,none": 0.21918035506885677
+    },
+    "sib200_als_Latn": {
+      "acc,none": 0.23232323232323232,
+      "macro_f1,none": 0.24678742310321258
+    },
+    "sib200_amh_Ethi": {
+      "acc,none": 0.12121212121212122,
+      "macro_f1,none": 0.0796764638869902
+    },
+    "sib200_apc_Arab": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.16238520389463787
+    },
+    "sib200_arb_Arab": {
+      "acc,none": 0.15196078431372548,
+      "macro_f1,none": 0.14205609907697195
+    },
+    "sib200_arb_Latn": {
+      "acc,none": 0.1717171717171717,
+      "macro_f1,none": 0.11753590325018896
+    },
+    "sib200_ars_Arab": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.16218738703210753
+    },
+    "sib200_ary_Arab": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.1286627873130637
+    },
+    "sib200_arz_Arab": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.11714527708316529
+    },
+    "sib200_asm_Beng": {
+      "acc,none": 0.12121212121212122,
+      "macro_f1,none": 0.09033719666448843
+    },
+    "sib200_ast_Latn": {
+      "acc,none": 0.3333333333333333,
+      "macro_f1,none": 0.281603888912859
+    },
+    "sib200_awa_Deva": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.17213609443574598
+    },
+    "sib200_ayr_Latn": {
+      "acc,none": 0.15151515151515152,
+      "macro_f1,none": 0.07150977101716018
+    },
+    "sib200_azb_Arab": {
+      "acc,none": 0.11363636363636363,
+      "macro_f1,none": 0.0675839258008968
+    },
+    "sib200_azj_Latn": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.15153061224489797
+    },
+    "sib200_bak_Cyrl": {
+      "acc,none": 0.21212121212121213,
+      "macro_f1,none": 0.1364618054839057
+    },
+    "sib200_bam_Latn": {
+      "acc,none": 0.16326530612244897,
+      "macro_f1,none": 0.13487789987789986
+    },
+    "sib200_ban_Latn": {
+      "acc,none": 0.21212121212121213,
+      "macro_f1,none": 0.16904761904761906
+    },
+    "sib200_bel_Cyrl": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.13304552590266877
+    },
+    "sib200_bem_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.13741026506983953
+    },
+    "sib200_ben_Beng": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.0958403914925654
+    },
+    "sib200_bho_Deva": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.12575773356546066
+    },
+    "sib200_bjn_Arab": {
+      "acc,none": 0.08333333333333333,
+      "macro_f1,none": 0.05610981182848324
+    },
+    "sib200_bjn_Latn": {
+      "acc,none": 0.24242424242424243,
+      "macro_f1,none": 0.25063948729716923
+    },
+    "sib200_bod_Tibt": {
+      "acc,none": 0.35294117647058826,
+      "macro_f1,none": 0.08163265306122448
+    },
+    "sib200_bos_Latn": {
+      "acc,none": 0.25252525252525254,
+      "macro_f1,none": 0.19309564074763713
+    },
+    "sib200_bug_Latn": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.15253464526102642
+    },
+    "sib200_bul_Cyrl": {
+      "acc,none": 0.2727272727272727,
+      "macro_f1,none": 0.16739104243848077
+    },
+    "sib200_cat_Latn": {
+      "acc,none": 0.29292929292929293,
+      "macro_f1,none": 0.23418256191365433
+    },
+    "sib200_ceb_Latn": {
+      "acc,none": 0.3434343434343434,
+      "macro_f1,none": 0.2577783745076978
+    },
+    "sib200_ces_Latn": {
+      "acc,none": 0.2222222222222222,
+      "macro_f1,none": 0.1808858532814112
+    },
+    "sib200_cjk_Latn": {
+      "acc,none": 0.12121212121212122,
+      "macro_f1,none": 0.12092571824088554
+    },
+    "sib200_ckb_Arab": {
+      "acc,none": 0.2222222222222222,
+      "macro_f1,none": 0.13355342136854742
+    },
+    "sib200_crh_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.12023410237695951
+    },
+    "sib200_cym_Latn": {
+      "acc,none": 0.35353535353535354,
+      "macro_f1,none": 0.2712342353209226
+    },
+    "sib200_dan_Latn": {
+      "acc,none": 0.3333333333333333,
+      "macro_f1,none": 0.2811665001817803
+    },
+    "sib200_deu_Latn": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.14665819707836514
+    },
+    "sib200_dik_Latn": {
+      "acc,none": 0.26262626262626265,
+      "macro_f1,none": 0.18701221466609513
+    },
+    "sib200_dyu_Latn": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.1534274957523011
+    },
+    "sib200_dzo_Tibt": {
+      "acc,none": 0.1326530612244898,
+      "macro_f1,none": 0.0543687657862066
+    },
+    "sib200_ell_Grek": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.13711284391097572
+    },
+    "sib200_eng_Latn": {
+      "acc,none": 0.6666666666666666,
+      "macro_f1,none": 0.631449149306292
+    },
+    "sib200_epo_Latn": {
+      "acc,none": 0.25252525252525254,
+      "macro_f1,none": 0.22918951552746533
+    },
+    "sib200_est_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.1578586990351696
+    },
+    "sib200_eus_Latn": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.15463108320251176
+    },
+    "sib200_ewe_Latn": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.11871712247652097
+    },
+    "sib200_fao_Latn": {
+      "acc,none": 0.1717171717171717,
+      "macro_f1,none": 0.13087448949517916
+    },
+    "sib200_fij_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.101335656213705
+    },
+    "sib200_fin_Latn": {
+      "acc,none": 0.21212121212121213,
+      "macro_f1,none": 0.16555454903898464
+    },
+    "sib200_fon_Latn": {
+      "acc,none": 0.1414141414141414,
+      "macro_f1,none": 0.08852508036181506
+    },
+    "sib200_fra_Latn": {
+      "acc,none": 0.3434343434343434,
+      "macro_f1,none": 0.3503845016267376
+    },
+    "sib200_fur_Latn": {
+      "acc,none": 0.29292929292929293,
+      "macro_f1,none": 0.3017405237957252
+    },
+    "sib200_fuv_Latn": {
+      "acc,none": 0.26262626262626265,
+      "macro_f1,none": 0.25692557959638707
+    },
+    "sib200_gaz_Latn": {
+      "acc,none": 0.1414141414141414,
+      "macro_f1,none": 0.0965374914010548
+    },
+    "sib200_gla_Latn": {
+      "acc,none": 0.1414141414141414,
+      "macro_f1,none": 0.12239626291747696
+    },
+    "sib200_gle_Latn": {
+      "acc,none": 0.1717171717171717,
+      "macro_f1,none": 0.14557070597628205
+    },
+    "sib200_glg_Latn": {
+      "acc,none": 0.3333333333333333,
+      "macro_f1,none": 0.25808651665794524
+    },
+    "sib200_grn_Latn": {
+      "acc,none": 0.1717171717171717,
+      "macro_f1,none": 0.16065096218548902
+    },
+    "sib200_guj_Gujr": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.16838284799163317
+    },
+    "sib200_hat_Latn": {
+      "acc,none": 0.31313131313131315,
+      "macro_f1,none": 0.27721940272438733
+    },
+    "sib200_hau_Latn": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.09317727090836335
+    },
+    "sib200_heb_Hebr": {
+      "acc,none": 0.1717171717171717,
+      "macro_f1,none": 0.08607313084925027
+    },
+    "sib200_hin_Deva": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.1517799897330814
+    },
+    "sib200_hne_Deva": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.11470049558284853
+    },
+    "sib200_hrv_Latn": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.16708473851330993
+    },
+    "sib200_hun_Latn": {
+      "acc,none": 0.2222222222222222,
+      "macro_f1,none": 0.19456661975134878
+    },
+    "sib200_hye_Armn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.11972485683242244
+    },
+    "sib200_ibo_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.1315436724550025
+    },
+    "sib200_ilo_Latn": {
+      "acc,none": 0.36363636363636365,
+      "macro_f1,none": 0.3373387180496866
+    },
+    "sib200_ind_Latn": {
+      "acc,none": 0.3838383838383838,
+      "macro_f1,none": 0.33045684474255904
+    },
+    "sib200_isl_Latn": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.14830064450317618
+    },
+    "sib200_ita_Latn": {
+      "acc,none": 0.29292929292929293,
+      "macro_f1,none": 0.2444676954643732
+    },
+    "sib200_jav_Latn": {
+      "acc,none": 0.31313131313131315,
+      "macro_f1,none": 0.3006951188346537
+    },
+    "sib200_kab_Latn": {
+      "acc,none": 0.1414141414141414,
+      "macro_f1,none": 0.08262966039128829
+    },
+    "sib200_kac_Latn": {
+      "acc,none": 0.2222222222222222,
+      "macro_f1,none": 0.17043169584522966
+    },
+    "sib200_kam_Latn": {
+      "acc,none": 0.21212121212121213,
+      "macro_f1,none": 0.18211955680865602
+    },
+    "sib200_kan_Knda": {
+      "acc,none": 0.1414141414141414,
+      "macro_f1,none": 0.0938276009704581
+    },
+    "sib200_kas_Arab": {
+      "acc,none": 0.14215686274509803,
+      "macro_f1,none": 0.13402391961827273
+    },
+    "sib200_kas_Deva": {
+      "acc,none": 0.13541666666666666,
+      "macro_f1,none": 0.1463675968215619
+    },
+    "sib200_kat_Geor": {
+      "acc,none": 0.09090909090909091,
+      "macro_f1,none": 0.04715248009797918
+    },
+    "sib200_kaz_Cyrl": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.11676645350114738
+    },
+    "sib200_kbp_Latn": {
+      "acc,none": 0.1414141414141414,
+      "macro_f1,none": 0.07578919208132692
+    },
+    "sib200_kea_Latn": {
+      "acc,none": 0.29292929292929293,
+      "macro_f1,none": 0.24694942930064018
+    },
+    "sib200_khk_Cyrl": {
+      "acc,none": 0.1414141414141414,
+      "macro_f1,none": 0.0982928950826347
+    },
+    "sib200_khm_Khmr": {
+      "acc,none": 0.19047619047619047,
+      "macro_f1,none": 0.1449366110080396
+    },
+    "sib200_kik_Latn": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.15900343043200188
+    },
+    "sib200_kin_Latn": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.1859696836887713
+    },
+    "sib200_kir_Cyrl": {
+      "acc,none": 0.10101010101010101,
+      "macro_f1,none": 0.05989709215515667
+    },
+    "sib200_kmb_Latn": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.1969109153959066
+    },
+    "sib200_kmr_Latn": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.08409825468648999
+    },
+    "sib200_knc_Arab": {
+      "acc,none": 0.11274509803921569,
+      "macro_f1,none": 0.0917594986241721
+    },
+    "sib200_knc_Latn": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.15057017976272635
+    },
+    "sib200_kon_Latn": {
+      "acc,none": 0.1414141414141414,
+      "macro_f1,none": 0.11584734450608813
+    },
+    "sib200_kor_Hang": {
+      "acc,none": 0.10101010101010101,
+      "macro_f1,none": 0.06558721049395368
+    },
+    "sib200_lao_Laoo": {
+      "acc,none": 0.18072289156626506,
+      "macro_f1,none": 0.13819875776397514
+    },
+    "sib200_lij_Latn": {
+      "acc,none": 0.2727272727272727,
+      "macro_f1,none": 0.2678205593087675
+    },
+    "sib200_lim_Latn": {
+      "acc,none": 0.31313131313131315,
+      "macro_f1,none": 0.2964078931820867
+    },
+    "sib200_lin_Latn": {
+      "acc,none": 0.21212121212121213,
+      "macro_f1,none": 0.18069582649933985
+    },
+    "sib200_lit_Latn": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.1715732715732716
+    },
+    "sib200_lmo_Latn": {
+      "acc,none": 0.26262626262626265,
+      "macro_f1,none": 0.2505970576863702
+    },
+    "sib200_ltg_Latn": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.19755522346238266
+    },
+    "sib200_ltz_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.1141834056047681
+    },
+    "sib200_lua_Latn": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.1733829384205324
+    },
+    "sib200_lug_Latn": {
+      "acc,none": 0.2222222222222222,
+      "macro_f1,none": 0.19383431218803857
+    },
+    "sib200_luo_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.09983283636035059
+    },
+    "sib200_lus_Latn": {
+      "acc,none": 0.24242424242424243,
+      "macro_f1,none": 0.19761525024682916
+    },
+    "sib200_lvs_Latn": {
+      "acc,none": 0.23232323232323232,
+      "macro_f1,none": 0.23561147398159282
+    },
+    "sib200_mag_Deva": {
+      "acc,none": 0.1111111111111111,
+      "macro_f1,none": 0.09261487050960736
+    },
+    "sib200_mai_Deva": {
+      "acc,none": 0.12121212121212122,
+      "macro_f1,none": 0.10226190476190476
+    },
+    "sib200_mal_Mlym": {
+      "acc,none": 0.1111111111111111,
+      "macro_f1,none": 0.08831116198897353
+    },
+    "sib200_mar_Deva": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.14325426453246
+    },
+    "sib200_min_Arab": {
+      "acc,none": 0.13725490196078433,
+      "macro_f1,none": 0.10289380289380289
+    },
+    "sib200_min_Latn": {
+      "acc,none": 0.31313131313131315,
+      "macro_f1,none": 0.2993167763354099
+    },
+    "sib200_mkd_Cyrl": {
+      "acc,none": 0.21212121212121213,
+      "macro_f1,none": 0.15149591409468496
+    },
+    "sib200_mlt_Latn": {
+      "acc,none": 0.2727272727272727,
+      "macro_f1,none": 0.23296925421831646
+    },
+    "sib200_mni_Beng": {
+      "acc,none": 0.0707070707070707,
+      "macro_f1,none": 0.060511916631059204
+    },
+    "sib200_mos_Latn": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.08000006120306871
+    },
+    "sib200_mri_Latn": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.09975579975579975
+    },
+    "sib200_mya_Mymr": {
+      "acc,none": 0.24242424242424243,
+      "macro_f1,none": 0.10289983988614125
+    },
+    "sib200_nld_Latn": {
+      "acc,none": 0.3333333333333333,
+      "macro_f1,none": 0.35580349129739847
+    },
+    "sib200_nno_Latn": {
+      "acc,none": 0.24242424242424243,
+      "macro_f1,none": 0.23003200216822509
+    },
+    "sib200_nob_Latn": {
+      "acc,none": 0.23232323232323232,
+      "macro_f1,none": 0.199731758732201
+    },
+    "sib200_npi_Deva": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.10586069522946599
+    },
+    "sib200_nqo_Nkoo": {
+      "acc,none": 0.10101010101010101,
+      "macro_f1,none": 0.05659075224292615
+    },
+    "sib200_nso_Latn": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.17912916154604133
+    },
+    "sib200_nus_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.09917334917334918
+    },
+    "sib200_nya_Latn": {
+      "acc,none": 0.26262626262626265,
+      "macro_f1,none": 0.20740541297019702
+    },
+    "sib200_oci_Latn": {
+      "acc,none": 0.2222222222222222,
+      "macro_f1,none": 0.17926384839650147
+    },
+    "sib200_ory_Orya": {
+      "acc,none": 0.12121212121212122,
+      "macro_f1,none": 0.09596704513648036
+    },
+    "sib200_pag_Latn": {
+      "acc,none": 0.4444444444444444,
+      "macro_f1,none": 0.4233967802388855
+    },
+    "sib200_pan_Guru": {
+      "acc,none": 0.050505050505050504,
+      "macro_f1,none": 0.02509031198686371
+    },
+    "sib200_pap_Latn": {
+      "acc,none": 0.2727272727272727,
+      "macro_f1,none": 0.2594421929801453
+    },
+    "sib200_pbt_Arab": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.14277428920286064
+    },
+    "sib200_pes_Arab": {
+      "acc,none": 0.23232323232323232,
+      "macro_f1,none": 0.11799968583231088
+    },
+    "sib200_plt_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.147218822249422
+    },
+    "sib200_pol_Latn": {
+      "acc,none": 0.24242424242424243,
+      "macro_f1,none": 0.21419463994651963
+    },
+    "sib200_por_Latn": {
+      "acc,none": 0.37373737373737376,
+      "macro_f1,none": 0.3062425001898686
+    },
+    "sib200_prs_Arab": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.11593208712056251
+    },
+    "sib200_quy_Latn": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.10310640123882908
+    },
+    "sib200_ron_Latn": {
+      "acc,none": 0.3333333333333333,
+      "macro_f1,none": 0.33471558778345106
+    },
+    "sib200_run_Latn": {
+      "acc,none": 0.1414141414141414,
+      "macro_f1,none": 0.10651366850047696
+    },
+    "sib200_rus_Cyrl": {
+      "acc,none": 0.21212121212121213,
+      "macro_f1,none": 0.177820562187139
+    },
+    "sib200_sag_Latn": {
+      "acc,none": 0.1717171717171717,
+      "macro_f1,none": 0.15708976875686753
+    },
+    "sib200_san_Deva": {
+      "acc,none": 0.15151515151515152,
+      "macro_f1,none": 0.1320578231292517
+    },
+    "sib200_sat_Olck": {
+      "acc,none": 0.0707070707070707,
+      "macro_f1,none": 0.044811320754716985
+    },
+    "sib200_scn_Latn": {
+      "acc,none": 0.2828282828282828,
+      "macro_f1,none": 0.2749891200454729
+    },
+    "sib200_shn_Mymr": {
+      "acc,none": 0.12631578947368421,
+      "macro_f1,none": 0.06904761904761905
+    },
+    "sib200_sin_Sinh": {
+      "acc,none": 0.06060606060606061,
+      "macro_f1,none": 0.06036164893307751
+    },
+    "sib200_slk_Latn": {
+      "acc,none": 0.24242424242424243,
+      "macro_f1,none": 0.17316075855629606
+    },
+    "sib200_slv_Latn": {
+      "acc,none": 0.21212121212121213,
+      "macro_f1,none": 0.17414575474276967
+    },
+    "sib200_smo_Latn": {
+      "acc,none": 0.1717171717171717,
+      "macro_f1,none": 0.13925667828106852
+    },
+    "sib200_sna_Latn": {
+      "acc,none": 0.21212121212121213,
+      "macro_f1,none": 0.19525628838745387
+    },
+    "sib200_snd_Arab": {
+      "acc,none": 0.1414141414141414,
+      "macro_f1,none": 0.11920774157616262
+    },
+    "sib200_som_Latn": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.15299581371009943
+    },
+    "sib200_sot_Latn": {
+      "acc,none": 0.1919191919191919,
+      "macro_f1,none": 0.16248971261758985
+    },
+    "sib200_spa_Latn": {
+      "acc,none": 0.26262626262626265,
+      "macro_f1,none": 0.20290116046418571
+    },
+    "sib200_srd_Latn": {
+      "acc,none": 0.25252525252525254,
+      "macro_f1,none": 0.23914529914529917
+    },
+    "sib200_srp_Cyrl": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.1642931203033505
+    },
+    "sib200_ssw_Latn": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.19133838092675864
+    },
+    "sib200_sun_Latn": {
+      "acc,none": 0.36363636363636365,
+      "macro_f1,none": 0.35577815642427296
+    },
+    "sib200_swe_Latn": {
+      "acc,none": 0.25252525252525254,
+      "macro_f1,none": 0.2468080794986421
+    },
+    "sib200_swh_Latn": {
+      "acc,none": 0.21212121212121213,
+      "macro_f1,none": 0.1772557248747725
+    },
+    "sib200_szl_Latn": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.1397287961747892
+    },
+    "sib200_tam_Taml": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.14588936617866224
+    },
+    "sib200_taq_Latn": {
+      "acc,none": 0.29411764705882354,
+      "macro_f1,none": 0.24701542803501328
+    },
+    "sib200_taq_Tfng": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.0543233082706767
+    },
+    "sib200_tat_Cyrl": {
+      "acc,none": 0.2828282828282828,
+      "macro_f1,none": 0.18506619384582512
+    },
+    "sib200_tel_Telu": {
+      "acc,none": 0.09090909090909091,
+      "macro_f1,none": 0.07672286305826678
+    },
+    "sib200_tgk_Cyrl": {
+      "acc,none": 0.2727272727272727,
+      "macro_f1,none": 0.19968202223841322
+    },
+    "sib200_tgl_Latn": {
+      "acc,none": 0.2727272727272727,
+      "macro_f1,none": 0.2594652778587309
+    },
+    "sib200_tha_Thai": {
+      "acc,none": 0.20689655172413793,
+      "macro_f1,none": 0.1069654528478058
+    },
+    "sib200_tir_Ethi": {
+      "acc,none": 0.09090909090909091,
+      "macro_f1,none": 0.069006535198349
+    },
+    "sib200_tpi_Latn": {
+      "acc,none": 0.30303030303030304,
+      "macro_f1,none": 0.28176244181883275
+    },
+    "sib200_tsn_Latn": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.1288926127635805
+    },
+    "sib200_tso_Latn": {
+      "acc,none": 0.15151515151515152,
+      "macro_f1,none": 0.10458821826602982
+    },
+    "sib200_tuk_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.1263143125412858
+    },
+    "sib200_tum_Latn": {
+      "acc,none": 0.23232323232323232,
+      "macro_f1,none": 0.20241874527588813
+    },
+    "sib200_tur_Latn": {
+      "acc,none": 0.16161616161616163,
+      "macro_f1,none": 0.12372512508105728
+    },
+    "sib200_twi_Latn": {
+      "acc,none": 0.25252525252525254,
+      "macro_f1,none": 0.2206410134733749
+    },
+    "sib200_tzm_Tfng": {
+      "acc,none": 0.1717171717171717,
+      "macro_f1,none": 0.08778435822217302
+    },
+    "sib200_uig_Arab": {
+      "acc,none": 0.13131313131313133,
+      "macro_f1,none": 0.08602038893567601
+    },
+    "sib200_ukr_Cyrl": {
+      "acc,none": 0.20202020202020202,
+      "macro_f1,none": 0.1441116617587206
+    },
+    "sib200_umb_Latn": {
+      "acc,none": 0.12121212121212122,
+      "macro_f1,none": 0.10771756683397639
+    },
+    "sib200_urd_Arab": {
+      "acc,none": 0.25252525252525254,
+      "macro_f1,none": 0.137735841463022
+    },
+    "sib200_uzn_Latn": {
+      "acc,none": 0.25252525252525254,
+      "macro_f1,none": 0.17470490126852975
+    },
+    "sib200_vec_Latn": {
+      "acc,none": 0.2727272727272727,
+      "macro_f1,none": 0.2564693206792889
+    },
+    "sib200_vie_Latn": {
+      "acc,none": 0.2727272727272727,
+      "macro_f1,none": 0.1700625521838514
+    },
+    "sib200_war_Latn": {
+      "acc,none": 0.32323232323232326,
+      "macro_f1,none": 0.29230367952172465
+    },
+    "sib200_wol_Latn": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.11013831039757925
+    },
+    "sib200_xho_Latn": {
+      "acc,none": 0.15151515151515152,
+      "macro_f1,none": 0.11563968695982792
+    },
+    "sib200_ydd_Hebr": {
+      "acc,none": 0.2222222222222222,
+      "macro_f1,none": 0.17556335556335556
+    },
+    "sib200_yor_Latn": {
+      "acc,none": 0.18181818181818182,
+      "macro_f1,none": 0.14877329324823188
+    },
+    "sib200_yue_Hant": {
+      "acc,none": 0.0,
+      "macro_f1,none": 0.0
+    },
+    "sib200_zho_Hans": {
+      "acc,none": 0.09803921568627451,
+      "macro_f1,none": 0.09245212811632367
+    },
+    "sib200_zho_Hant": {
+      "acc,none": 0.125,
+      "macro_f1,none": 0.07575757575757576
+    },
+    "sib200_zsm_Latn": {
+      "acc,none": 0.35353535353535354,
+      "macro_f1,none": 0.3197278911564626
+    },
+    "sib200_zul_Latn": {
+      "acc,none": 0.15151515151515152,
+      "macro_f1,none": 0.12223199624677457
+    }
+  },
+  "checkpoint": "checkpoints/exp/aligned_v3/models/m5_a0.2.trigram.s0/final.pt",
+  "protocol": "zero-shot",
+  "train_config": "eng_Latn",
+  "epochs": 10,
+  "skipped": {
+    "jpn_Jpan": "Instruction \"test\" corresponds to no data!"
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-22T04:00:41+00:00",
+    "git": {
+      "commit": "14a46d99514af267eddae1962e71c7f083331bfd",
+      "branch": "main",
+      "dirty": false,
+      "untracked": 265
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/exp/aligned_v3/models/m5_a0.2.trigram.s0/final.pt",
+      "sha256": "0e12a20de659986d5011f808c85f00bd543f20fe5594cc7f94d5fa97602d0784",
+      "size_bytes": 1183864627
+    },
+    "vocab_json": {
+      "path": "vocab_out/exp/aligned_v3/final/m5_a0.2_128k.json",
+      "sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+      "size_bytes": 3155643,
+      "num_entries": 128000
+    },
+    "lineage": null,
+    "wandb": {
+      "run_id": "851dc93b",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/851dc93b",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "7857939",
+      "job_name": "aligned_v3.1.m5_a0.2.trigram.s0.eval_sib",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n907",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": null,
+      "benchmark": "sib200",
+      "protocol": "zero-shot",
+      "eval_configs": "all"
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7855647/shard_data",
+        "schema_version": 2,
+        "spec_name": "mix_mid",
+        "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+        "spec_role": "pretrain",
+        "git_commit": "14a46d99514af267eddae1962e71c7f083331bfd",
+        "tokenizer_checkpoint_sha256": "20869bc70fdfffb43a6ae212cf7d831be159296f1d913957de200a31acee82a3",
+        "vocab_json_sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+        "vocab_size": 128071,
+        "total_tokens": 4743309449,
+        "num_docs": 10438140,
+        "per_source": {
+          "fineweb_edu_en": {
+            "docs": 442612,
+            "tokens": 287783387,
+            "bytes": 2149845394,
+            "languages": 1
+          },
+          "wikipedia": {
+            "docs": 918850,
+            "tokens": 234209320,
+            "bytes": 3112168533,
+            "languages": 107
+          },
+          "fineweb2": {
+            "docs": 8258832,
+            "tokens": 3921597874,
+            "bytes": 37771272944,
+            "languages": 106
+          },
+          "opus100_docs": {
+            "docs": 817846,
+            "tokens": 299718868,
+            "bytes": 1461797110,
+            "languages": 79
+          }
+        }
+      },
+      "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+      "git": {
+        "commit": "14a46d99514af267eddae1962e71c7f083331bfd",
+        "branch": "main",
+        "dirty": false,
+        "untracked": 265
+      },
+      "step": 144755,
+      "vocab_json": {
+        "path": "vocab_out/exp/aligned_v3/final/m5_a0.2_128k.json",
+        "sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+        "size_bytes": 3155643
+      }
+    },
+    "lineage_notes": [],
+    "language_keys": {
+      "n": 204,
+      "status": {
+        "script_variant": 2,
+        "mapped": 101,
+        "extension": 101
+      },
+      "mapped": {
+        "ace_Latn": "ace",
+        "aeb_Arab": "aeb",
+        "afr_Latn": "af",
+        "aka_Latn": "ak",
+        "als_Latn": "als",
+        "amh_Ethi": "am",
+        "apc_Arab": "apc",
+        "arb_Arab": "ar",
+        "arb_Latn": "ar_Latn",
+        "ars_Arab": "ars",
+        "ary_Arab": "ary",
+        "arz_Arab": "arz",
+        "asm_Beng": "as",
+        "ast_Latn": "ast",
+        "awa_Deva": "awa",
+        "ayr_Latn": "ayr",
+        "azb_Arab": "azb",
+        "azj_Latn": "az",
+        "bak_Cyrl": "ba",
+        "bam_Latn": "bm",
+        "ban_Latn": "ban",
+        "bel_Cyrl": "be",
+        "bem_Latn": "bem",
+        "ben_Beng": "bn",
+        "bho_Deva": "bho",
+        "bjn_Latn": "bjn",
+        "bod_Tibt": "bo",
+        "bos_Latn": "bs",
+        "bug_Latn": "bug",
+        "bul_Cyrl": "bg",
+        "cat_Latn": "ca",
+        "ceb_Latn": "ceb",
+        "ces_Latn": "cs",
+        "cjk_Latn": "cjk",
+        "ckb_Arab": "ckb",
+        "cym_Latn": "cy",
+        "dan_Latn": "da",
+        "deu_Latn": "de",
+        "dik_Latn": "dik",
+        "dyu_Latn": "dyu",
+        "dzo_Tibt": "dz",
+        "ell_Grek": "el",
+        "eng_Latn": "en",
+        "epo_Latn": "eo",
+        "est_Latn": "et",
+        "eus_Latn": "eu",
+        "ewe_Latn": "ee",
+        "fao_Latn": "fo",
+        "fij_Latn": "fj",
+        "fin_Latn": "fi",
+        "fon_Latn": "fon",
+        "fra_Latn": "fr",
+        "fur_Latn": "fur",
+        "fuv_Latn": "fuv",
+        "gaz_Latn": "gaz",
+        "gla_Latn": "gd",
+        "gle_Latn": "ga",
+        "glg_Latn": "gl",
+        "grn_Latn": "gn",
+        "guj_Gujr": "gu",
+        "hat_Latn": "ht",
+        "hau_Latn": "ha",
+        "heb_Hebr": "he",
+        "hin_Deva": "hi",
+        "hne_Deva": "hne",
+        "hrv_Latn": "hr",
+        "hun_Latn": "hu",
+        "hye_Armn": "hy",
+        "ibo_Latn": "ig",
+        "ilo_Latn": "ilo",
+        "ind_Latn": "id",
+        "isl_Latn": "is",
+        "ita_Latn": "it",
+        "jav_Latn": "jv",
+        "kab_Latn": "kab",
+        "kac_Latn": "kac",
+        "kam_Latn": "kam",
+        "kan_Knda": "kn",
+        "kas_Arab": "ks",
+        "kas_Deva": "ks_Deva",
+        "kat_Geor": "ka",
+        "kaz_Cyrl": "kk",
+        "kbp_Latn": "kbp",
+        "kea_Latn": "kea",
+        "khk_Cyrl": "mn",
+        "khm_Khmr": "km",
+        "kik_Latn": "ki",
+        "kin_Latn": "rw",
+        "kir_Cyrl": "ky",
+        "kmb_Latn": "kmb",
+        "kmr_Latn": "kmr",
+        "knc_Latn": "knc",
+        "kon_Latn": "kg",
+        "kor_Hang": "ko",
+        "lao_Laoo": "lo",
+        "lij_Latn": "lij",
+        "lim_Latn": "li",
+        "lin_Latn": "ln",
+        "lit_Latn": "lt",
+        "lmo_Latn": "lmo",
+        "ltg_Latn": "ltg",
+        "ltz_Latn": "lb",
+        "lua_Latn": "lua",
+        "lug_Latn": "lg",
+        "luo_Latn": "luo",
+        "lus_Latn": "lus",
+        "lvs_Latn": "lv",
+        "mag_Deva": "mag",
+        "mai_Deva": "mai",
+        "mal_Mlym": "ml",
+        "mar_Deva": "mr",
+        "min_Latn": "min",
+        "mkd_Cyrl": "mk",
+        "mlt_Latn": "mt",
+        "mni_Beng": "mni",
+        "mos_Latn": "mos",
+        "mri_Latn": "mi",
+        "mya_Mymr": "my",
+        "nld_Latn": "nl",
+        "nno_Latn": "nn",
+        "nob_Latn": "no",
+        "npi_Deva": "ne",
+        "nqo_Nkoo": "nqo",
+        "nso_Latn": "nso",
+        "nus_Latn": "nus",
+        "nya_Latn": "ny",
+        "oci_Latn": "oc",
+        "ory_Orya": "or",
+        "pag_Latn": "pag",
+        "pan_Guru": "pa",
+        "pap_Latn": "pap",
+        "pes_Arab": "fa",
+        "plt_Latn": "mg",
+        "pol_Latn": "pl",
+        "por_Latn": "pt",
+        "prs_Arab": "fa",
+        "quy_Latn": "qu",
+        "ron_Latn": "ro",
+        "run_Latn": "rn",
+        "rus_Cyrl": "ru",
+        "sag_Latn": "sg",
+        "san_Deva": "sa",
+        "sat_Olck": "sat",
+        "scn_Latn": "scn",
+        "shn_Mymr": "shn",
+        "sin_Sinh": "si",
+        "slk_Latn": "sk",
+        "slv_Latn": "sl",
+        "smo_Latn": "sm",
+        "sna_Latn": "sn",
+        "snd_Arab": "sd",
+        "som_Latn": "so",
+        "sot_Latn": "st",
+        "spa_Latn": "es",
+        "srd_Latn": "sc",
+        "srp_Cyrl": "sr",
+        "ssw_Latn": "ss",
+        "sun_Latn": "su",
+        "swe_Latn": "sv",
+        "swh_Latn": "sw",
+        "szl_Latn": "szl",
+        "tam_Taml": "ta",
+        "taq_Latn": "taq",
+        "tat_Cyrl": "tt",
+        "tel_Telu": "te",
+        "tgk_Cyrl": "tg",
+        "tgl_Latn": "tl",
+        "tha_Thai": "th",
+        "tir_Ethi": "ti",
+        "tpi_Latn": "tpi",
+        "tsn_Latn": "tn",
+        "tso_Latn": "ts",
+        "tuk_Latn": "tk",
+        "tum_Latn": "tum",
+        "tur_Latn": "tr",
+        "twi_Latn": "tw",
+        "uig_Arab": "ug",
+        "ukr_Cyrl": "uk",
+        "umb_Latn": "umb",
+        "urd_Arab": "ur",
+        "uzn_Latn": "uz",
+        "vec_Latn": "vec",
+        "vie_Latn": "vi",
+        "war_Latn": "war",
+        "wol_Latn": "wo",
+        "xho_Latn": "xh",
+        "ydd_Hebr": "yi",
+        "yor_Latn": "yo",
+        "yue_Hant": "yue",
+        "zho_Hans": "zh",
+        "zho_Hant": "zh",
+        "zsm_Latn": "ms",
+        "zul_Latn": "zu"
+      },
+      "no_canonical_key": []
+    }
+  }
+}

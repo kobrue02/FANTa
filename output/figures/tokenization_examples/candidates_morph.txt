@@ -1,0 +1,215 @@
+# held-out gold only (split from checkpoint_config, frac 0.2, holdout langs none); languages: afr_Latn als_Latn azj_Latn bam_Latn bel_Cyrl ben_Beng bho_Deva bul_Cyrl cat_Latn ceb_Latn ces_Latn cym_Latn dan_Latn deu_Latn ekk_Latn ell_Grek eng_Latn eus_Latn fin_Latn fra_Latn gla_Latn gle_Latn glg_Latn hin_Deva hrv_Latn hun_Latn hye_Armn ind_Latn isl_Latn ita_Latn jpn_Jpan kan_Knda kat_Geor kaz_Cyrl khk_Cyrl kir_Cyrl lij_Latn lit_Latn lvs_Latn mal_Mlym mar_Deva mkd_Cyrl myv_Cyrl nld_Latn nob_Latn nso_Latn oci_Latn pes_Arab pol_Latn ron_Latn rus_Cyrl sin_Sinh slk_Latn slv_Latn snd_Arab sot_Latn spa_Latn ssw_Latn swe_Latn tam_Taml tat_Cyrl tsn_Latn tso_Latn tur_Latn uig_Arab ukr_Cyrl urd_Arab uzn_Latn wol_Latn xho_Latn zul_Latn
+
+===== afr_Latn: 4 sentences pass; funnel {'length': 488, 'ratio': 294, 'oov': 92, 'no_wrong_cut': 87, 'aligned': 4, 'unknown': 4, 'any_aligned_word': 5}
+--- id 308: BPE 28 vs FANTA 21 (1.33x), 5 spelled spans, gold-aligned cut words: is
+  en:    Also the Pacific Tsunami Warning Center said that there was no Tsunami indication.
+  FANTA: Die | * Stille* | * Oseaan* | * Waarskuwingsentrum* |  het |  ook |  gesê |  dat |  daar |  geen | * aanduiding* |  van |  ‘n | * Tsunam* | i |   | i | s |  n | ie | .
+--- id 345: BPE 26 vs FANTA 20 (1.30x), 5 spelled spans, gold-aligned cut words: is
+  en:    The cabbage juice changes color depending on how acidic or basic (alkaline) the chemical is.
+  FANTA: Die | * koolsap* |  verander |  kleur | * afhangend* |  van |  hoe |  suur |  of | * basies* | * (alkalies)* |  die | * chemiese* |   | sto | f |   | i | s | .
+--- id 882: BPE 30 vs FANTA 24 (1.25x), 5 spelled spans, gold-aligned cut words: is
+  en:    Books and magazines dealing with wilderness survival are common, but publications dealing with war zones are few.
+  FANTA: *Boeke* |  en | * tydskrifte* |  wat |  handel |  oor | * wildernisoorlewin* | g |  is |  algemeen | , |  maar |  publ | *ikas* | ies |  wat |  handel |  oor | * oorlogsone* | s |  i | s |  min | .
+--- id 159: BPE 27 vs FANTA 22 (1.23x), 5 spelled spans, gold-aligned cut words: is
+  en:    Infrared images show that the temperature variations from night and day show that they are likely caves.
+  FANTA: *Infrarooi* | * beelde* |  toon |  dat |  die | * temperatuurvariasies* |  tussen |  nag |  en |  dag |  daarop |  dui |  dat |  hulle |  heel | * waarskynlik* | * grott* | e |   | i | s | .
+
+===== als_Latn: 0 sentences pass; funnel {'length': 434, 'ratio': 390, 'oov': 40, 'no_wrong_cut': 40, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== azj_Latn: 0 sentences pass; funnel {'length': 455, 'ratio': 422, 'oov': 7, 'no_wrong_cut': 7, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== bam_Latn: 0 sentences pass; funnel {'length': 587, 'ratio': 587, 'oov': 13, 'no_wrong_cut': 12, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== bel_Cyrl: 0 sentences pass; funnel {'length': 419, 'ratio': 401, 'oov': 10, 'no_wrong_cut': 7, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== ben_Beng: 0 sentences pass; funnel {'length': 569, 'ratio': 569, 'oov': 32, 'no_wrong_cut': 31, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== bho_Deva: 0 sentences pass; funnel {'length': 572, 'ratio': 572, 'oov': 8, 'no_wrong_cut': 7, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== bul_Cyrl: 0 sentences pass; funnel {'length': 493, 'ratio': 328, 'oov': 51, 'no_wrong_cut': 35, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== cat_Latn: 0 sentences pass; funnel {'length': 436, 'ratio': 319, 'oov': 119, 'no_wrong_cut': 118, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== ceb_Latn: 9 sentences pass; funnel {'length': 347, 'ratio': 244, 'oov': 114, 'no_wrong_cut': 113, 'aligned': 9, 'unknown': 9, 'any_aligned_word': 9}
+--- id 588: BPE 36 vs FANTA 26 (1.38x), 6 spelled spans, gold-aligned cut words: og
+  en:    A couple may decide it is not in their best interest, or in the interest of their child, to raise a baby.
+  FANTA: Ang | * mag-asawa* |  kay |  mahimong | * magdesisyon* |  nga |  dili | * kani* | * pinakamaayo* |  sa |  ila | , |  o |  alang |  sa | * kaayohan* |  sa |  ilang |  anak | , |  ang | * magpadako* |  o | g |  bata | .
+--- id 301: BPE 30 vs FANTA 22 (1.36x), 5 spelled spans, gold-aligned cut words: og
+  en:    The sometimes-violent protests were triggered by failure to hold elections, some due since 2011.
+  FANTA: Ang | * usahay-mapintas* |  na |  mga |  protesta | * napukaw* |  sa | * kapakyasan* |  sa |  paghimo |  o | g | * eleksyon* | , |  ang |  uban |  gikan |  pa | * kaniadton* | g |  2011 | .
+--- id 149: BPE 29 vs FANTA 22 (1.32x), 5 spelled spans, gold-aligned cut words: nga
+  en:    Efforts to search for the crash site are being met by bad weather and harsh terrain.
+  FANTA: Ang |  mga | * paningkamot* |  sa | * pagpangita* |  sa |  lugar |  nga | * nahagsaan* |  kay | * gisabayan* |  og |  dili |  maayong |  panahon |  ug | * lisod* |  n | ga |   | dalan | .
+--- id 650: BPE 30 vs FANTA 23 (1.30x), 3 spelled spans, gold-aligned cut words: nga
+  en:    The surface of the Moon is made of rocks and dust. The outer layer of the Moon is called the crust.
+  FANTA: Ang |  nawong |  sa |  Bulan |  gama |  sa |  mga |  bato |  ug | * abug* | . |  Ang | * panggawas* |  nga | * sapaw* |  sa |  Bulan |  gitawag |  n | ga |  cru | st | .
+--- id 388: BPE 34 vs FANTA 27 (1.26x), 6 spelled spans, gold-aligned cut words: og
+  en:    For instance, they didn't have corn, nor tomatoes, nor potatoes, nor cocoa, and no ancient Roman ever tasted a turkey.
+  FANTA: *Pananglitan* | , |  sila |  walay |  mais | , |  ni | * kamatis* | , |  ni | * patatas* | , |  ni | * kakaw* | , |  ug |  walay | * karaang* |  mga |  Romano |  ang | * nakatilaw* |  o | g |  pa | bo | .
+--- id 8: BPE 25 vs FANTA 20 (1.25x), 4 spelled spans, gold-aligned cut words: nga
+  en:    In late 2017, Siminoff appeared on shopping television channel QVC.
+  FANTA: Sa | * ulahing* |  bahin |  sa |  2017 | , |  nakita |  si | * Siminoff* |  sa |  usa |  ka |  shopping |  channel |  sa | * telebisyon* |  n | ga | * QVC* | .
+
+===== ces_Latn: 0 sentences pass; funnel {'length': 586, 'ratio': 565, 'oov': 9, 'no_wrong_cut': 9, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== cym_Latn: 2 sentences pass; funnel {'length': 473, 'ratio': 364, 'oov': 162, 'no_wrong_cut': 156, 'aligned': 2, 'unknown': 2, 'any_aligned_word': 2}
+--- id 361: BPE 34 vs FANTA 25 (1.36x), 5 spelled spans, gold-aligned cut words: ag
+  en:    The secret to their success is the concept of the niche, a special job each cat holds that keeps it from competing with others.
+  FANTA: Y | * gyfrinach* |  i'w | * llwyddiant* |  yw | * cysyniad* |  y | * gilfach* | , |  swydd |  arbenn | ig |  gan |  bob |  cath |  sy'n |  ei |  chadw |  rhag | * cystadlu* |  a | g |  era | ill | .
+--- id 1008: BPE 30 vs FANTA 25 (1.20x), 6 spelled spans, gold-aligned cut words: ag
+  en:    Japanese work culture is more hierarchical and formal that what Westerners may be used to.
+  FANTA: Mae | * diwylliant* |  gweithio |  Japan |  yn |  fwy | * hierarchaidd* |  a | * ffurfiol* |  na'r |  hyn |  y | * gallai* |   | *Gorllewinwyr* |  fod |  wedi | * arf* | er |  a | g |   | e | f | .
+
+===== dan_Latn: 0 sentences pass; funnel {'length': 527, 'ratio': 313, 'oov': 87, 'no_wrong_cut': 78, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== deu_Latn: 1 sentences pass; funnel {'length': 381, 'ratio': 315, 'oov': 53, 'no_wrong_cut': 50, 'aligned': 1, 'unknown': 1, 'any_aligned_word': 1}
+--- id 324: BPE 30 vs FANTA 24 (1.25x), 6 spelled spans, gold-aligned cut words: Monarchin
+  en:    34 per cent of those in the poll share this view, wanting Queen Elizabeth II to be Australia's last monarch.
+  FANTA: 34 |  Prozent |  der | * Befragten* | * teilen* |  diese | * Ansicht* |  und |  wollen | , |  dass | * Elisab* | eth |  II | . |  die |  letzte | * australische* | * Monarch* | in |   | i | st | .
+
+===== ekk_Latn: 0 sentences pass; funnel {'length': 568, 'ratio': 529, 'oov': 25, 'no_wrong_cut': 23, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== ell_Grek: 0 sentences pass; funnel {'length': 347, 'ratio': 344, 'oov': 8, 'no_wrong_cut': 7, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== eng_Latn: 0 sentences pass; funnel {'length': 565, 'ratio': 95, 'oov': 56, 'no_wrong_cut': 56, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== eus_Latn: 0 sentences pass; funnel {'length': 495, 'ratio': 444, 'oov': 23, 'no_wrong_cut': 22, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== fin_Latn: 0 sentences pass; funnel {'length': 487, 'ratio': 478, 'oov': 9, 'no_wrong_cut': 9, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== fra_Latn: 1 sentences pass; funnel {'length': 352, 'ratio': 275, 'oov': 96, 'no_wrong_cut': 95, 'aligned': 1, 'unknown': 1, 'any_aligned_word': 1}
+--- id 611: BPE 34 vs FANTA 25 (1.36x), 6 spelled spans, gold-aligned cut words: ponts
+  en:    In developed countries you seldom hear similar levels of complaints about water quality or bridges falling down.
+  FANTA: *Dans* |  les |  pays |  dé | *veloppés* | , |  il |  est |  rare | * d’entendre* |  autant |  de | * plaintes* |  concernant |  la |  qualité |  de |  l’eau |  ou | * l’effondrement* |  de |   | *pont* | s | .
+
+===== gla_Latn: 0 sentences pass; funnel {'length': 316, 'ratio': 301, 'oov': 105, 'no_wrong_cut': 100, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== gle_Latn: 3 sentences pass; funnel {'length': 375, 'ratio': 324, 'oov': 90, 'no_wrong_cut': 87, 'aligned': 3, 'unknown': 3, 'any_aligned_word': 3}
+--- id 286: BPE 29 vs FANTA 20 (1.45x), 5 spelled spans, gold-aligned cut words: leith
+  en:    Adekoya has since been in Edinburgh Sheriff Court charged with murdering her son.
+  FANTA: Is |  i | * gCúirt* | * Sirriam* |  Dhún | * Éideann* |  atá | * Adekoya* |  ó |  shin |  agus | * dúnmharú* |  a |  mic |  féin |  curtha |  ina |  le | ith | .
+--- id 820: BPE 28 vs FANTA 20 (1.40x), 5 spelled spans, gold-aligned cut words: leith
+  en:    There are different ways of purifying water, some more effective against specific threats.
+  FANTA: Tá | * slite* |  éagsúla |  ann |  le | * huisce* |  a | * íonghlanadh* | , |  cuid |  acu |  atá | * éifeachtach* |  i |  gcoinne | * bagairtí* |  ar |  le | ith | .
+--- id 978: BPE 20 vs FANTA 16 (1.25x), 4 spelled spans, gold-aligned cut words: is
+  en:    Persian has a relatively easy and mostly regular grammar.
+  FANTA: Tá | * gramadach* |  na | * Peirsise* | * réasúnta* |  éasca |  agus |  rialta |  den | * chui* | d |  i | s |  mó | .
+
+===== glg_Latn: 1 sentences pass; funnel {'length': 440, 'ratio': 261, 'oov': 74, 'no_wrong_cut': 70, 'aligned': 1, 'unknown': 1, 'any_aligned_word': 1}
+--- id 1006: BPE 28 vs FANTA 23 (1.22x), 5 spelled spans, gold-aligned cut words: horas
+  en:    This offers a good opportunity to see the Aurora borealis, as the sky will be dark more or less around the clock.
+  FANTA: *Isto* |  presenta |  unha |  excelente |  oportunidade |  para |  ver |  a | * aurora* | * boreal* | , |  posto |  que |  o |  ceo |  estará | * escuro* | * practicamente* |  as |  24 |  hora | s | .
+
+===== hin_Deva: 0 sentences pass; funnel {'length': 551, 'ratio': 551, 'oov': 139, 'no_wrong_cut': 123, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== hrv_Latn: 0 sentences pass; funnel {'length': 579, 'ratio': 509, 'oov': 33, 'no_wrong_cut': 33, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== hun_Latn: 0 sentences pass; funnel {'length': 507, 'ratio': 487, 'oov': 7, 'no_wrong_cut': 7, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== hye_Armn: 0 sentences pass; funnel {'length': 459, 'ratio': 454, 'oov': 2, 'no_wrong_cut': 2, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== ind_Latn: 0 sentences pass; funnel {'length': 463, 'ratio': 209, 'oov': 46, 'no_wrong_cut': 46, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== isl_Latn: 0 sentences pass; funnel {'length': 576, 'ratio': 534, 'oov': 50, 'no_wrong_cut': 48, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== ita_Latn: 0 sentences pass; funnel {'length': 365, 'ratio': 263, 'oov': 67, 'no_wrong_cut': 67, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== jpn_Jpan: 0 sentences pass; funnel {'length': 589, 'ratio': 306, 'oov': 2, 'no_wrong_cut': 2, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== kan_Knda: 0 sentences pass; funnel {'length': 520, 'ratio': 520, 'oov': 73, 'no_wrong_cut': 63, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== kat_Geor: 0 sentences pass; funnel {'length': 450, 'ratio': 442, 'oov': 7, 'no_wrong_cut': 6, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== kaz_Cyrl: 0 sentences pass; funnel {'length': 517, 'ratio': 377, 'oov': 11, 'no_wrong_cut': 9, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== khk_Cyrl: 0 sentences pass; funnel {'length': 512, 'ratio': 328, 'oov': 17, 'no_wrong_cut': 17, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== kir_Cyrl: 0 sentences pass; funnel {'length': 521, 'ratio': 426, 'oov': 12, 'no_wrong_cut': 8, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== lij_Latn: 0 sentences pass; funnel {'length': 434, 'ratio': 427, 'oov': 17, 'no_wrong_cut': 17, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== lit_Latn: 0 sentences pass; funnel {'length': 559, 'ratio': 522, 'oov': 13, 'no_wrong_cut': 13, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== lvs_Latn: 0 sentences pass; funnel {'length': 539, 'ratio': 456, 'oov': 8, 'no_wrong_cut': 7, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== mal_Mlym: 0 sentences pass; funnel {'length': 424, 'ratio': 424, 'oov': 7, 'no_wrong_cut': 7, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== mar_Deva: 0 sentences pass; funnel {'length': 530, 'ratio': 530, 'oov': 30, 'no_wrong_cut': 23, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== mkd_Cyrl: 0 sentences pass; funnel {'length': 503, 'ratio': 332, 'oov': 58, 'no_wrong_cut': 57, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== myv_Cyrl: 0 sentences pass; funnel {'length': 494, 'ratio': 493, 'oov': 0, 'no_wrong_cut': 0, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== nld_Latn: 0 sentences pass; funnel {'length': 428, 'ratio': 241, 'oov': 77, 'no_wrong_cut': 73, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== nob_Latn: 5 sentences pass; funnel {'length': 567, 'ratio': 378, 'oov': 106, 'no_wrong_cut': 96, 'aligned': 5, 'unknown': 5, 'any_aligned_word': 5}
+--- id 178: BPE 18 vs FANTA 13 (1.38x), 2 spelled spans, gold-aligned cut words: kamper
+  en:    For the Springboks, it ended a five-match losing streak.
+  FANTA: For | * Springboks* |  endte |  det |  med |  en | * tapsrekke* |  på |  fem |   | kamp | er | .
+--- id 363: BPE 29 vs FANTA 22 (1.32x), 5 spelled spans, gold-aligned cut words: og
+  en:    Prides are made up of one to three related adult males, along with as many as thirty females and cubs.
+  FANTA: *Løveflokker* |  består |  av |  én |  til |  tre | * beslektede* | * voksne* |  hanner | , |  sammen |  med |  så |  mange |  som | * tretti* | * kvinner* |  o | g |  ung | er | .
+--- id 185: BPE 34 vs FANTA 27 (1.26x), 6 spelled spans, gold-aligned cut words: og
+  en:    France is the seventh country in the European Union to suffer this virus; following Austria, Germany, Slovenia, Bulgaria, Greece and Italy.
+  FANTA: *Frankrike* |  er |  det | * sjuende* |  landet |  i |  EU |  som |  lider |  av |  dette | * viruset;* |  etter | * Østerrike* | , |  Tyskland | , | * Slovenia* | , |  Bulgaria | , | * Hellas* |  o | g |  Ital | ia | .
+--- id 739: BPE 25 vs FANTA 20 (1.25x), 5 spelled spans, gold-aligned cut words: og
+  en:    Most districts are served by small Japanese Coaster Buses, which are comfortable and sturdy.
+  FANTA: De |  fleste | * distriktene* | * betjenes* |  av |  små | * japanske* | * Coaster-busser* | , |  som |  er | * komfortable* |  o | g |   | sol | i | d | e | .
+--- id 142: BPE 34 vs FANTA 28 (1.21x), 6 spelled spans, gold-aligned cut words: og
+  en:    Despite there being no tsunami threat, residents started to panic and began to leave their businesses and homes.
+  FANTA: *Til* |  tross |  for |  at |  det |  ikke |  var |  noen | * tsunamitrussel* | , |  begynte |   | *innbyggerne* |  å |  få | * panikk* |  og |  begynte |  å | * forlate* |  sine | * virksomheter* |  o | g |  hj | e | m | .
+
+===== nso_Latn: 0 sentences pass; funnel {'length': 402, 'ratio': 393, 'oov': 46, 'no_wrong_cut': 44, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== oci_Latn: 0 sentences pass; funnel {'length': 389, 'ratio': 357, 'oov': 38, 'no_wrong_cut': 32, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== pes_Arab: 0 sentences pass; funnel {'length': 616, 'ratio': 295, 'oov': 45, 'no_wrong_cut': 42, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== pol_Latn: 0 sentences pass; funnel {'length': 497, 'ratio': 458, 'oov': 17, 'no_wrong_cut': 17, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== ron_Latn: 0 sentences pass; funnel {'length': 415, 'ratio': 362, 'oov': 43, 'no_wrong_cut': 40, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== rus_Cyrl: 0 sentences pass; funnel {'length': 467, 'ratio': 340, 'oov': 26, 'no_wrong_cut': 25, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== sin_Sinh: 0 sentences pass; funnel {'length': 549, 'ratio': 549, 'oov': 11, 'no_wrong_cut': 8, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== slk_Latn: 0 sentences pass; funnel {'length': 547, 'ratio': 518, 'oov': 16, 'no_wrong_cut': 14, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== slv_Latn: 0 sentences pass; funnel {'length': 545, 'ratio': 468, 'oov': 40, 'no_wrong_cut': 37, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== snd_Arab: 0 sentences pass; funnel {'length': 636, 'ratio': 323, 'oov': 29, 'no_wrong_cut': 27, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== sot_Latn: 1 sentences pass; funnel {'length': 350, 'ratio': 340, 'oov': 30, 'no_wrong_cut': 26, 'aligned': 1, 'unknown': 1, 'any_aligned_word': 1}
+--- id 972: BPE 43 vs FANTA 32 (1.34x), 7 spelled spans, gold-aligned cut words: tsamaisana
+  en:    All nouns, alongside the word Sie for you, always begin with a capital letter, even in the middle of a sentence.
+  FANTA: *Mareho* | * kaofela* | , |  ho | * tsama* | isana |  le | * lentswe* |  Sie | * bakeng* |  sa |  hao | , |  o |  dula |  o |  qala |  ka | * tlhaku* |  e | * kgolo* | , |  le |  ha |  e |  le |  hare |  ha |  pol | el | o | .
+
+===== spa_Latn: 0 sentences pass; funnel {'length': 352, 'ratio': 170, 'oov': 65, 'no_wrong_cut': 65, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== ssw_Latn: 0 sentences pass; funnel {'length': 415, 'ratio': 414, 'oov': 0, 'no_wrong_cut': 0, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== swe_Latn: 0 sentences pass; funnel {'length': 548, 'ratio': 432, 'oov': 78, 'no_wrong_cut': 78, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== tam_Taml: 0 sentences pass; funnel {'length': 378, 'ratio': 378, 'oov': 12, 'no_wrong_cut': 8, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== tat_Cyrl: 0 sentences pass; funnel {'length': 539, 'ratio': 335, 'oov': 23, 'no_wrong_cut': 23, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== tsn_Latn: 0 sentences pass; funnel {'length': 324, 'ratio': 317, 'oov': 57, 'no_wrong_cut': 54, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== tso_Latn: 0 sentences pass; funnel {'length': 340, 'ratio': 337, 'oov': 13, 'no_wrong_cut': 12, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== tur_Latn: 0 sentences pass; funnel {'length': 515, 'ratio': 470, 'oov': 7, 'no_wrong_cut': 7, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== uig_Arab: 0 sentences pass; funnel {'length': 461, 'ratio': 444, 'oov': 3, 'no_wrong_cut': 3, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== ukr_Cyrl: 0 sentences pass; funnel {'length': 521, 'ratio': 444, 'oov': 24, 'no_wrong_cut': 13, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== urd_Arab: 0 sentences pass; funnel {'length': 563, 'ratio': 387, 'oov': 73, 'no_wrong_cut': 63, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== uzn_Latn: 0 sentences pass; funnel {'length': 405, 'ratio': 385, 'oov': 11, 'no_wrong_cut': 9, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== wol_Latn: 0 sentences pass; funnel {'length': 597, 'ratio': 586, 'oov': 11, 'no_wrong_cut': 11, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== xho_Latn: 0 sentences pass; funnel {'length': 488, 'ratio': 488, 'oov': 1, 'no_wrong_cut': 1, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}
+
+===== zul_Latn: 0 sentences pass; funnel {'length': 424, 'ratio': 424, 'oov': 1, 'no_wrong_cut': 0, 'aligned': 0, 'unknown': 0, 'any_aligned_word': 0}

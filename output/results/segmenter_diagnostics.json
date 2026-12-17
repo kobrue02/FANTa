@@ -1,0 +1,307 @@
+{
+ "eng_Latn": {
+  "last_word": {
+   "words": 1012,
+   "cut_shipped": 0.8152173913043478,
+   "cut_threshold": 0.8152173913043478,
+   "mean_p_inside": 0.3527623709130209
+  },
+  "other_words": {
+   "words": 20875,
+   "cut_shipped": 0.031377245508982035,
+   "cut_threshold": 0.03118562874251497,
+   "mean_p_inside": 0.011948993196377967
+  },
+  "bytes_per_token_shipped": 4.831248628483651,
+  "bytes_per_token_threshold": 4.832132274938727,
+  "sum_p_per_byte": 0.20022535426975335,
+  "by_byte_position": {
+   "0-128": {
+    "words": 2218,
+    "cut_shipped": 0.060414788097385035,
+    "cut_threshold": 0.060414788097385035,
+    "mean_p_inside": 0.025541338034846397
+   },
+   "128-256": {
+    "words": 2128,
+    "cut_shipped": 0.07142857142857142,
+    "cut_threshold": 0.07142857142857142,
+    "mean_p_inside": 0.02854013625617721
+   },
+   "256-384": {
+    "words": 2130,
+    "cut_shipped": 0.12910798122065728,
+    "cut_threshold": 0.12910798122065728,
+    "mean_p_inside": 0.04062257373553536
+   },
+   "384-512": {
+    "words": 2132,
+    "cut_shipped": 0.11069418386491557,
+    "cut_threshold": 0.11069418386491557,
+    "mean_p_inside": 0.031930325870420315
+   },
+   "512-768": {
+    "words": 4280,
+    "cut_shipped": 0.16074766355140188,
+    "cut_threshold": 0.16074766355140188,
+    "mean_p_inside": 0.04947331299710829
+   },
+   "768-1024": {
+    "words": 4220,
+    "cut_shipped": 0.3334123222748815,
+    "cut_threshold": 0.3334123222748815,
+    "mean_p_inside": 0.12255320495596314
+   },
+   "1024-end": {
+    "words": 4644,
+    "cut_shipped": 0.3087855297157623,
+    "cut_threshold": 0.30857019810508185,
+    "mean_p_inside": 0.11531372868283948
+   }
+  }
+ },
+ "deu_Latn": {
+  "last_word": {
+   "words": 1012,
+   "cut_shipped": 0.8073122529644269,
+   "cut_threshold": 0.8073122529644269,
+   "mean_p_inside": 0.29186893697454497
+  },
+  "other_words": {
+   "words": 20726,
+   "cut_shipped": 0.03724790118691498,
+   "cut_threshold": 0.0363794268069092,
+   "mean_p_inside": 0.011400915810054053
+  },
+  "bytes_per_token_shipped": 5.51916696081892,
+  "bytes_per_token_threshold": 5.523261153696704,
+  "sum_p_per_byte": 0.17570347288490817,
+  "by_byte_position": {
+   "0-128": {
+    "words": 1871,
+    "cut_shipped": 0.05130946018172101,
+    "cut_threshold": 0.050774986638161414,
+    "mean_p_inside": 0.017459312701531195
+   },
+   "128-256": {
+    "words": 1802,
+    "cut_shipped": 0.08546059933407325,
+    "cut_threshold": 0.08379578246392896,
+    "mean_p_inside": 0.023488551357906288
+   },
+   "256-384": {
+    "words": 1787,
+    "cut_shipped": 0.15221040850587578,
+    "cut_threshold": 0.15165081141578063,
+    "mean_p_inside": 0.036532963722494594
+   },
+   "384-512": {
+    "words": 1794,
+    "cut_shipped": 0.10144927536231885,
+    "cut_threshold": 0.10144927536231885,
+    "mean_p_inside": 0.02474516637149598
+   },
+   "512-768": {
+    "words": 3568,
+    "cut_shipped": 0.15695067264573992,
+    "cut_threshold": 0.15667040358744394,
+    "mean_p_inside": 0.0420018986203444
+   },
+   "768-1024": {
+    "words": 3579,
+    "cut_shipped": 0.3763621123218776,
+    "cut_threshold": 0.3763621123218776,
+    "mean_p_inside": 0.12414607319289825
+   },
+   "1024-end": {
+    "words": 7184,
+    "cut_shipped": 0.37012806236080176,
+    "cut_threshold": 0.36957126948775054,
+    "mean_p_inside": 0.1344331956954647
+   }
+  }
+ },
+ "tur_Latn": {
+  "last_word": {
+   "words": 1012,
+   "cut_shipped": 0.8952569169960475,
+   "cut_threshold": 0.8952569169960475,
+   "mean_p_inside": 0.31903802308096146
+  },
+  "other_words": {
+   "words": 16588,
+   "cut_shipped": 0.042380033759344106,
+   "cut_threshold": 0.042380033759344106,
+   "mean_p_inside": 0.011598022856455404
+  },
+  "bytes_per_token_shipped": 6.1630620494228445,
+  "bytes_per_token_threshold": 6.1630620494228445,
+  "sum_p_per_byte": 0.15646848619264322,
+  "by_byte_position": {
+   "0-128": {
+    "words": 1595,
+    "cut_shipped": 0.06583072100313479,
+    "cut_threshold": 0.06583072100313479,
+    "mean_p_inside": 0.020666446450831745
+   },
+   "128-256": {
+    "words": 1546,
+    "cut_shipped": 0.11707632600258733,
+    "cut_threshold": 0.11707632600258733,
+    "mean_p_inside": 0.03269720953373713
+   },
+   "256-384": {
+    "words": 1541,
+    "cut_shipped": 0.3536664503569111,
+    "cut_threshold": 0.3536664503569111,
+    "mean_p_inside": 0.08178183333182261
+   },
+   "384-512": {
+    "words": 1553,
+    "cut_shipped": 0.3329040566645203,
+    "cut_threshold": 0.3329040566645203,
+    "mean_p_inside": 0.06723652327474464
+   },
+   "512-768": {
+    "words": 3040,
+    "cut_shipped": 0.4098684210526316,
+    "cut_threshold": 0.4098684210526316,
+    "mean_p_inside": 0.09679764423771789
+   },
+   "768-1024": {
+    "words": 3046,
+    "cut_shipped": 0.6411687458962574,
+    "cut_threshold": 0.6411687458962574,
+    "mean_p_inside": 0.21767092667043292
+   },
+   "1024-end": {
+    "words": 5150,
+    "cut_shipped": 0.6267961165048543,
+    "cut_threshold": 0.6269902912621359,
+    "mean_p_inside": 0.2155221882551894
+   }
+  }
+ },
+ "fin_Latn": {
+  "last_word": {
+   "words": 1012,
+   "cut_shipped": 0.8883399209486166,
+   "cut_threshold": 0.8883399209486166,
+   "mean_p_inside": 0.3015062986586507
+  },
+  "other_words": {
+   "words": 14952,
+   "cut_shipped": 0.054775280898876406,
+   "cut_threshold": 0.05470840021401819,
+   "mean_p_inside": 0.013909304114478153
+  },
+  "bytes_per_token_shipped": 6.42309047660999,
+  "bytes_per_token_threshold": 6.423373419673142,
+  "sum_p_per_byte": 0.14963709955966206,
+  "by_byte_position": {
+   "0-128": {
+    "words": 1491,
+    "cut_shipped": 0.10127431254191818,
+    "cut_threshold": 0.1006036217303823,
+    "mean_p_inside": 0.0285647016621033
+   },
+   "128-256": {
+    "words": 1444,
+    "cut_shipped": 0.14473684210526316,
+    "cut_threshold": 0.14473684210526316,
+    "mean_p_inside": 0.04154732974703398
+   },
+   "256-384": {
+    "words": 1411,
+    "cut_shipped": 0.40042523033309707,
+    "cut_threshold": 0.40042523033309707,
+    "mean_p_inside": 0.08910606250475107
+   },
+   "384-512": {
+    "words": 1405,
+    "cut_shipped": 0.3501779359430605,
+    "cut_threshold": 0.3501779359430605,
+    "mean_p_inside": 0.07201055326030835
+   },
+   "512-768": {
+    "words": 2783,
+    "cut_shipped": 0.4624505928853755,
+    "cut_threshold": 0.4624505928853755,
+    "mean_p_inside": 0.113769586460593
+   },
+   "768-1024": {
+    "words": 2787,
+    "cut_shipped": 0.6566200215285253,
+    "cut_threshold": 0.6566200215285253,
+    "mean_p_inside": 0.20896635170099664
+   },
+   "1024-end": {
+    "words": 4515,
+    "cut_shipped": 0.6438538205980067,
+    "cut_threshold": 0.6436323366555925,
+    "mean_p_inside": 0.21987387765359317
+   }
+  }
+ },
+ "hin_Deva": {
+  "last_word": {
+   "words": 1012,
+   "cut_shipped": 0.3211462450592885,
+   "cut_threshold": 0.3211462450592885,
+   "mean_p_inside": 0.05236578843618977
+  },
+  "other_words": {
+   "words": 24579,
+   "cut_shipped": 0.21929289230644045,
+   "cut_threshold": 0.21925220716872126,
+   "mean_p_inside": 0.02594723554408211
+  },
+  "bytes_per_token_shipped": 9.598297169542684,
+  "bytes_per_token_threshold": 9.598570492923654,
+  "sum_p_per_byte": 0.10121024441301099,
+  "by_byte_position": {
+   "0-128": {
+    "words": 987,
+    "cut_shipped": 0.21580547112462006,
+    "cut_threshold": 0.21580547112462006,
+    "mean_p_inside": 0.02466362775837353
+   },
+   "128-256": {
+    "words": 995,
+    "cut_shipped": 0.192964824120603,
+    "cut_threshold": 0.192964824120603,
+    "mean_p_inside": 0.022058859596839654
+   },
+   "256-384": {
+    "words": 1001,
+    "cut_shipped": 0.3106893106893107,
+    "cut_threshold": 0.3106893106893107,
+    "mean_p_inside": 0.03918735638796777
+   },
+   "384-512": {
+    "words": 961,
+    "cut_shipped": 0.3975026014568158,
+    "cut_threshold": 0.3975026014568158,
+    "mean_p_inside": 0.04814206661077202
+   },
+   "512-768": {
+    "words": 1947,
+    "cut_shipped": 0.3246019517205958,
+    "cut_threshold": 0.3246019517205958,
+    "mean_p_inside": 0.03918564841048021
+   },
+   "768-1024": {
+    "words": 1979,
+    "cut_shipped": 0.39868620515411823,
+    "cut_threshold": 0.39868620515411823,
+    "mean_p_inside": 0.05231049900783167
+   },
+   "1024-end": {
+    "words": 17569,
+    "cut_shipped": 0.43007570151972224,
+    "cut_threshold": 0.42848198531504356,
+    "mean_p_inside": 0.057753693133614156
+   }
+  }
+ }
+}

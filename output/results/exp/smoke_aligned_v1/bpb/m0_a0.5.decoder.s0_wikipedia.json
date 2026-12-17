@@ -1,0 +1,272 @@
+{
+  "languages": {
+    "en": {
+      "nats": 5852177.700256348,
+      "bytes": 1897381,
+      "targets": 321777.0,
+      "bits_per_byte": 4.449769311783354,
+      "in_vocab_nats": 290848.8850097656,
+      "oov_decision_nats": 38003.06524658203,
+      "oov_byte_nats": 5523325.75,
+      "oov_span_bytes": 1767082.0,
+      "oov_targets": 291842.0
+    },
+    "de": {
+      "nats": 5972077.40826416,
+      "bytes": 1839473,
+      "targets": 305317.0,
+      "bits_per_byte": 4.683888516280324,
+      "in_vocab_nats": 182189.8172607422,
+      "oov_decision_nats": 31991.96209716797,
+      "oov_byte_nats": 5757895.62890625,
+      "oov_span_bytes": 1767667.0,
+      "oov_targets": 287161.0
+    },
+    "fr": {
+      "nats": 5381953.707672119,
+      "bytes": 1748201,
+      "targets": 282163.0,
+      "bits_per_byte": 4.441433178651961,
+      "in_vocab_nats": 202586.45190429688,
+      "oov_decision_nats": 30956.751861572266,
+      "oov_byte_nats": 5148410.50390625,
+      "oov_span_bytes": 1661239.0,
+      "oov_targets": 260997.0
+    },
+    "es": {
+      "nats": 4952552.7697143555,
+      "bytes": 1597203,
+      "targets": 260501.0,
+      "bits_per_byte": 4.473459742191695,
+      "in_vocab_nats": 176396.75170898438,
+      "oov_decision_nats": 28065.236755371094,
+      "oov_byte_nats": 4748090.78125,
+      "oov_span_bytes": 1523106.0,
+      "oov_targets": 242403.0
+    },
+    "ru": {
+      "nats": 4547288.854261398,
+      "bytes": 1889041,
+      "targets": 196955.0,
+      "bits_per_byte": 3.4728473757491636,
+      "in_vocab_nats": 79757.47091293335,
+      "oov_decision_nats": 10284.131395339966,
+      "oov_byte_nats": 4457247.251953125,
+      "oov_span_bytes": 1854318.0,
+      "oov_targets": 189749.0
+    },
+    "zh": {
+      "nats": 7042826.999954224,
+      "bytes": 1723029,
+      "targets": 314193.0,
+      "bits_per_byte": 5.8969707339068895,
+      "in_vocab_nats": 182659.04553222656,
+      "oov_decision_nats": 17272.05207824707,
+      "oov_byte_nats": 6842895.90234375,
+      "oov_span_bytes": 1664195.0,
+      "oov_targets": 296800.0
+    },
+    "tr": {
+      "nats": 5565332.239135742,
+      "bytes": 1685159,
+      "targets": 279285.0,
+      "bits_per_byte": 4.7645813969486595,
+      "in_vocab_nats": 176522.73474121094,
+      "oov_decision_nats": 28798.12060546875,
+      "oov_byte_nats": 5360011.3837890625,
+      "oov_span_bytes": 1617734.0,
+      "oov_targets": 261286.0
+    },
+    "ar": {
+      "nats": 4495419.209182739,
+      "bytes": 1850680,
+      "targets": 228492.0,
+      "bits_per_byte": 3.5043978428496136,
+      "in_vocab_nats": 183216.24584960938,
+      "oov_decision_nats": 13300.330520629883,
+      "oov_byte_nats": 4298902.6328125,
+      "oov_span_bytes": 1759237.0,
+      "oov_targets": 211574.0
+    }
+  },
+  "pooled_bits_per_byte": 4.441545509658448,
+  "mean_bits_per_byte": 4.4609185122952075,
+  "max_over_min": 1.6980218523524355,
+  "gini": 0.08413639217001496,
+  "lossy": false,
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-17T15:27:48+00:00",
+    "git": {
+      "commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+      "branch": "main",
+      "dirty": true,
+      "untracked": 248
+    },
+    "spec": {
+      "name": "mix_mid_smoke",
+      "version": 1,
+      "hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+      "role": "heldout",
+      "parts": [
+        {
+          "role": "heldout",
+          "part": "web",
+          "corpus": "fineweb2",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "wikipedia",
+          "corpus": "wikipedia",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "opus100_docs",
+          "corpus": "opus100_docs",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "english_edu",
+          "corpus": "fineweb_edu_en",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    "checkpoint": {
+      "path": "checkpoints/exp/smoke_aligned_v1/models/m0_a0.5.decoder.s0/final.pt",
+      "sha256": "22087a0a83f12b2f7a1c4fb8bf1943e6d674cd77a6fac5d7d5861d060c476e22",
+      "size_bytes": 30284979
+    },
+    "vocab_json": {
+      "path": "vocab_out/exp/smoke_aligned_v1/final/m0_a0.5_4k.json",
+      "sha256": "552fed482d9d691d1ac93ff0177a3360e0d4e4efbc1d644ae260222e2cc7b18b",
+      "size_bytes": 78953,
+      "num_entries": 4000
+    },
+    "lineage": {
+      "schema_version": 2,
+      "spec_name": "mix_mid_smoke",
+      "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+      "spec_role": "heldout",
+      "git_commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+      "tokenizer_checkpoint_sha256": "5172111a4afa447878d9b89ae32d5ea2aaf50ed4358c5d485be5462024b31ffe",
+      "vocab_json_sha256": "552fed482d9d691d1ac93ff0177a3360e0d4e4efbc1d644ae260222e2cc7b18b",
+      "vocab_size": 4250,
+      "total_tokens": 2188691,
+      "num_docs": 4000,
+      "per_source": {
+        "wikipedia": {
+          "docs": 4000,
+          "tokens": 2188691,
+          "bytes": 93254596,
+          "languages": 8
+        }
+      }
+    },
+    "wandb": {
+      "run_id": "381b59b7",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/381b59b7",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "7784392",
+      "job_name": "smoke_aligned_v1.1.m0_a0.5.decoder.s0.eval_bpb",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n916",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": "heldout",
+      "shard_dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/smoke_aligned_v1/heldout/m0_a0.5_wikipedia",
+      "metric": "bits_per_byte",
+      "split": "heldout prefix layout (positions [0, 500) per source) when --spec is given"
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7784037/shard_data",
+        "schema_version": 2,
+        "spec_name": "mix_mid_smoke",
+        "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+        "spec_role": "pretrain",
+        "git_commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+        "tokenizer_checkpoint_sha256": "5172111a4afa447878d9b89ae32d5ea2aaf50ed4358c5d485be5462024b31ffe",
+        "vocab_json_sha256": "552fed482d9d691d1ac93ff0177a3360e0d4e4efbc1d644ae260222e2cc7b18b",
+        "vocab_size": 4250,
+        "total_tokens": 1057048,
+        "num_docs": 2710,
+        "per_source": {
+          "fineweb_edu_en": {
+            "docs": 121,
+            "tokens": 49371,
+            "bytes": 509313,
+            "languages": 1
+          },
+          "wikipedia": {
+            "docs": 693,
+            "tokens": 373383,
+            "bytes": 13617616,
+            "languages": 8
+          },
+          "opus100_docs": {
+            "docs": 948,
+            "tokens": 326563,
+            "bytes": 2147317,
+            "languages": 7
+          },
+          "fineweb2": {
+            "docs": 948,
+            "tokens": 307731,
+            "bytes": 5259095,
+            "languages": 7
+          }
+        }
+      },
+      "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+      "git": {
+        "commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+        "branch": "main",
+        "dirty": true,
+        "untracked": 248
+      },
+      "step": 207,
+      "vocab_json": {
+        "path": "vocab_out/exp/smoke_aligned_v1/final/m0_a0.5_4k.json",
+        "sha256": "552fed482d9d691d1ac93ff0177a3360e0d4e4efbc1d644ae260222e2cc7b18b",
+        "size_bytes": 78953
+      }
+    },
+    "language_keys": {
+      "n": 8,
+      "status": {
+        "exact": 8
+      },
+      "mapped": {},
+      "no_canonical_key": []
+    },
+    "lineage_notes": [
+      "model's training shards_meta not available: tokenizer identity vs the model's training data unverified"
+    ]
+  }
+}

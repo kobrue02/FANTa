@@ -1,0 +1,181 @@
+{
+  "languages": {
+    "en": {
+      "nats": 3067749.607954979,
+      "bytes": 1357630,
+      "targets": 491218,
+      "bits_per_byte": 3.259965635766527
+    }
+  },
+  "pooled_bits_per_byte": 3.259965635766527,
+  "mean_bits_per_byte": 3.259965635766527,
+  "max_over_min": 1.0,
+  "gini": 0.0,
+  "lossy": false,
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-17T15:16:00+00:00",
+    "git": {
+      "commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+      "branch": "main",
+      "dirty": true,
+      "untracked": 248
+    },
+    "spec": {
+      "name": "mix_mid_smoke",
+      "version": 1,
+      "hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+      "role": "heldout",
+      "parts": [
+        {
+          "role": "heldout",
+          "part": "web",
+          "corpus": "fineweb2",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "wikipedia",
+          "corpus": "wikipedia",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "opus100_docs",
+          "corpus": "opus100_docs",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "english_edu",
+          "corpus": "fineweb_edu_en",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    "checkpoint": {
+      "path": "checkpoints/exp/smoke_aligned_v1/models/bpe.decoder.s0/final.pt",
+      "sha256": "7def2fd54944a6239ce181303a3bcfd8d7c4801f4fe9ce9c8944dffc0da02273",
+      "size_bytes": 18831571
+    },
+    "vocab_json": null,
+    "lineage": {
+      "schema_version": 2,
+      "spec_name": "mix_mid_smoke",
+      "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+      "spec_role": "heldout",
+      "git_commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+      "tokenizer_checkpoint_sha256": "6f87d738f63f977c276b31ba89540c1615a4bac79165d2e359240902f63e5045",
+      "vocab_json_sha256": null,
+      "vocab_size": 4001,
+      "total_tokens": 491219,
+      "num_docs": 500,
+      "per_source": {
+        "fineweb_edu_en": {
+          "docs": 500,
+          "tokens": 491219,
+          "bytes": 2502900,
+          "languages": 1
+        }
+      }
+    },
+    "wandb": {
+      "run_id": "2801e105",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/2801e105",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "7784118",
+      "job_name": "smoke_aligned_v1.1.bpe.decoder.s0.eval_bpb",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n916",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": "heldout",
+      "shard_dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/smoke_aligned_v1/heldout/bpe_fineweb_edu_en",
+      "metric": "bits_per_byte",
+      "split": "heldout prefix layout (positions [0, 500) per source) when --spec is given"
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7784030/shard_data",
+        "schema_version": 2,
+        "spec_name": "mix_mid_smoke",
+        "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+        "spec_role": "pretrain",
+        "git_commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+        "tokenizer_checkpoint_sha256": "6f87d738f63f977c276b31ba89540c1615a4bac79165d2e359240902f63e5045",
+        "vocab_json_sha256": null,
+        "vocab_size": 4001,
+        "total_tokens": 2601768,
+        "num_docs": 2710,
+        "per_source": {
+          "fineweb_edu_en": {
+            "docs": 121,
+            "tokens": 109155,
+            "bytes": 509313,
+            "languages": 1
+          },
+          "wikipedia": {
+            "docs": 693,
+            "tokens": 891079,
+            "bytes": 13617616,
+            "languages": 8
+          },
+          "opus100_docs": {
+            "docs": 948,
+            "tokens": 798283,
+            "bytes": 2147317,
+            "languages": 7
+          },
+          "fineweb2": {
+            "docs": 948,
+            "tokens": 803251,
+            "bytes": 5259095,
+            "languages": 7
+          }
+        }
+      },
+      "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+      "git": {
+        "commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+        "branch": "main",
+        "dirty": true,
+        "untracked": 248
+      },
+      "step": 508,
+      "vocab_json": null
+    },
+    "language_keys": {
+      "n": 1,
+      "status": {
+        "exact": 1
+      },
+      "mapped": {},
+      "no_canonical_key": []
+    },
+    "lineage_notes": [
+      "model's training shards_meta not available: tokenizer identity vs the model's training data unverified"
+    ]
+  }
+}

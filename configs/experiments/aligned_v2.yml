@@ -1,0 +1,239 @@
+id: aligned_v2
+kind: real
+description: >-
+  Stage 0a tokenizer re-sweep + grid, gate G0a, stage 0b finalists (harvest/prep/held-out/OOV), gate G0b,
+  stage 1 mid-size pretraining (BPE + 2 FANTA) with the shared eval suite, stage 2 confirmation.
+
+env_defaults:
+  B: /pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers
+  PROJECT_ROOT: /home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers
+
+paths:
+  state_root: output/experiments/aligned_v2
+  ckpt_root: checkpoints/exp/aligned_v2
+  vocab_root: vocab_out/exp/aligned_v2
+  results_root: output/results/exp/aligned_v2
+  data_root: ${B}/exp/aligned_v2
+  logs_root: logs/exp/aligned_v2
+  harvest_cache: ${B}/harvest_cache
+
+data:
+  spec: configs/data/mix_mid.yml
+  derive: null
+  plan:
+    path: ${B}/mix/plan_mid.json
+    generate: null
+  morphology_gold_dir: data/morphology_gold_ext_plus
+  spec_cache:
+    enabled: true
+    dir: ${B}/exp/aligned_v1/spec_cache
+
+wandb:
+  entity: konradbrg-uni
+  projects: {fanta: fanta, bpe: bpe, pretraining: pretraining}
+
+waiters:
+  poll_seconds: 300
+  max_idle_hours: 12
+  resubmit_margin_seconds: 900
+
+slurm:
+  mail_type: FAIL
+
+resources:
+  seg_train:      {partition: gpu_a100_il, time: "06:00:00", gpus: 1, cpus: 16, mem: "",     resubmits: false}
+  seg_train_long: {partition: gpu_h100,    time: "16:00:00", gpus: 1, cpus: 16, mem: "",     resubmits: false}
+  bpe_train:      {partition: cpu_il,      time: "24:00:00", gpus: 0, cpus: 32, mem: "200G", resubmits: false}
+  sweep_agent:    {partition: gpu_a100_il, time: "24:00:00", gpus: 1, cpus: 16, mem: "",     resubmits: false}
+  tok_eval:       {partition: gpu_a100_il, time: "06:00:00", gpus: 1, cpus: 8,  mem: "",     resubmits: false}
+  tok_eval_cpu:   {partition: cpu_il,      time: "04:00:00", gpus: 0, cpus: 8,  mem: "64G",  resubmits: false}
+  data_cache:     {partition: cpu_il,      time: "06:00:00", gpus: 0, cpus: 8,  mem: "128G", resubmits: false}
+  harvest_cache:  {partition: cpu_il,      time: "12:00:00", gpus: 0, cpus: 8,  mem: "64G",  resubmits: false}
+  harvest:        {partition: gpu_a100_il, time: "10:00:00", gpus: 1, cpus: 16, mem: "",     resubmits: false}
+  waiter:         {partition: cpu_il,      time: "72:00:00", gpus: 0, cpus: 1,  mem: "2G",   resubmits: false}
+  launcher:       {partition: cpu_il,      time: "02:00:00", gpus: 0, cpus: 2,  mem: "8G",   resubmits: false}
+  merge:          {partition: cpu_il,      time: "04:00:00", gpus: 0, cpus: 4,  mem: "64G",  resubmits: false}
+  decoder:        {partition: gpu_h100,    time: "24:00:00", gpus: 4, cpus: 32, mem: "",     resubmits: true}
+  bpb_eval:       {partition: gpu_h100_il, time: "04:00:00", gpus: 1, cpus: 8,  mem: "",     resubmits: false}
+  lm_eval:        {partition: gpu_h100_il, time: "12:00:00", gpus: 1, cpus: 8,  mem: "",     resubmits: false}
+
+sweep:
+  enabled: false
+  template: configs/sweeps/fanta_spec_multi_param.yml
+  base_config: configs/train_tokenizer/fanta_spec_sweep_base.yml
+  base_overrides: {max_steps: 6000}
+  agents: 4
+  count_per_agent: 8
+  sweep_path: konradbrg-uni/fanta/1b94ik15
+  objective: eval/tuning_objective
+
+segmenter:
+  base_config: configs/train_tokenizer/fanta_spec_control.yml
+  overrides: {fairness_all_anchor_langs: true}
+  weights_from_sweep: true
+
+grid:
+  lambda_morph: [0, 3, 5, 10]
+  anchor_fraction: [0.2, 0.5]
+  seeds: [0, 1]
+  morph_modes:
+    enabled: true
+    lambda_morph: 3
+    anchor_fraction: 0.2
+    modes:
+      context: {short: ctx, config: {}}
+      both: {short: both, config: {morph_context_weight: 0.5}}
+  ablations:
+    enabled: true
+    lambda_morph: 5
+    anchor_fraction: 0.2
+    arms:
+      nofair:     {short: nofair,     config: {lambda_fair: 0.0}}
+      norate:     {short: norate,     config: {lambda_rate: 0.0}}
+      nofairrate: {short: nofairrate, config: {lambda_fair: 0.0, lambda_rate: 0.0}}
+      long:       {short: long,       config: {max_steps: 60000}, resource: seg_train_long}
+      long_ctrl:  {short: long,       config: {max_steps: 60000}, resource: seg_train_long, lambda_morph: 0}
+  extra_seeds:
+    m0_a0.2: [2, 3]
+    m0_a0.5: [2, 3]
+  curriculum:
+    enabled: true
+    lambda_morph: 3
+    schedule: [{progress: 0.0, anchor_fraction: 0.5}, {progress: 1.0, anchor_fraction: 0.1}]
+    interpolation: linear
+  bpe_reference:
+    enabled: true
+    config: configs/train_tokenizer/bpe_spec_128k.yml
+    seeds: [0]
+    overrides: {}
+
+tokenizer_eval:
+  parts: [bouquet_test, flores_devtest, mix_heldout]
+  morphology_protocol: heldout
+  morphscore:
+    enabled: true
+    gold_dir: null
+    protocol: heldout
+    sources: morphscore_ud
+
+metrics:
+  compression:    {file: tok_eval, path: avg_compression, agg: none}
+  compression_flores: {file: tok_eval, path: eval_parts.flores_devtest.avg_compression, agg: none}
+  heldout_compression: {file: tok_eval, path: eval_parts.mix_heldout.macro.mean_compression, agg: none}
+  compression_worst: {file: tok_eval, path: "per_lang_compression.*", agg: min}
+  compression_best:  {file: tok_eval, path: "per_lang_compression.*", agg: max}
+  compression_max_over_median: {file: tok_eval, path: "per_lang_compression.*", agg: max_over_median}
+  compression_p10:   {file: tok_eval, path: "per_lang_compression.*", agg: p10}
+  heldout_compression_worst: {file: tok_eval, path: "eval_parts.mix_heldout.per_language.*.compression", agg: min}
+  heldout_compression_best:  {file: tok_eval, path: "eval_parts.mix_heldout.per_language.*.compression", agg: max}
+  tokens_per_kb:  {file: tok_eval, path: avg_compression, agg: per_kb}
+  tokens_per_kb_heldout: {file: tok_eval, path: eval_parts.mix_heldout.macro.mean_compression, agg: per_kb}
+  fertility:      {file: tok_eval, path: "fertility.*", agg: mean}
+  fertility_worst: {file: tok_eval, path: "fertility.*", agg: max}
+  fertility_heldout: {file: tok_eval, path: eval_parts.mix_heldout.macro.mean_fertility, agg: none}
+  renyi_macro:    {file: tok_eval, path: "renyi.*", agg: mean}
+  gini:           {file: tok_eval, path: gini, agg: none}
+  gini_flores:    {file: tok_eval, path: eval_parts.flores_devtest.gini, agg: none}
+  parity_spread:  {file: tok_eval, path: token_parity_spread, agg: none}
+  parity_spread_flores: {file: tok_eval, path: eval_parts.flores_devtest.token_parity_spread, agg: none}
+  parity_worst:   {file: tok_eval, path: "token_parity.*", agg: max}
+  parity_best:    {file: tok_eval, path: "token_parity.*", agg: min}
+  parity_max_over_min: {file: tok_eval, path: "token_parity.*", agg: max_over_min}
+  oov_token_share: {file: postharvest, path: eval_parts.mix_heldout.macro.mean_oov_token_share, agg: none}
+  oov_byte_share:  {file: postharvest, path: eval_parts.mix_heldout.macro.mean_oov_byte_share, agg: none}
+  oov_token_share_worst: {file: postharvest, path: "eval_parts.mix_heldout.per_language.*.oov_token_share", agg: max}
+  oov_token_share_p90:   {file: postharvest, path: "eval_parts.mix_heldout.per_language.*.oov_token_share", agg: p90}
+  oov_byte_share_worst:  {file: postharvest, path: "eval_parts.mix_heldout.per_language.*.oov_byte_share", agg: max}
+  morph_f1:       {file: tok_eval, path: "morphology.*.consistency_f1", agg: mean}
+  morph_med:      {file: tok_eval, path: "morphology.*.med", agg: mean}
+  morph_precision: {file: tok_eval, path: "morphology.*.precision", agg: mean}
+  morph_recall:   {file: tok_eval, path: "morphology.*.recall", agg: mean}
+  morphscore:           {file: tok_eval, path: morphscore.macro_mean, agg: none}
+  morphscore_precision: {file: tok_eval, path: morphscore.macro_mean_boundary_precision, agg: none}
+  morphscore_all_boundaries: {file: tok_eval, path: morphscore.macro_mean_all_boundaries, agg: none}
+  morphscore_kept:      {file: tok_eval, path: morphscore.kept, agg: none}
+  morphscore_excluded:  {file: tok_eval, path: morphscore.excluded, agg: none}
+  morphscore_languages: {file: tok_eval, path: "morphscore.per_language.*.kept", agg: count_positive}
+
+gates:
+  G0a_i:
+    objective: eval/tuning_objective
+    direction: min
+    min_trials: 10
+    min_logged_steps: 0
+  G0a:
+    max_keep: 4
+    reference: m0_a0.2
+    exclude: []
+    constraints:
+      - {name: compression_within_3pct, metric: compression, compare: ratio_to_reference, op: ">=", value: 0.97}
+      - {name: gini_not_worse,          metric: gini,         compare: diff_to_reference,  op: "<=", value: 0.005}
+      - {name: parity_spread_within_10pct, metric: parity_spread, compare: ratio_to_reference, op: "<=", value: 1.10}
+    rank_by: {metric: morph_f1, direction: max}
+    tie_break: [{metric: parity_spread, direction: min}]
+    tie_epsilon: 0.005
+    seed_agg: mean
+  G0b:
+    promote: 2
+    constraints:
+      - {name: oov_token_share_below_10pct, metric: oov_token_share, compare: absolute, op: "<=", value: 0.10}
+    rank_by: {metric: morph_f1, direction: max}
+    tie_break: [{metric: oov_token_share, direction: min}]
+    tie_epsilon: 0.005
+
+  G1:
+    rank_column: decoder.bpb_fineweb2
+    direction: min
+
+finalists:
+  harvest_vocab_size: 128000
+  oov_bytes_cap: 64
+  bpe_in_stage: true
+
+pretrain:
+  systems:
+    bpe: [decoder]
+    fanta: [decoder]
+  decoder:
+    model_size: medium
+    seq_len: 2048
+    per_device_batch: 3
+    grad_accum: 10
+    gpus: 4
+    lr: 0.0003
+    beta2: 0.95
+    warmup_ratio: 0.01
+    epochs: 1.0
+    decoder: 768x6
+    oov_weight: 1.0
+    config_overrides: {save_steps: 1000, eval_interval: 1000}
+    system_overrides: {bpe: {}, fanta: {}}
+
+evals:
+  bpb_sources: [fineweb2, wikipedia, opus100, fineweb_edu_en]
+  lm_eval:
+    tasks: [blimp, xcopa, xnli]
+    num_fewshot: 8
+    limit: 200
+    lambada: {enabled: false, note: "LAMBADA stays OFF until the adapter audit is done (owner); set enabled: true to add lambada_multilingual"}
+  sib:
+    decoder_tasks: [sib200]
+    decoder_zero_shot_fewshot: 0
+    decoder_in_language_fewshot: 8
+    sib_limit: 200
+    include_path: src/systems/pretraining/lm_eval_tasks/sib200
+
+confirm:
+  seeds: [1]
+  models: [decoder]
+  fanta_rank: 1
+  ablation:
+    enabled: true
+    placeholder: false
+    label: lr_x2
+    model: decoder
+    config_overrides: {learning_rate: 0.0006}
+
+stretch_2p6b:
+  enabled: false
+  note: "2.6B FANTA: stub only. Enabling it fails with 'not implemented'."

@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+\begin{axis}[
+  xlabel={Trunk tokens seen (B)}, ylabel={Pooled bits per byte (held-out)}, xmode=log,
+  xtick={1.914,2.400,3.827,4.800}, xticklabels={2,2,4,5}, minor xtick={},
+]
+\addplot[hs bpe, mark=*] coordinates {(2.4002,1.1353) (4.8004,1.0343)};
+\addlegendentry{BPE}
+\addplot[hs ours, mark=*] coordinates {(1.9137,1.4501) (3.8273,1.2804)};
+\addlegendentry{FANTa}
+\end{axis}
+\end{tikzpicture}

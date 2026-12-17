@@ -1,0 +1,11 @@
+data_spec: configs/data/mix_mid.yml
+step_sequences: 192
+eval_every_steps: 1000
+vocab_size: 50000
+max_steps: 6000
+max_seq_length: 1024
+anchor_lang: en
+lambda_morph: 0.0
+morphology_gold_dir: data/morphology_gold
+use_wandb: true
+wandb_project: fanta

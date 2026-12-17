@@ -1,0 +1,71 @@
+{
+ "spec": "configs/data/mix_mid.yml",
+ "tokenizer_train_anchor": {
+  "oldi_seed": {
+   "source": "oldi_seed",
+   "items": 6193,
+   "languages": 47,
+   "language_pairs": 0,
+   "pair_items": 0,
+   "sentences": 291071
+  },
+  "flores_dev": {
+   "source": "flores_plus",
+   "items": 997,
+   "languages": 228,
+   "language_pairs": 0,
+   "pair_items": 0,
+   "sentences": 227316
+  },
+  "smol": {
+   "source": "smol",
+   "items": 98178,
+   "languages": 117,
+   "language_pairs": 115,
+   "pair_items": 98178,
+   "sentences": 196356
+  },
+  "opus100": {
+   "source": "opus100",
+   "items": 15800,
+   "languages": 80,
+   "language_pairs": 79,
+   "pair_items": 15800,
+   "sentences": 31600
+  }
+ },
+ "tokenizer_train_text": {
+  "web": {
+   "source": "fineweb2",
+   "items": 42057,
+   "languages": 106,
+   "language_pairs": 0,
+   "pair_items": 0,
+   "sentences": 42057
+  },
+  "wikipedia": {
+   "source": "wikipedia",
+   "items": 10700,
+   "languages": 107,
+   "language_pairs": 0,
+   "pair_items": 0,
+   "sentences": 10700
+  },
+  "opus100_docs": {
+   "source": "opus100_docs",
+   "items": 7900,
+   "languages": 79,
+   "language_pairs": 0,
+   "pair_items": 0,
+   "sentences": 7900
+  },
+  "english_edu": {
+   "source": "fineweb_edu_en",
+   "items": 400,
+   "languages": 1,
+   "language_pairs": 0,
+   "pair_items": 0,
+   "sentences": 400
+  }
+ }
+}

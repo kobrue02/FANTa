@@ -1,0 +1,187 @@
+id: smoke_aligned_v1
+kind: smoke
+description: Miniature end-to-end run of the aligned_v1 DAG (plumbing check only).
+
+env_defaults:
+  B: /pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers
+  PROJECT_ROOT: /home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers
+
+paths:
+  state_root: output/experiments/smoke_aligned_v1
+  ckpt_root: checkpoints/exp/smoke_aligned_v1
+  vocab_root: vocab_out/exp/smoke_aligned_v1
+  results_root: output/results/exp/smoke_aligned_v1
+  data_root: ${B}/exp/smoke_aligned_v1
+  logs_root: logs/exp/smoke_aligned_v1
+  harvest_cache: ${B}/exp/smoke_aligned_v1/harvest_cache
+
+data:
+  spec: configs/data/mix_mid.yml
+  derive:
+    name: mix_mid_smoke
+    languages: [en, de, fr, es, ru, zh, tr, ar]
+    heldout_docs: 20
+    text_docs: 30
+    anchor_docs: 20
+    smol_groups: 100
+    harvest_plan_fraction: 0.5
+    harvest_min_bytes: 50000
+  plan:
+    path: ""
+    generate: {bytes_per_language: 300000}
+  morphology_gold_dir: data/morphology_gold
+  spec_cache:
+    enabled: true
+    dir: ${B}/exp/smoke_aligned_v1/spec_cache
+
+wandb:
+  entity: konradbrg-uni
+  projects: {fanta: fanta, bpe: bpe, pretraining: pretraining}
+
+waiters:
+  poll_seconds: 30
+  max_idle_hours: 2
+  resubmit_margin_seconds: 900
+
+slurm:
+  mail_type: FAIL
+
+resources:
+  seg_train:      {partition: gpu_a100_il, time: "00:45:00", gpus: 1, cpus: 8,  mem: "",    resubmits: false}
+  bpe_train:      {partition: cpu_il,      time: "01:00:00", gpus: 0, cpus: 8,  mem: "32G", resubmits: false}
+  sweep_agent:    {partition: gpu_a100_il, time: "01:30:00", gpus: 1, cpus: 8,  mem: "",    resubmits: false}
+  tok_eval:       {partition: gpu_a100_il, time: "00:45:00", gpus: 1, cpus: 8,  mem: "",    resubmits: false}
+  tok_eval_cpu:   {partition: cpu_il,      time: "00:45:00", gpus: 0, cpus: 4,  mem: "16G", resubmits: false}
+  data_cache:     {partition: cpu_il,      time: "02:00:00", gpus: 0, cpus: 8,  mem: "32G",  resubmits: false}
+  harvest_cache:  {partition: cpu_il,      time: "01:00:00", gpus: 0, cpus: 4,  mem: "16G", resubmits: false}
+  harvest:        {partition: gpu_a100_il, time: "01:00:00", gpus: 1, cpus: 8,  mem: "",    resubmits: false}
+  waiter:         {partition: cpu_il,      time: "06:00:00", gpus: 0, cpus: 1,  mem: "2G",  resubmits: false}
+  launcher:       {partition: cpu_il,      time: "01:00:00", gpus: 0, cpus: 2,  mem: "8G",  resubmits: false}
+  merge:          {partition: cpu_il,      time: "01:00:00", gpus: 0, cpus: 2,  mem: "16G", resubmits: false}
+  decoder:        {partition: gpu_h100_il, time: "01:00:00", gpus: 1, cpus: 8,  mem: "",    resubmits: true}
+  bpb_eval:       {partition: gpu_h100_il, time: "00:30:00", gpus: 1, cpus: 8,  mem: "",    resubmits: false}
+  lm_eval:        {partition: gpu_h100_il, time: "01:00:00", gpus: 1, cpus: 8,  mem: "",    resubmits: false}
+
+sweep:
+  enabled: true
+  template: configs/sweeps/fanta_spec_multi_param.yml
+  base_config: configs/train_tokenizer/fanta_spec_sweep_base.yml
+  base_overrides: {max_steps: 100, eval_every_steps: 50, step_sequences: 24, max_seq_length: 256, vocab_size: 4000}
+  agents: 1
+  count_per_agent: 3
+  sweep_path: ""
+  objective: eval/tuning_objective
+
+segmenter:
+  base_config: configs/train_tokenizer/fanta_spec_control.yml
+  overrides: {max_steps: 200, eval_every_steps: 100, step_sequences: 24, max_seq_length: 256, vocab_size: 4000}
+  weights_from_sweep: true
+
+grid:
+  lambda_morph: [0, 3]
+  anchor_fraction: [0.2, 0.5]
+  seeds: [0, 1]
+  curriculum:
+    enabled: true
+    lambda_morph: 3
+    schedule: [{progress: 0.0, anchor_fraction: 0.5}, {progress: 1.0, anchor_fraction: 0.1}]
+    interpolation: linear
+  bpe_reference:
+    enabled: true
+    config: configs/train_tokenizer/bpe_spec_128k.yml
+    seeds: [0]
+    overrides: {vocab_size: 4000}
+
+tokenizer_eval:
+  parts: [bouquet_test, flores_devtest, mix_heldout]
+  morphology_protocol: heldout
+
+metrics:
+  compression:    {file: tok_eval, path: avg_compression, agg: none}
+  gini:           {file: tok_eval, path: gini, agg: none}
+  parity_spread:  {file: tok_eval, path: token_parity_spread, agg: none}
+  morph_f1:       {file: tok_eval, path: "morphology.*.consistency_f1", agg: mean}
+  heldout_compression: {file: tok_eval, path: eval_parts.mix_heldout.macro.mean_compression, agg: none}
+  oov_token_share: {file: postharvest, path: eval_parts.mix_heldout.macro.mean_oov_token_share, agg: none}
+  oov_byte_share:  {file: postharvest, path: eval_parts.mix_heldout.macro.mean_oov_byte_share, agg: none}
+
+gates:
+  G0a_i:
+    objective: eval/tuning_objective
+    direction: min
+    min_trials: 2
+    min_logged_steps: 0
+  G0a:
+    max_keep: 3
+    reference: m0_a0.2
+    exclude: []
+    constraints: []
+    rank_by: {metric: morph_f1, direction: max}
+    tie_break: [{metric: parity_spread, direction: min}]
+    tie_epsilon: 0.005
+    seed_agg: mean
+  G0b:
+    promote: 2
+    constraints: []
+    rank_by: {metric: morph_f1, direction: max}
+    tie_break: [{metric: oov_token_share, direction: min}]
+    tie_epsilon: 0.005
+
+  G1:
+    rank_column: decoder.bpb_fineweb2
+    direction: min
+
+finalists:
+  harvest_vocab_size: 4000
+  oov_bytes_cap: 64
+  bpe_in_stage: true
+
+pretrain:
+  systems:
+    bpe: [decoder]
+    fanta: [decoder]
+  decoder:
+    model_size: tiny
+    seq_len: 256
+    per_device_batch: 4
+    grad_accum: 1
+    gpus: 1
+    lr: 0.003
+    beta2: 0.95
+    warmup_ratio: 0.05
+    epochs: 0.2
+    decoder: 128x2
+    oov_weight: 1.0
+    config_overrides: {save_steps: 100, eval_interval: 50, eval_iters: 10, log_steps: 20, num_workers: 2}
+    system_overrides:
+      bpe: {}
+      fanta: {encoder_dim: 128, encoder_layers: 1, encoder_heads: 4}
+
+evals:
+  bpb_sources: [fineweb2, wikipedia, opus100, fineweb_edu_en]
+  lm_eval:
+    tasks: [xcopa]
+    num_fewshot: 0
+    limit: 10
+    lambada: {enabled: false, note: "LAMBADA stays OFF until the adapter audit is done"}
+  sib:
+    decoder_tasks: [sib200_eng_Latn, sib200_deu_Latn]
+    decoder_zero_shot_fewshot: 0
+    decoder_in_language_fewshot: 2
+    sib_limit: 10
+    include_path: src/systems/pretraining/lm_eval_tasks/sib200
+
+confirm:
+  seeds: [1]
+  models: [decoder]
+  fanta_rank: 1
+  ablation:
+    enabled: true
+    placeholder: false
+    label: oov_weight_half
+    model: decoder
+    config_overrides: {oov_weight: 0.5}
+
+stretch_2p6b:
+  enabled: false
+  note: "2.6B FANTA: stub only."

@@ -1,0 +1,495 @@
+{
+  "m0_a0.5": {
+    "eval_parts": {
+      "mix_heldout": {
+        "per_language": {
+          "ar": {
+            "docs": 60,
+            "bytes": 141316,
+            "tokens": 17341,
+            "words": 13810,
+            "compression": 8.149241681563923,
+            "fertility": 1.2556842867487328,
+            "oov_tokens": 16245,
+            "oov_token_share": 0.9367971858601003,
+            "oov_bytes": 134981,
+            "oov_byte_share": 0.9551713889439271
+          },
+          "de": {
+            "docs": 60,
+            "bytes": 150153,
+            "tokens": 26307,
+            "words": 21066,
+            "compression": 5.707720378606455,
+            "fertility": 1.2487895186556537,
+            "oov_tokens": 25036,
+            "oov_token_share": 0.9516858630782682,
+            "oov_bytes": 145699,
+            "oov_byte_share": 0.9703369230052014
+          },
+          "en": {
+            "docs": 40,
+            "bytes": 134890,
+            "tokens": 22611,
+            "words": 21369,
+            "compression": 5.96568042103401,
+            "fertility": 1.0581215779868034,
+            "oov_tokens": 20625,
+            "oov_token_share": 0.9121666445535359,
+            "oov_bytes": 125824,
+            "oov_byte_share": 0.9327896804803915
+          },
+          "es": {
+            "docs": 60,
+            "bytes": 131207,
+            "tokens": 20779,
+            "words": 21085,
+            "compression": 6.314403965542134,
+            "fertility": 0.9854873132558691,
+            "oov_tokens": 19440,
+            "oov_token_share": 0.935559940324366,
+            "oov_bytes": 125411,
+            "oov_byte_share": 0.9558255276014237
+          },
+          "fr": {
+            "docs": 60,
+            "bytes": 141266,
+            "tokens": 22320,
+            "words": 21904,
+            "compression": 6.329121863799283,
+            "fertility": 1.0189919649379109,
+            "oov_tokens": 20649,
+            "oov_token_share": 0.9251344086021506,
+            "oov_bytes": 134006,
+            "oov_byte_share": 0.948607591352484
+          },
+          "ru": {
+            "docs": 60,
+            "bytes": 189592,
+            "tokens": 20253,
+            "words": 16132,
+            "compression": 9.36118105959611,
+            "fertility": 1.2554549962806842,
+            "oov_tokens": 19531,
+            "oov_token_share": 0.9643509603515529,
+            "oov_bytes": 185732,
+            "oov_byte_share": 0.9796404911599645
+          },
+          "tr": {
+            "docs": 60,
+            "bytes": 120981,
+            "tokens": 19370,
+            "words": 15137,
+            "compression": 6.245792462570986,
+            "fertility": 1.2796459007729404,
+            "oov_tokens": 18500,
+            "oov_token_share": 0.9550851832731028,
+            "oov_bytes": 117672,
+            "oov_byte_share": 0.9726485977136906
+          },
+          "zh": {
+            "docs": 60,
+            "bytes": 166425,
+            "tokens": 29439,
+            "words": 4734,
+            "compression": 5.653215122796291,
+            "fertility": 6.218631178707224,
+            "oov_tokens": 28025,
+            "oov_token_share": 0.9519684771901219,
+            "oov_bytes": 160996,
+            "oov_byte_share": 0.9673786991137149
+          }
+        },
+        "macro": {
+          "mean_compression": 6.715794619438649,
+          "mean_fertility": 1.7901008421682274,
+          "mean_oov_token_share": 0.9415935829041499,
+          "mean_oov_byte_share": 0.9602998624213497
+        },
+        "languages_without_tokenizer": [],
+        "oov_vocab_size": 4000
+      }
+    }
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-17T14:38:22+00:00",
+    "git": {
+      "commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+      "branch": "main",
+      "dirty": true,
+      "untracked": 248
+    },
+    "spec": {
+      "name": "mix_mid_smoke",
+      "version": 1,
+      "hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+      "role": "tokenizer_eval",
+      "parts": [
+        {
+          "role": "tokenizer_eval",
+          "part": "bouquet_test",
+          "corpus": "bouquet",
+          "hf_split": "test",
+          "range": [
+            null,
+            null
+          ]
+        },
+        {
+          "role": "tokenizer_eval",
+          "part": "flores_devtest",
+          "corpus": "flores_plus",
+          "hf_split": "devtest",
+          "range": [
+            null,
+            null
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "web",
+          "corpus": "fineweb2",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "wikipedia",
+          "corpus": "wikipedia",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "opus100_docs",
+          "corpus": "opus100_docs",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "english_edu",
+          "corpus": "fineweb_edu_en",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    "checkpoint": {
+      "path": "checkpoints/exp/smoke_aligned_v1/seg/m0_a0.5_s0.pt",
+      "sha256": "5172111a4afa447878d9b89ae32d5ea2aaf50ed4358c5d485be5462024b31ffe",
+      "size_bytes": 868981
+    },
+    "vocab_json": {
+      "path": "vocab_out/exp/smoke_aligned_v1/final/m0_a0.5_4k.json",
+      "sha256": "552fed482d9d691d1ac93ff0177a3360e0d4e4efbc1d644ae260222e2cc7b18b",
+      "size_bytes": 78953,
+      "num_entries": 4000
+    },
+    "lineage": null,
+    "wandb": {
+      "run_id": "7abca8f7",
+      "url": "https://wandb.ai/konradbrg-uni/fanta/runs/7abca8f7",
+      "project": "fanta"
+    },
+    "slurm": {
+      "job_id": "7782552",
+      "job_name": "smoke_aligned_v1.0b.m0_a0.5.oov_eval",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n908",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval": {
+      "data_source": "spec",
+      "reportable": true,
+      "key_space": "canonical",
+      "anchor_lang": "en",
+      "parts": [
+        "mix_heldout"
+      ],
+      "groups_per_part": {},
+      "docs_per_language": {
+        "de": 60,
+        "fr": 60,
+        "es": 60,
+        "ru": 60,
+        "zh": 60,
+        "tr": 60,
+        "ar": 60,
+        "en": 40
+      },
+      "unmapped_keys": {
+        "web": {
+          "excluded": {},
+          "status_counts": {
+            "exact": 7
+          },
+          "merged": {},
+          "collisions": 0
+        },
+        "wikipedia": {
+          "excluded": {},
+          "status_counts": {
+            "exact": 8
+          },
+          "merged": {},
+          "collisions": 0
+        },
+        "opus100_docs": {
+          "excluded": {},
+          "status_counts": {
+            "exact": 7
+          },
+          "merged": {},
+          "collisions": 0
+        },
+        "english_edu": {
+          "excluded": {},
+          "status_counts": {
+            "exact": 1
+          },
+          "merged": {},
+          "collisions": 0
+        }
+      },
+      "load_report": {
+        "role": "tokenizer_eval",
+        "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+        "items": {
+          "web": 140,
+          "wikipedia": 160,
+          "opus100_docs": 140,
+          "english_edu": 20
+        },
+        "languages": {
+          "web": {
+            "de": 20,
+            "fr": 20,
+            "es": 20,
+            "ru": 20,
+            "zh": 20,
+            "tr": 20,
+            "ar": 20
+          },
+          "wikipedia": {
+            "en": 20,
+            "de": 20,
+            "fr": 20,
+            "es": 20,
+            "ru": 20,
+            "zh": 20,
+            "tr": 20,
+            "ar": 20
+          },
+          "opus100_docs": {
+            "de": 20,
+            "fr": 20,
+            "es": 20,
+            "ru": 20,
+            "zh": 20,
+            "tr": 20,
+            "ar": 20
+          },
+          "english_edu": {
+            "en": 20
+          }
+        },
+        "bytes": {
+          "web": {
+            "de": 54422,
+            "fr": 38067,
+            "es": 38976,
+            "ru": 72111,
+            "zh": 57831,
+            "tr": 32056,
+            "ar": 49066
+          },
+          "wikipedia": {
+            "en": 76522,
+            "de": 78136,
+            "fr": 79590,
+            "es": 75973,
+            "ru": 81911,
+            "zh": 77299,
+            "tr": 68633,
+            "ar": 77729
+          },
+          "opus100_docs": {
+            "de": 17595,
+            "fr": 23609,
+            "es": 16258,
+            "ru": 35570,
+            "zh": 31295,
+            "tr": 20292,
+            "ar": 14521
+          },
+          "english_edu": {
+            "en": 58368
+          }
+        },
+        "ranges": {
+          "web": {
+            "de": [
+              0,
+              20
+            ],
+            "fr": [
+              0,
+              20
+            ],
+            "es": [
+              0,
+              20
+            ],
+            "ru": [
+              0,
+              20
+            ],
+            "zh": [
+              0,
+              20
+            ],
+            "tr": [
+              0,
+              20
+            ],
+            "ar": [
+              0,
+              20
+            ]
+          },
+          "wikipedia": {
+            "en": [
+              0,
+              20
+            ],
+            "de": [
+              0,
+              20
+            ],
+            "fr": [
+              0,
+              20
+            ],
+            "es": [
+              0,
+              20
+            ],
+            "ru": [
+              0,
+              20
+            ],
+            "zh": [
+              0,
+              20
+            ],
+            "tr": [
+              0,
+              20
+            ],
+            "ar": [
+              0,
+              20
+            ]
+          },
+          "opus100_docs": {
+            "de": [
+              0,
+              20
+            ],
+            "fr": [
+              0,
+              20
+            ],
+            "es": [
+              0,
+              20
+            ],
+            "ru": [
+              0,
+              20
+            ],
+            "zh": [
+              0,
+              20
+            ],
+            "tr": [
+              0,
+              20
+            ],
+            "ar": [
+              0,
+              20
+            ]
+          },
+          "english_edu": {
+            "en": [
+              0,
+              20
+            ]
+          }
+        },
+        "normalization": {
+          "web": {
+            "status_counts": {
+              "exact": 7
+            },
+            "excluded": {},
+            "merged": {},
+            "collisions": [],
+            "groups_seen": 140
+          },
+          "wikipedia": {
+            "status_counts": {
+              "exact": 8
+            },
+            "excluded": {},
+            "merged": {},
+            "collisions": [],
+            "groups_seen": 160
+          },
+          "opus100_docs": {
+            "status_counts": {
+              "exact": 7
+            },
+            "excluded": {},
+            "merged": {},
+            "collisions": [],
+            "groups_seen": 140
+          },
+          "english_edu": {
+            "status_counts": {
+              "exact": 1
+            },
+            "excluded": {},
+            "merged": {},
+            "collisions": [],
+            "groups_seen": 20
+          }
+        },
+        "truncated": {
+          "web": 45,
+          "wikipedia": 136,
+          "opus100_docs": 0,
+          "english_edu": 9
+        }
+      }
+    }
+  }
+}

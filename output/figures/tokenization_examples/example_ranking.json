@@ -1,0 +1,1598 @@
+[
+ {
+  "lang": "sat_Olck",
+  "ratio": 12.763940659012972,
+  "bpe_tokens": 342431,
+  "fanta_tokens": 26828,
+  "sentences": 1012
+ },
+ {
+  "lang": "khk_Mong",
+  "ratio": 12.079435930969778,
+  "bpe_tokens": 424870,
+  "fanta_tokens": 35173,
+  "sentences": 1012
+ },
+ {
+  "lang": "ccp_Cakm",
+  "ratio": 11.56268107046403,
+  "bpe_tokens": 470948,
+  "fanta_tokens": 40730,
+  "sentences": 1012
+ },
+ {
+  "lang": "taq_Tfng",
+  "ratio": 8.532630006535337,
+  "bpe_tokens": 274179,
+  "fanta_tokens": 32133,
+  "sentences": 1012
+ },
+ {
+  "lang": "nqo_Nkoo",
+  "ratio": 8.116959688392072,
+  "bpe_tokens": 304248,
+  "fanta_tokens": 37483,
+  "sentences": 1012
+ },
+ {
+  "lang": "zgh_Tfng",
+  "ratio": 7.810729527683098,
+  "bpe_tokens": 272696,
+  "fanta_tokens": 34913,
+  "sentences": 1012
+ },
+ {
+  "lang": "mni_Mtei",
+  "ratio": 7.445356889204546,
+  "bpe_tokens": 335458,
+  "fanta_tokens": 45056,
+  "sentences": 1012
+ },
+ {
+  "lang": "shn_Mymr",
+  "ratio": 4.308421603243102,
+  "bpe_tokens": 197679,
+  "fanta_tokens": 45882,
+  "sentences": 1012
+ },
+ {
+  "lang": "tam_Taml",
+  "ratio": 4.08207675891264,
+  "bpe_tokens": 116678,
+  "fanta_tokens": 28583,
+  "sentences": 1012
+ },
+ {
+  "lang": "kbp_Latn",
+  "ratio": 4.013792005096353,
+  "bpe_tokens": 126013,
+  "fanta_tokens": 31395,
+  "sentences": 1012
+ },
+ {
+  "lang": "khm_Khmr",
+  "ratio": 3.9502728134086973,
+  "bpe_tokens": 120906,
+  "fanta_tokens": 30607,
+  "sentences": 1012
+ },
+ {
+  "lang": "tel_Telu",
+  "ratio": 3.8504204273702074,
+  "bpe_tokens": 99826,
+  "fanta_tokens": 25926,
+  "sentences": 1012
+ },
+ {
+  "lang": "mya_Mymr",
+  "ratio": 3.821881625134675,
+  "bpe_tokens": 109967,
+  "fanta_tokens": 28773,
+  "sentences": 1012
+ },
+ {
+  "lang": "mal_Mlym",
+  "ratio": 3.65428130219659,
+  "bpe_tokens": 115954,
+  "fanta_tokens": 31731,
+  "sentences": 1012
+ },
+ {
+  "lang": "ory_Orya",
+  "ratio": 3.476207125624978,
+  "bpe_tokens": 99423,
+  "fanta_tokens": 28601,
+  "sentences": 1012
+ },
+ {
+  "lang": "bod_Tibt",
+  "ratio": 3.46830900243309,
+  "bpe_tokens": 114038,
+  "fanta_tokens": 32880,
+  "sentences": 1012
+ },
+ {
+  "lang": "guj_Gujr",
+  "ratio": 3.232840626372018,
+  "bpe_tokens": 88360,
+  "fanta_tokens": 27332,
+  "sentences": 1012
+ },
+ {
+  "lang": "dzo_Tibt",
+  "ratio": 3.1873286150792612,
+  "bpe_tokens": 122046,
+  "fanta_tokens": 38291,
+  "sentences": 1012
+ },
+ {
+  "lang": "nus_Latn",
+  "ratio": 3.166942447125365,
+  "bpe_tokens": 105266,
+  "fanta_tokens": 33239,
+  "sentences": 1012
+ },
+ {
+  "lang": "ben_Beng",
+  "ratio": 2.9738618002091055,
+  "bpe_tokens": 93864,
+  "fanta_tokens": 31563,
+  "sentences": 1012
+ },
+ {
+  "lang": "asm_Beng",
+  "ratio": 2.9373481486280735,
+  "bpe_tokens": 90673,
+  "fanta_tokens": 30869,
+  "sentences": 1012
+ },
+ {
+  "lang": "sin_Sinh",
+  "ratio": 2.9187202486966095,
+  "bpe_tokens": 90133,
+  "fanta_tokens": 30881,
+  "sentences": 1012
+ },
+ {
+  "lang": "npi_Deva",
+  "ratio": 2.895140664961637,
+  "bpe_tokens": 90560,
+  "fanta_tokens": 31280,
+  "sentences": 1012
+ },
+ {
+  "lang": "san_Deva",
+  "ratio": 2.877323076923077,
+  "bpe_tokens": 93513,
+  "fanta_tokens": 32500,
+  "sentences": 1012
+ },
+ {
+  "lang": "mni_Beng",
+  "ratio": 2.83182847322622,
+  "bpe_tokens": 103812,
+  "fanta_tokens": 36659,
+  "sentences": 1012
+ },
+ {
+  "lang": "mar_Deva",
+  "ratio": 2.8058277761670047,
+  "bpe_tokens": 96773,
+  "fanta_tokens": 34490,
+  "sentences": 1012
+ },
+ {
+  "lang": "pan_Guru",
+  "ratio": 2.7783112995759542,
+  "bpe_tokens": 89106,
+  "fanta_tokens": 32072,
+  "sentences": 1012
+ },
+ {
+  "lang": "knc_Arab",
+  "ratio": 2.6524780049370213,
+  "bpe_tokens": 83813,
+  "fanta_tokens": 31598,
+  "sentences": 1012
+ },
+ {
+  "lang": "kas_Deva",
+  "ratio": 2.6388294505891925,
+  "bpe_tokens": 87559,
+  "fanta_tokens": 33181,
+  "sentences": 1012
+ },
+ {
+  "lang": "chv_Cyrl",
+  "ratio": 2.6385041086701326,
+  "bpe_tokens": 78667,
+  "fanta_tokens": 29815,
+  "sentences": 1012
+ },
+ {
+  "lang": "mag_Deva",
+  "ratio": 2.609151229471282,
+  "bpe_tokens": 86903,
+  "fanta_tokens": 33307,
+  "sentences": 1012
+ },
+ {
+  "lang": "mai_Deva",
+  "ratio": 2.5905523694536674,
+  "bpe_tokens": 85825,
+  "fanta_tokens": 33130,
+  "sentences": 1012
+ },
+ {
+  "lang": "kan_Knda",
+  "ratio": 2.5868195849122895,
+  "bpe_tokens": 103077,
+  "fanta_tokens": 39847,
+  "sentences": 1012
+ },
+ {
+  "lang": "fon_Latn",
+  "ratio": 2.560429722470904,
+  "bpe_tokens": 97240,
+  "fanta_tokens": 37978,
+  "sentences": 1012
+ },
+ {
+  "lang": "awa_Deva",
+  "ratio": 2.5310083175251714,
+  "bpe_tokens": 86725,
+  "fanta_tokens": 34265,
+  "sentences": 1012
+ },
+ {
+  "lang": "hne_Deva",
+  "ratio": 2.5047934562725382,
+  "bpe_tokens": 85436,
+  "fanta_tokens": 34109,
+  "sentences": 1012
+ },
+ {
+  "lang": "bho_Deva",
+  "ratio": 2.500072314946053,
+  "bpe_tokens": 86430,
+  "fanta_tokens": 34571,
+  "sentences": 1012
+ },
+ {
+  "lang": "kik_Latn",
+  "ratio": 2.469782150386507,
+  "bpe_tokens": 70290,
+  "fanta_tokens": 28460,
+  "sentences": 1012
+ },
+ {
+  "lang": "hin_Deva",
+  "ratio": 2.4647474229739736,
+  "bpe_tokens": 86557,
+  "fanta_tokens": 35118,
+  "sentences": 1012
+ },
+ {
+  "lang": "ewe_Latn",
+  "ratio": 2.3927671159210835,
+  "bpe_tokens": 71192,
+  "fanta_tokens": 29753,
+  "sentences": 1012
+ },
+ {
+  "lang": "zul_Latn",
+  "ratio": 2.362834523707082,
+  "bpe_tokens": 54917,
+  "fanta_tokens": 23242,
+  "sentences": 1012
+ },
+ {
+  "lang": "bam_Latn",
+  "ratio": 2.3310070142046455,
+  "bpe_tokens": 66133,
+  "fanta_tokens": 28371,
+  "sentences": 1012
+ },
+ {
+  "lang": "ssw_Latn",
+  "ratio": 2.3202220182684323,
+  "bpe_tokens": 53089,
+  "fanta_tokens": 22881,
+  "sentences": 1012
+ },
+ {
+  "lang": "xho_Latn",
+  "ratio": 2.3021385648639097,
+  "bpe_tokens": 52102,
+  "fanta_tokens": 22632,
+  "sentences": 1012
+ },
+ {
+  "lang": "kas_Arab",
+  "ratio": 2.285209784545602,
+  "bpe_tokens": 70533,
+  "fanta_tokens": 30865,
+  "sentences": 1012
+ },
+ {
+  "lang": "tuk_Latn",
+  "ratio": 2.268555615216224,
+  "bpe_tokens": 54924,
+  "fanta_tokens": 24211,
+  "sentences": 1012
+ },
+ {
+  "lang": "ayr_Latn",
+  "ratio": 2.2678945344216057,
+  "bpe_tokens": 53071,
+  "fanta_tokens": 23401,
+  "sentences": 1012
+ },
+ {
+  "lang": "kaa_Latn",
+  "ratio": 2.2500206833788368,
+  "bpe_tokens": 54392,
+  "fanta_tokens": 24174,
+  "sentences": 1012
+ },
+ {
+  "lang": "lao_Laoo",
+  "ratio": 2.2439321145566855,
+  "bpe_tokens": 71927,
+  "fanta_tokens": 32054,
+  "sentences": 1012
+ },
+ {
+  "lang": "gug_Latn",
+  "ratio": 2.2246838093642682,
+  "bpe_tokens": 53121,
+  "fanta_tokens": 23878,
+  "sentences": 1012
+ },
+ {
+  "lang": "twi_Latn_asan1239",
+  "ratio": 2.2221353270560265,
+  "bpe_tokens": 71035,
+  "fanta_tokens": 31967,
+  "sentences": 1012
+ },
+ {
+  "lang": "kab_Latn",
+  "ratio": 2.1907719928186715,
+  "bpe_tokens": 61013,
+  "fanta_tokens": 27850,
+  "sentences": 1012
+ },
+ {
+  "lang": "arb_Latn",
+  "ratio": 2.159014191862364,
+  "bpe_tokens": 59483,
+  "fanta_tokens": 27551,
+  "sentences": 1012
+ },
+ {
+  "lang": "gaz_Latn",
+  "ratio": 2.1298423724285334,
+  "bpe_tokens": 55804,
+  "fanta_tokens": 26201,
+  "sentences": 1012
+ },
+ {
+  "lang": "vmw_Latn",
+  "ratio": 2.129621161490028,
+  "bpe_tokens": 60543,
+  "fanta_tokens": 28429,
+  "sentences": 1012
+ },
+ {
+  "lang": "quy_Latn",
+  "ratio": 2.1231630510846746,
+  "bpe_tokens": 48544,
+  "fanta_tokens": 22864,
+  "sentences": 1012
+ },
+ {
+  "lang": "twi_Latn_akua1239",
+  "ratio": 2.116211560546127,
+  "bpe_tokens": 66339,
+  "fanta_tokens": 31348,
+  "sentences": 1012
+ },
+ {
+  "lang": "sna_Latn",
+  "ratio": 2.112841913891414,
+  "bpe_tokens": 51135,
+  "fanta_tokens": 24202,
+  "sentences": 1012
+ },
+ {
+  "lang": "dik_Latn",
+  "ratio": 2.076155840414806,
+  "bpe_tokens": 57659,
+  "fanta_tokens": 27772,
+  "sentences": 1012
+ },
+ {
+  "lang": "myv_Cyrl",
+  "ratio": 2.048683592762469,
+  "bpe_tokens": 56726,
+  "fanta_tokens": 27689,
+  "sentences": 1012
+ },
+ {
+  "lang": "ibo_Latn",
+  "ratio": 2.0481193597259733,
+  "bpe_tokens": 62185,
+  "fanta_tokens": 30362,
+  "sentences": 1012
+ },
+ {
+  "lang": "tir_Ethi",
+  "ratio": 2.0252032265151754,
+  "bpe_tokens": 64525,
+  "fanta_tokens": 31861,
+  "sentences": 1012
+ },
+ {
+  "lang": "umb_Latn",
+  "ratio": 2.0247883175849797,
+  "bpe_tokens": 49500,
+  "fanta_tokens": 24447,
+  "sentences": 1012
+ },
+ {
+  "lang": "taq_Latn",
+  "ratio": 1.992328278322926,
+  "bpe_tokens": 55835,
+  "fanta_tokens": 28025,
+  "sentences": 1012
+ },
+ {
+  "lang": "lug_Latn",
+  "ratio": 1.9877544333865749,
+  "bpe_tokens": 48535,
+  "fanta_tokens": 24417,
+  "sentences": 1012
+ },
+ {
+  "lang": "kin_Latn",
+  "ratio": 1.9832358529225496,
+  "bpe_tokens": 53236,
+  "fanta_tokens": 26843,
+  "sentences": 1012
+ },
+ {
+  "lang": "szl_Latn",
+  "ratio": 1.961258804817087,
+  "bpe_tokens": 51789,
+  "fanta_tokens": 26406,
+  "sentences": 1012
+ },
+ {
+  "lang": "ace_Arab",
+  "ratio": 1.9589037063204686,
+  "bpe_tokens": 66542,
+  "fanta_tokens": 33969,
+  "sentences": 1012
+ },
+ {
+  "lang": "run_Latn",
+  "ratio": 1.9529995621077214,
+  "bpe_tokens": 53520,
+  "fanta_tokens": 27404,
+  "sentences": 1012
+ },
+ {
+  "lang": "tso_Latn_MZ",
+  "ratio": 1.946037218137686,
+  "bpe_tokens": 55320,
+  "fanta_tokens": 28427,
+  "sentences": 1012
+ },
+ {
+  "lang": "tum_Latn",
+  "ratio": 1.944927816447538,
+  "bpe_tokens": 60355,
+  "fanta_tokens": 31032,
+  "sentences": 1012
+ },
+ {
+  "lang": "kmr_Latn",
+  "ratio": 1.9195620281246646,
+  "bpe_tokens": 53646,
+  "fanta_tokens": 27947,
+  "sentences": 1012
+ },
+ {
+  "lang": "mlt_Latn",
+  "ratio": 1.9069195077667944,
+  "bpe_tokens": 47263,
+  "fanta_tokens": 24785,
+  "sentences": 1012
+ },
+ {
+  "lang": "bug_Latn",
+  "ratio": 1.9049009801960393,
+  "bpe_tokens": 47613,
+  "fanta_tokens": 24995,
+  "sentences": 1012
+ },
+ {
+  "lang": "min_Arab",
+  "ratio": 1.9033446791752229,
+  "bpe_tokens": 67662,
+  "fanta_tokens": 35549,
+  "sentences": 1012
+ },
+ {
+  "lang": "mos_Latn",
+  "ratio": 1.8999699006722184,
+  "bpe_tokens": 56811,
+  "fanta_tokens": 29901,
+  "sentences": 1012
+ },
+ {
+  "lang": "nya_Latn",
+  "ratio": 1.8921404044257917,
+  "bpe_tokens": 49593,
+  "fanta_tokens": 26210,
+  "sentences": 1012
+ },
+ {
+  "lang": "tha_Thai",
+  "ratio": 1.889139058646939,
+  "bpe_tokens": 70480,
+  "fanta_tokens": 37308,
+  "sentences": 1012
+ },
+ {
+  "lang": "ltg_Latn",
+  "ratio": 1.8885444056355716,
+  "bpe_tokens": 48122,
+  "fanta_tokens": 25481,
+  "sentences": 1012
+ },
+ {
+  "lang": "knc_Latn",
+  "ratio": 1.8845214446217475,
+  "bpe_tokens": 57868,
+  "fanta_tokens": 30707,
+  "sentences": 1012
+ },
+ {
+  "lang": "ltz_Latn",
+  "ratio": 1.8807409843253315,
+  "bpe_tokens": 51474,
+  "fanta_tokens": 27369,
+  "sentences": 1012
+ },
+ {
+  "lang": "kam_Latn",
+  "ratio": 1.850426399703374,
+  "bpe_tokens": 49906,
+  "fanta_tokens": 26970,
+  "sentences": 1012
+ },
+ {
+  "lang": "nya_Latn_MZ",
+  "ratio": 1.849726775956284,
+  "bpe_tokens": 50775,
+  "fanta_tokens": 27450,
+  "sentences": 1012
+ },
+ {
+  "lang": "bjn_Arab",
+  "ratio": 1.8490780464244112,
+  "bpe_tokens": 65082,
+  "fanta_tokens": 35197,
+  "sentences": 1012
+ },
+ {
+  "lang": "bem_Latn",
+  "ratio": 1.840692786278796,
+  "bpe_tokens": 54733,
+  "fanta_tokens": 29735,
+  "sentences": 1012
+ },
+ {
+  "lang": "crh_Latn",
+  "ratio": 1.8163197335553705,
+  "bpe_tokens": 43628,
+  "fanta_tokens": 24020,
+  "sentences": 1012
+ },
+ {
+  "lang": "mhr_Cyrl",
+  "ratio": 1.801655945089107,
+  "bpe_tokens": 58534,
+  "fanta_tokens": 32489,
+  "sentences": 1012
+ },
+ {
+  "lang": "yor_Latn",
+  "ratio": 1.790530220379664,
+  "bpe_tokens": 57442,
+  "fanta_tokens": 32081,
+  "sentences": 1012
+ },
+ {
+  "lang": "ace_Latn",
+  "ratio": 1.7885487107081817,
+  "bpe_tokens": 48137,
+  "fanta_tokens": 26914,
+  "sentences": 1012
+ },
+ {
+  "lang": "seh_Latn_MZ",
+  "ratio": 1.7812120581399382,
+  "bpe_tokens": 51347,
+  "fanta_tokens": 28827,
+  "sentences": 1012
+ },
+ {
+  "lang": "pbt_Arab",
+  "ratio": 1.778000522966966,
+  "bpe_tokens": 61197,
+  "fanta_tokens": 34419,
+  "sentences": 1012
+ },
+ {
+  "lang": "cjk_Latn",
+  "ratio": 1.7732430521968823,
+  "bpe_tokens": 47663,
+  "fanta_tokens": 26879,
+  "sentences": 1012
+ },
+ {
+  "lang": "fin_Latn",
+  "ratio": 1.739009778874108,
+  "bpe_tokens": 39479,
+  "fanta_tokens": 22702,
+  "sentences": 1012
+ },
+ {
+  "lang": "lmo_Latn_east2276",
+  "ratio": 1.7348270237788652,
+  "bpe_tokens": 60627,
+  "fanta_tokens": 34947,
+  "sentences": 1012
+ },
+ {
+  "lang": "kmb_Latn",
+  "ratio": 1.7314027271499932,
+  "bpe_tokens": 51298,
+  "fanta_tokens": 29628,
+  "sentences": 1012
+ },
+ {
+  "lang": "scn_Latn",
+  "ratio": 1.7273305983873248,
+  "bpe_tokens": 48842,
+  "fanta_tokens": 28276,
+  "sentences": 1012
+ },
+ {
+  "lang": "tyv_Cyrl",
+  "ratio": 1.7186215422654922,
+  "bpe_tokens": 55606,
+  "fanta_tokens": 32355,
+  "sentences": 1012
+ },
+ {
+  "lang": "kjh_Cyrl",
+  "ratio": 1.717213235078242,
+  "bpe_tokens": 58490,
+  "fanta_tokens": 34061,
+  "sentences": 1012
+ },
+ {
+  "lang": "tso_Latn",
+  "ratio": 1.7167529166794255,
+  "bpe_tokens": 56064,
+  "fanta_tokens": 32657,
+  "sentences": 1012
+ },
+ {
+  "lang": "epo_Latn",
+  "ratio": 1.7164719495352918,
+  "bpe_tokens": 45986,
+  "fanta_tokens": 26791,
+  "sentences": 1012
+ },
+ {
+  "lang": "hye_Armn",
+  "ratio": 1.7126835308685653,
+  "bpe_tokens": 48409,
+  "fanta_tokens": 28265,
+  "sentences": 1012
+ },
+ {
+  "lang": "kat_Geor",
+  "ratio": 1.7026713498533819,
+  "bpe_tokens": 52839,
+  "fanta_tokens": 31033,
+  "sentences": 1012
+ },
+ {
+  "lang": "ell_Grek",
+  "ratio": 1.6730075233959263,
+  "bpe_tokens": 54704,
+  "fanta_tokens": 32698,
+  "sentences": 1012
+ },
+ {
+  "lang": "uzn_Latn",
+  "ratio": 1.6664245065988619,
+  "bpe_tokens": 41289,
+  "fanta_tokens": 24777,
+  "sentences": 1012
+ },
+ {
+  "lang": "lij_Latn",
+  "ratio": 1.6518489885324057,
+  "bpe_tokens": 51280,
+  "fanta_tokens": 31044,
+  "sentences": 1012
+ },
+ {
+  "lang": "dyu_Latn",
+  "ratio": 1.6512333594361785,
+  "bpe_tokens": 50607,
+  "fanta_tokens": 30648,
+  "sentences": 1012
+ },
+ {
+  "lang": "hun_Latn",
+  "ratio": 1.64046875,
+  "bpe_tokens": 41996,
+  "fanta_tokens": 25600,
+  "sentences": 1012
+ },
+ {
+  "lang": "amh_Ethi",
+  "ratio": 1.6387137220193975,
+  "bpe_tokens": 44437,
+  "fanta_tokens": 27117,
+  "sentences": 1012
+ },
+ {
+  "lang": "frp_Latn_savo1253",
+  "ratio": 1.6375330017805612,
+  "bpe_tokens": 53341,
+  "fanta_tokens": 32574,
+  "sentences": 1012
+ },
+ {
+  "lang": "lua_Latn",
+  "ratio": 1.6361336205422778,
+  "bpe_tokens": 47852,
+  "fanta_tokens": 29247,
+  "sentences": 1012
+ },
+ {
+  "lang": "fuv_Latn",
+  "ratio": 1.6256965618757229,
+  "bpe_tokens": 46386,
+  "fanta_tokens": 28533,
+  "sentences": 1012
+ },
+ {
+  "lang": "nso_Latn",
+  "ratio": 1.6143233561299108,
+  "bpe_tokens": 54527,
+  "fanta_tokens": 33777,
+  "sentences": 1012
+ },
+ {
+  "lang": "fao_Latn",
+  "ratio": 1.6135972461273667,
+  "bpe_tokens": 45000,
+  "fanta_tokens": 27888,
+  "sentences": 1012
+ },
+ {
+  "lang": "plt_Latn",
+  "ratio": 1.6012839299420836,
+  "bpe_tokens": 45896,
+  "fanta_tokens": 28662,
+  "sentences": 1012
+ },
+ {
+  "lang": "wol_Latn",
+  "ratio": 1.6011886874353067,
+  "bpe_tokens": 47954,
+  "fanta_tokens": 29949,
+  "sentences": 1012
+ },
+ {
+  "lang": "sot_Latn",
+  "ratio": 1.6000707422036196,
+  "bpe_tokens": 54284,
+  "fanta_tokens": 33926,
+  "sentences": 1012
+ },
+ {
+  "lang": "ckb_Arab",
+  "ratio": 1.5876204972095382,
+  "bpe_tokens": 46938,
+  "fanta_tokens": 29565,
+  "sentences": 1012
+ },
+ {
+  "lang": "lmo_Latn",
+  "ratio": 1.5867012305578112,
+  "bpe_tokens": 50803,
+  "fanta_tokens": 32018,
+  "sentences": 1012
+ },
+ {
+  "lang": "srd_Latn",
+  "ratio": 1.5855823977868562,
+  "bpe_tokens": 49291,
+  "fanta_tokens": 31087,
+  "sentences": 1012
+ },
+ {
+  "lang": "ces_Latn",
+  "ratio": 1.583944296539013,
+  "bpe_tokens": 38672,
+  "fanta_tokens": 24415,
+  "sentences": 1012
+ },
+ {
+  "lang": "hau_Latn",
+  "ratio": 1.5835831595411887,
+  "bpe_tokens": 48597,
+  "fanta_tokens": 30688,
+  "sentences": 1012
+ },
+ {
+  "lang": "uig_Arab",
+  "ratio": 1.576909847087151,
+  "bpe_tokens": 50428,
+  "fanta_tokens": 31979,
+  "sentences": 1012
+ },
+ {
+  "lang": "ekk_Latn",
+  "ratio": 1.5689050363317465,
+  "bpe_tokens": 37569,
+  "fanta_tokens": 23946,
+  "sentences": 1012
+ },
+ {
+  "lang": "ban_Latn",
+  "ratio": 1.5628696223570793,
+  "bpe_tokens": 40433,
+  "fanta_tokens": 25871,
+  "sentences": 1012
+ },
+ {
+  "lang": "smo_Latn",
+  "ratio": 1.5598558403485652,
+  "bpe_tokens": 57997,
+  "fanta_tokens": 37181,
+  "sentences": 1012
+ },
+ {
+  "lang": "tsn_Latn",
+  "ratio": 1.5577583129685055,
+  "bpe_tokens": 56732,
+  "fanta_tokens": 36419,
+  "sentences": 1012
+ },
+ {
+  "lang": "tur_Latn",
+  "ratio": 1.5547360086677502,
+  "bpe_tokens": 37309,
+  "fanta_tokens": 23997,
+  "sentences": 1012
+ },
+ {
+  "lang": "azj_Latn",
+  "ratio": 1.5522952225079885,
+  "bpe_tokens": 39835,
+  "fanta_tokens": 25662,
+  "sentences": 1012
+ },
+ {
+  "lang": "azb_Arab",
+  "ratio": 1.546802688916664,
+  "bpe_tokens": 45790,
+  "fanta_tokens": 29603,
+  "sentences": 1012
+ },
+ {
+  "lang": "lin_Latn",
+  "ratio": 1.545590483152788,
+  "bpe_tokens": 46513,
+  "fanta_tokens": 30094,
+  "sentences": 1012
+ },
+ {
+  "lang": "lit_Latn",
+  "ratio": 1.5452861342676494,
+  "bpe_tokens": 38371,
+  "fanta_tokens": 24831,
+  "sentences": 1012
+ },
+ {
+  "lang": "slk_Latn",
+  "ratio": 1.542775890670669,
+  "bpe_tokens": 39060,
+  "fanta_tokens": 25318,
+  "sentences": 1012
+ },
+ {
+  "lang": "luo_Latn",
+  "ratio": 1.5411360757383825,
+  "bpe_tokens": 46231,
+  "fanta_tokens": 29998,
+  "sentences": 1012
+ },
+ {
+  "lang": "mri_Latn",
+  "ratio": 1.5403265173292835,
+  "bpe_tokens": 56798,
+  "fanta_tokens": 36874,
+  "sentences": 1012
+ },
+ {
+  "lang": "isl_Latn",
+  "ratio": 1.5378811210348013,
+  "bpe_tokens": 39948,
+  "fanta_tokens": 25976,
+  "sentences": 1012
+ },
+ {
+  "lang": "lld_Latn",
+  "ratio": 1.5363678251711428,
+  "bpe_tokens": 46681,
+  "fanta_tokens": 30384,
+  "sentences": 1012
+ },
+ {
+  "lang": "gla_Latn",
+  "ratio": 1.5355239229949207,
+  "bpe_tokens": 48974,
+  "fanta_tokens": 31894,
+  "sentences": 1012
+ },
+ {
+  "lang": "lus_Latn",
+  "ratio": 1.5354124870812815,
+  "bpe_tokens": 50512,
+  "fanta_tokens": 32898,
+  "sentences": 1012
+ },
+ {
+  "lang": "min_Latn",
+  "ratio": 1.5265559688614487,
+  "bpe_tokens": 39808,
+  "fanta_tokens": 26077,
+  "sentences": 1012
+ },
+ {
+  "lang": "lim_Latn",
+  "ratio": 1.5258575104875383,
+  "bpe_tokens": 43284,
+  "fanta_tokens": 28367,
+  "sentences": 1012
+ },
+ {
+  "lang": "lld_Latn_gard1241",
+  "ratio": 1.5201539783030573,
+  "bpe_tokens": 47783,
+  "fanta_tokens": 31433,
+  "sentences": 1012
+ },
+ {
+  "lang": "eus_Latn",
+  "ratio": 1.5197677746432805,
+  "bpe_tokens": 37172,
+  "fanta_tokens": 24459,
+  "sentences": 1012
+ },
+ {
+  "lang": "oci_Latn_aran1260",
+  "ratio": 1.5193947282785552,
+  "bpe_tokens": 46691,
+  "fanta_tokens": 30730,
+  "sentences": 1012
+ },
+ {
+  "lang": "pol_Latn",
+  "ratio": 1.5173077621590207,
+  "bpe_tokens": 41773,
+  "fanta_tokens": 27531,
+  "sentences": 1012
+ },
+ {
+  "lang": "fur_Latn",
+  "ratio": 1.4993377483443708,
+  "bpe_tokens": 47544,
+  "fanta_tokens": 31710,
+  "sentences": 1012
+ },
+ {
+  "lang": "ilo_Latn",
+  "ratio": 1.4973780889879738,
+  "bpe_tokens": 47687,
+  "fanta_tokens": 31847,
+  "sentences": 1012
+ },
+ {
+  "lang": "tgk_Cyrl",
+  "ratio": 1.4878290948690027,
+  "bpe_tokens": 46453,
+  "fanta_tokens": 31222,
+  "sentences": 1012
+ },
+ {
+  "lang": "fij_Latn",
+  "ratio": 1.4874640013552431,
+  "bpe_tokens": 52683,
+  "fanta_tokens": 35418,
+  "sentences": 1012
+ },
+ {
+  "lang": "ktu_Latn",
+  "ratio": 1.4872315288843112,
+  "bpe_tokens": 49095,
+  "fanta_tokens": 33011,
+  "sentences": 1012
+ },
+ {
+  "lang": "oci_Latn",
+  "ratio": 1.4870180449175645,
+  "bpe_tokens": 45818,
+  "fanta_tokens": 30812,
+  "sentences": 1012
+ },
+ {
+  "lang": "bjn_Latn",
+  "ratio": 1.485135406218656,
+  "bpe_tokens": 37017,
+  "fanta_tokens": 24925,
+  "sentences": 1012
+ },
+ {
+  "lang": "kea_Latn",
+  "ratio": 1.4812277045879985,
+  "bpe_tokens": 41938,
+  "fanta_tokens": 28313,
+  "sentences": 1012
+ },
+ {
+  "lang": "bel_Cyrl",
+  "ratio": 1.4795220845992054,
+  "bpe_tokens": 50647,
+  "fanta_tokens": 34232,
+  "sentences": 1012
+ },
+ {
+  "lang": "als_Latn",
+  "ratio": 1.4792999688721336,
+  "bpe_tokens": 42771,
+  "fanta_tokens": 28913,
+  "sentences": 1012
+ },
+ {
+  "lang": "vec_Latn",
+  "ratio": 1.4790211005666214,
+  "bpe_tokens": 42547,
+  "fanta_tokens": 28767,
+  "sentences": 1012
+ },
+ {
+  "lang": "deu_Latn",
+  "ratio": 1.462972114366396,
+  "bpe_tokens": 41446,
+  "fanta_tokens": 28330,
+  "sentences": 1012
+ },
+ {
+  "lang": "ron_Latn",
+  "ratio": 1.4563361115836027,
+  "bpe_tokens": 42809,
+  "fanta_tokens": 29395,
+  "sentences": 1012
+ },
+ {
+  "lang": "pag_Latn",
+  "ratio": 1.4554571159283696,
+  "bpe_tokens": 38606,
+  "fanta_tokens": 26525,
+  "sentences": 1012
+ },
+ {
+  "lang": "som_Latn",
+  "ratio": 1.4519743319865548,
+  "bpe_tokens": 42765,
+  "fanta_tokens": 29453,
+  "sentences": 1012
+ },
+ {
+  "lang": "ydd_Hebr",
+  "ratio": 1.4503189770829341,
+  "bpe_tokens": 52970,
+  "fanta_tokens": 36523,
+  "sentences": 1012
+ },
+ {
+  "lang": "tpi_Latn",
+  "ratio": 1.4480036888358467,
+  "bpe_tokens": 53385,
+  "fanta_tokens": 36868,
+  "sentences": 1012
+ },
+ {
+  "lang": "arg_Latn",
+  "ratio": 1.444490671104426,
+  "bpe_tokens": 45136,
+  "fanta_tokens": 31247,
+  "sentences": 1012
+ },
+ {
+  "lang": "ast_Latn",
+  "ratio": 1.4436744269987367,
+  "bpe_tokens": 39997,
+  "fanta_tokens": 27705,
+  "sentences": 1012
+ },
+ {
+  "lang": "hrv_Latn",
+  "ratio": 1.4308002418867163,
+  "bpe_tokens": 35491,
+  "fanta_tokens": 24805,
+  "sentences": 1012
+ },
+ {
+  "lang": "gle_Latn",
+  "ratio": 1.427361982938999,
+  "bpe_tokens": 44341,
+  "fanta_tokens": 31065,
+  "sentences": 1012
+ },
+ {
+  "lang": "slv_Latn",
+  "ratio": 1.4251824120411047,
+  "bpe_tokens": 37307,
+  "fanta_tokens": 26177,
+  "sentences": 1012
+ },
+ {
+  "lang": "lvs_Latn",
+  "ratio": 1.4243278946053055,
+  "bpe_tokens": 39894,
+  "fanta_tokens": 28009,
+  "sentences": 1012
+ },
+ {
+  "lang": "ary_Arab",
+  "ratio": 1.4221480208772328,
+  "bpe_tokens": 43869,
+  "fanta_tokens": 30847,
+  "sentences": 1012
+ },
+ {
+  "lang": "sun_Latn",
+  "ratio": 1.4190128117595084,
+  "bpe_tokens": 35332,
+  "fanta_tokens": 24899,
+  "sentences": 1012
+ },
+ {
+  "lang": "kac_Latn",
+  "ratio": 1.4157170633260319,
+  "bpe_tokens": 57522,
+  "fanta_tokens": 40631,
+  "sentences": 1012
+ },
+ {
+  "lang": "swe_Latn",
+  "ratio": 1.4025311449475975,
+  "bpe_tokens": 35463,
+  "fanta_tokens": 25285,
+  "sentences": 1012
+ },
+ {
+  "lang": "cym_Latn",
+  "ratio": 1.4016420578692974,
+  "bpe_tokens": 42338,
+  "fanta_tokens": 30206,
+  "sentences": 1012
+ },
+ {
+  "lang": "ukr_Cyrl",
+  "ratio": 1.4004390290459072,
+  "bpe_tokens": 44020,
+  "fanta_tokens": 31433,
+  "sentences": 1012
+ },
+ {
+  "lang": "fra_Latn",
+  "ratio": 1.3976606292324143,
+  "bpe_tokens": 43136,
+  "fanta_tokens": 30863,
+  "sentences": 1012
+ },
+ {
+  "lang": "kir_Cyrl",
+  "ratio": 1.3943358151833554,
+  "bpe_tokens": 40076,
+  "fanta_tokens": 28742,
+  "sentences": 1012
+ },
+ {
+  "lang": "pap_Latn",
+  "ratio": 1.3933452361629606,
+  "bpe_tokens": 42922,
+  "fanta_tokens": 30805,
+  "sentences": 1012
+ },
+ {
+  "lang": "bos_Latn",
+  "ratio": 1.3919972217934866,
+  "bpe_tokens": 36075,
+  "fanta_tokens": 25916,
+  "sentences": 1012
+ },
+ {
+  "lang": "sag_Latn",
+  "ratio": 1.3916643665470605,
+  "bpe_tokens": 50420,
+  "fanta_tokens": 36230,
+  "sentences": 1012
+ },
+ {
+  "lang": "aeb_Arab",
+  "ratio": 1.3890129811271892,
+  "bpe_tokens": 42908,
+  "fanta_tokens": 30891,
+  "sentences": 1012
+ },
+ {
+  "lang": "war_Latn",
+  "ratio": 1.3789964070397662,
+  "bpe_tokens": 45289,
+  "fanta_tokens": 32842,
+  "sentences": 1012
+ },
+ {
+  "lang": "nno_Latn",
+  "ratio": 1.3696715328467153,
+  "bpe_tokens": 37529,
+  "fanta_tokens": 27400,
+  "sentences": 1012
+ },
+ {
+  "lang": "srp_Cyrl",
+  "ratio": 1.3586963536624717,
+  "bpe_tokens": 42106,
+  "fanta_tokens": 30990,
+  "sentences": 1012
+ },
+ {
+  "lang": "fil_Latn",
+  "ratio": 1.3559253998641387,
+  "bpe_tokens": 43913,
+  "fanta_tokens": 32386,
+  "sentences": 1012
+ },
+ {
+  "lang": "apc_Arab_nort3139",
+  "ratio": 1.353140191827618,
+  "bpe_tokens": 41195,
+  "fanta_tokens": 30444,
+  "sentences": 1012
+ },
+ {
+  "lang": "ars_Arab",
+  "ratio": 1.3516896120150188,
+  "bpe_tokens": 43200,
+  "fanta_tokens": 31960,
+  "sentences": 1012
+ },
+ {
+  "lang": "cat_Latn_vale1252",
+  "ratio": 1.3514029331011852,
+  "bpe_tokens": 40361,
+  "fanta_tokens": 29866,
+  "sentences": 1012
+ },
+ {
+  "lang": "ita_Latn",
+  "ratio": 1.3505965473571953,
+  "bpe_tokens": 40526,
+  "fanta_tokens": 30006,
+  "sentences": 1012
+ },
+ {
+  "lang": "kaz_Cyrl",
+  "ratio": 1.3467108123474132,
+  "bpe_tokens": 40268,
+  "fanta_tokens": 29901,
+  "sentences": 1012
+ },
+ {
+  "lang": "arb_Arab",
+  "ratio": 1.3463538403708808,
+  "bpe_tokens": 42981,
+  "fanta_tokens": 31924,
+  "sentences": 1012
+ },
+ {
+  "lang": "acq_Arab",
+  "ratio": 1.3455363888189373,
+  "bpe_tokens": 42745,
+  "fanta_tokens": 31768,
+  "sentences": 1012
+ },
+ {
+  "lang": "cat_Latn",
+  "ratio": 1.3447192513368984,
+  "bpe_tokens": 40234,
+  "fanta_tokens": 29920,
+  "sentences": 1012
+ },
+ {
+  "lang": "acm_Arab",
+  "ratio": 1.3443115666919767,
+  "bpe_tokens": 42491,
+  "fanta_tokens": 31608,
+  "sentences": 1012
+ },
+ {
+  "lang": "ceb_Latn",
+  "ratio": 1.3408671153545155,
+  "bpe_tokens": 42834,
+  "fanta_tokens": 31945,
+  "sentences": 1012
+ },
+ {
+  "lang": "mfe_Latn",
+  "ratio": 1.3398346018735363,
+  "bpe_tokens": 36615,
+  "fanta_tokens": 27328,
+  "sentences": 1012
+ },
+ {
+  "lang": "jav_Latn",
+  "ratio": 1.337211564652321,
+  "bpe_tokens": 34365,
+  "fanta_tokens": 25699,
+  "sentences": 1012
+ },
+ {
+  "lang": "arz_Arab",
+  "ratio": 1.3256611776447105,
+  "bpe_tokens": 42506,
+  "fanta_tokens": 32064,
+  "sentences": 1012
+ },
+ {
+  "lang": "nob_Latn_radical",
+  "ratio": 1.3236933273083296,
+  "bpe_tokens": 35152,
+  "fanta_tokens": 26556,
+  "sentences": 1012
+ },
+ {
+  "lang": "heb_Hebr",
+  "ratio": 1.3197875166002655,
+  "bpe_tokens": 39752,
+  "fanta_tokens": 30120,
+  "sentences": 1012
+ },
+ {
+  "lang": "swh_Latn",
+  "ratio": 1.3172647355526732,
+  "bpe_tokens": 36562,
+  "fanta_tokens": 27756,
+  "sentences": 1012
+ },
+ {
+  "lang": "bak_Cyrl",
+  "ratio": 1.3119467007392533,
+  "bpe_tokens": 43125,
+  "fanta_tokens": 32871,
+  "sentences": 1012
+ },
+ {
+  "lang": "nob_Latn",
+  "ratio": 1.3085150453809362,
+  "bpe_tokens": 34745,
+  "fanta_tokens": 26553,
+  "sentences": 1012
+ },
+ {
+  "lang": "apd_Arab",
+  "ratio": 1.3074849742858914,
+  "bpe_tokens": 42203,
+  "fanta_tokens": 32278,
+  "sentences": 1012
+ },
+ {
+  "lang": "apc_Arab_sout3123",
+  "ratio": 1.307414338259018,
+  "bpe_tokens": 40522,
+  "fanta_tokens": 30994,
+  "sentences": 1012
+ },
+ {
+  "lang": "afr_Latn",
+  "ratio": 1.2999135097733956,
+  "bpe_tokens": 37574,
+  "fanta_tokens": 28905,
+  "sentences": 1012
+ },
+ {
+  "lang": "dan_Latn",
+  "ratio": 1.296627197703624,
+  "bpe_tokens": 36137,
+  "fanta_tokens": 27870,
+  "sentences": 1012
+ },
+ {
+  "lang": "rus_Cyrl",
+  "ratio": 1.2960746768788893,
+  "bpe_tokens": 43320,
+  "fanta_tokens": 33424,
+  "sentences": 1012
+ },
+ {
+  "lang": "nld_Latn",
+  "ratio": 1.2812651562391741,
+  "bpe_tokens": 36985,
+  "fanta_tokens": 28866,
+  "sentences": 1012
+ },
+ {
+  "lang": "bul_Cyrl",
+  "ratio": 1.2800851970181044,
+  "bpe_tokens": 42070,
+  "fanta_tokens": 32865,
+  "sentences": 1012
+ },
+ {
+  "lang": "mkd_Cyrl",
+  "ratio": 1.277543162340082,
+  "bpe_tokens": 41142,
+  "fanta_tokens": 32204,
+  "sentences": 1012
+ },
+ {
+  "lang": "por_Latn",
+  "ratio": 1.2743176563955696,
+  "bpe_tokens": 36931,
+  "fanta_tokens": 28981,
+  "sentences": 1012
+ },
+ {
+  "lang": "kor_Hang",
+  "ratio": 1.2670135603910437,
+  "bpe_tokens": 40177,
+  "fanta_tokens": 31710,
+  "sentences": 1012
+ },
+ {
+  "lang": "urd_Arab",
+  "ratio": 1.2666095283130394,
+  "bpe_tokens": 42857,
+  "fanta_tokens": 33836,
+  "sentences": 1012
+ },
+ {
+  "lang": "khk_Cyrl",
+  "ratio": 1.2621646341463415,
+  "bpe_tokens": 41399,
+  "fanta_tokens": 32800,
+  "sentences": 1012
+ },
+ {
+  "lang": "tat_Cyrl",
+  "ratio": 1.2614752803664508,
+  "bpe_tokens": 39932,
+  "fanta_tokens": 31655,
+  "sentences": 1012
+ },
+ {
+  "lang": "glg_Latn",
+  "ratio": 1.2599856982327102,
+  "bpe_tokens": 37002,
+  "fanta_tokens": 29367,
+  "sentences": 1012
+ },
+ {
+  "lang": "yue_Hant",
+  "ratio": 1.2317709156420873,
+  "bpe_tokens": 38972,
+  "fanta_tokens": 31639,
+  "sentences": 1012
+ },
+ {
+  "lang": "spa_Latn",
+  "ratio": 1.2251914313172334,
+  "bpe_tokens": 39521,
+  "fanta_tokens": 32257,
+  "sentences": 1012
+ },
+ {
+  "lang": "zsm_Latn",
+  "ratio": 1.217844413451108,
+  "bpe_tokens": 31435,
+  "fanta_tokens": 25812,
+  "sentences": 1012
+ },
+ {
+  "lang": "ind_Latn",
+  "ratio": 1.2115647054236363,
+  "bpe_tokens": 31073,
+  "fanta_tokens": 25647,
+  "sentences": 1012
+ },
+ {
+  "lang": "hat_Latn",
+  "ratio": 1.2113747265690729,
+  "bpe_tokens": 35996,
+  "fanta_tokens": 29715,
+  "sentences": 1012
+ },
+ {
+  "lang": "jpn_Jpan",
+  "ratio": 1.20708680725846,
+  "bpe_tokens": 39380,
+  "fanta_tokens": 32624,
+  "sentences": 1012
+ },
+ {
+  "lang": "snd_Arab",
+  "ratio": 1.2025643941547735,
+  "bpe_tokens": 42299,
+  "fanta_tokens": 35174,
+  "sentences": 1012
+ },
+ {
+  "lang": "pes_Arab",
+  "ratio": 1.1874006359300477,
+  "bpe_tokens": 41825,
+  "fanta_tokens": 35224,
+  "sentences": 1012
+ },
+ {
+  "lang": "cmn_Hant",
+  "ratio": 1.1564175961570098,
+  "bpe_tokens": 35147,
+  "fanta_tokens": 30393,
+  "sentences": 1012
+ },
+ {
+  "lang": "prs_Arab",
+  "ratio": 1.115211855920808,
+  "bpe_tokens": 38980,
+  "fanta_tokens": 34953,
+  "sentences": 1012
+ },
+ {
+  "lang": "cmn_Hans",
+  "ratio": 1.1145702466676881,
+  "bpe_tokens": 36374,
+  "fanta_tokens": 32635,
+  "sentences": 1012
+ },
+ {
+  "lang": "vie_Latn",
+  "ratio": 1.0943493592500215,
+  "bpe_tokens": 38172,
+  "fanta_tokens": 34881,
+  "sentences": 1012
+ },
+ {
+  "lang": "eng_Latn",
+  "ratio": 1.068868407578085,
+  "bpe_tokens": 29225,
+  "fanta_tokens": 27342,
+  "sentences": 1012
+ }
+]

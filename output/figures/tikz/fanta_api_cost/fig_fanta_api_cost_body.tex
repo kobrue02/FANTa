@@ -1,0 +1,48 @@
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    boxplot/draw direction=y, hs minipanel,
+    ymode=log, ymin=0.1, ymax=100,
+    title={BPE},
+    xtick={1,2,3,4,5,6},
+    xticklabels={0,1,2,3,4,5},
+    xlabel={Linguistic resource level (Joshi et al. 2020)},
+    ylabel={Cost (USD)},
+    log ticks with fixed point,
+    ytick={0.1,1,10,100},
+]
+\addplot+[solid, boxplot prepared={median=2.379449,upper quartile=3.114563,lower quartile=2.076016,upper whisker=4.598148,lower whisker=1.351519},hs box=colBpe] coordinates {(0,4.761729) (0,4.763302) (0,7.405941) (0,10.212790) (0,12.068848) (0,12.317005)};
+\addplot+[solid, boxplot prepared={median=2.299321,upper quartile=3.170659,lower quartile=1.976092,upper whisker=4.950252,lower whisker=1.550018},hs box=colBpe] coordinates {(0,5.030874) (0,5.044401) (0,6.441399) (0,9.173647) (0,9.847025) (0,14.598328)};
+\addplot+[solid, boxplot prepared={median=2.249910,upper quartile=3.004966,lower quartile=1.914727,upper whisker=3.825139,lower whisker=1.601789},hs box=colBpe] coordinates {};
+\addplot+[solid, boxplot prepared={median=1.799748,upper quartile=2.079409,lower quartile=1.642616,upper whisker=2.714722,lower whisker=1.276874},hs box=colBpe] coordinates {(0,2.763167) (0,3.834442) (0,5.074825)};
+\addplot+[solid, boxplot prepared={median=1.693601,upper quartile=1.778379,lower quartile=1.593744,upper whisker=1.919693,lower whisker=1.533031},hs box=colBpe] coordinates {(0,2.062511) (0,3.433354)};
+\addplot+[solid, boxplot prepared={median=1.597205,upper quartile=1.741338,lower quartile=1.455420,upper whisker=1.991102,lower whisker=1.331431},hs box=colBpe] coordinates {};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    boxplot/draw direction=y, hs minipanel,
+    ymode=log, ymin=0.1, ymax=100,
+    title={FANTa},
+    xtick={1,2,3,4,5,6},
+    xticklabels={0,1,2,3,4,5},
+    xlabel={Linguistic resource level (Joshi et al. 2020)},
+    ylabel={Cost (USD)},
+    log ticks with fixed point,
+    ytick={0.1,1,10,100},
+]
+\addplot+[solid, boxplot prepared={median=1.377988,upper quartile=1.501640,lower quartile=1.221418,upper whisker=1.829723,lower whisker=1.032761},hs box=colFanta] coordinates {(0,0.738361)};
+\addplot+[solid, boxplot prepared={median=1.320488,upper quartile=1.441567,lower quartile=1.189005,upper whisker=1.770088,lower whisker=0.917760},hs box=colFanta] coordinates {(0,1.945982)};
+\addplot+[solid, boxplot prepared={median=1.291839,upper quartile=1.387055,lower quartile=1.185961,upper whisker=1.597519,lower whisker=1.024223},hs box=colFanta] coordinates {(0,1.702633)};
+\addplot+[solid, boxplot prepared={median=1.248157,upper quartile=1.322510,lower quartile=1.169648,upper whisker=1.492720,lower whisker=1.013752},hs box=colFanta] coordinates {};
+\addplot+[solid, boxplot prepared={median=1.217419,upper quartile=1.341924,lower quartile=1.129674,upper whisker=1.599182,lower whisker=1.020313},hs box=colFanta] coordinates {};
+\addplot+[solid, boxplot prepared={median=1.266718,upper quartile=1.320645,lower quartile=1.241192,upper whisker=1.374258,lower whisker=1.238091},hs box=colFanta] coordinates {};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\\[0.5cm]

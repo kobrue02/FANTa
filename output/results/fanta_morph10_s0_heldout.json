@@ -1,0 +1,138 @@
+{
+  "fanta_morph10_s0": {
+    "morphology_heldout": {
+      "aym": {
+        "med": 0.4739583333333333,
+        "consistency_f1": 0.6591676040494937,
+        "precision": 1.0,
+        "recall": 0.49161073825503354,
+        "n_words": 576,
+        "source": "unimorph_aligned_approx"
+      },
+      "cat_Latn": {
+        "med": 0.9983050847457627,
+        "consistency_f1": 0.0033167495854063015,
+        "precision": 0.07692307692307693,
+        "recall": 0.001694915254237288,
+        "n_words": 590,
+        "source": "morphynet"
+      },
+      "ces_Latn": {
+        "med": 0.7093333333333341,
+        "consistency_f1": 0.4450402144772118,
+        "precision": 0.5040485829959515,
+        "recall": 0.3984,
+        "n_words": 625,
+        "source": "morphynet"
+      },
+      "cni": {
+        "med": 0.4331103678929766,
+        "consistency_f1": 0.15047021943573669,
+        "precision": 0.8571428571428571,
+        "recall": 0.08247422680412371,
+        "n_words": 598,
+        "source": "unimorph_aligned_approx"
+      },
+      "deu_Latn": {
+        "med": 0.9462719298245614,
+        "consistency_f1": 0.09523809523809525,
+        "precision": 0.5,
+        "recall": 0.05263157894736842,
+        "n_words": 608,
+        "source": "morphynet"
+      },
+      "eng_Latn": {
+        "med": 0.8314485729671515,
+        "consistency_f1": 0.012468827930174564,
+        "precision": 1.0,
+        "recall": 0.006273525721455458,
+        "n_words": 619,
+        "source": "sigmorphon2022segmentation"
+      },
+      "fin_Latn": {
+        "med": 1.0,
+        "consistency_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "n_words": 639,
+        "source": "morphynet"
+      },
+      "fra_Latn": {
+        "med": 0.995260663507109,
+        "consistency_f1": 0.009433962264150945,
+        "precision": 1.0,
+        "recall": 0.004739336492890996,
+        "n_words": 633,
+        "source": "morphynet"
+      },
+      "hun_Latn": {
+        "med": 0.9809870550161812,
+        "consistency_f1": 0.01841359773371105,
+        "precision": 0.28888888888888886,
+        "recall": 0.009509875640087784,
+        "n_words": 618,
+        "source": "sigmorphon2022segmentation"
+      },
+      "ita_Latn": {
+        "med": 0.1536,
+        "consistency_f1": 0.9168110918544194,
+        "precision": 1.0,
+        "recall": 0.8464,
+        "n_words": 625,
+        "source": "morphynet"
+      },
+      "khk_Cyrl": {
+        "med": 0.9402298850574713,
+        "consistency_f1": 0.10230179028132994,
+        "precision": 0.19801980198019803,
+        "recall": 0.06896551724137931,
+        "n_words": 580,
+        "source": "morphynet"
+      },
+      "por_Latn_braz1246": {
+        "med": 0.9965095986038395,
+        "consistency_f1": 0.006734006734006734,
+        "precision": 0.09523809523809523,
+        "recall": 0.0034904013961605585,
+        "n_words": 573,
+        "source": "morphynet"
+      },
+      "rus_Cyrl": {
+        "med": 0.997677119628339,
+        "consistency_f1": 0.0009161704076958315,
+        "precision": 0.0018867924528301887,
+        "recall": 0.0006049606775559589,
+        "n_words": 574,
+        "source": "sigmorphon2022segmentation"
+      },
+      "shp": {
+        "med": 0.6259904912836767,
+        "consistency_f1": 0.26666666666666666,
+        "precision": 0.95,
+        "recall": 0.15510204081632653,
+        "n_words": 631,
+        "source": "unimorph_aligned_approx"
+      },
+      "spa_Latn": {
+        "med": 0.5343642611683849,
+        "consistency_f1": 0.6354044548651817,
+        "precision": 1.0,
+        "recall": 0.46563573883161513,
+        "n_words": 582,
+        "source": "morphynet"
+      },
+      "swe_Latn": {
+        "med": 0.9612277867528272,
+        "consistency_f1": 0.06169665809768638,
+        "precision": 1.0,
+        "recall": 0.03183023872679045,
+        "n_words": 619,
+        "source": "morphynet"
+      }
+    },
+    "mean": {
+      "med": 0.7861421551946842,
+      "consistency_f1": 0.21150500685131043
+    }
+  }
+}

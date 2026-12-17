@@ -1,0 +1,19 @@
+project: fanta
+program: train.py
+method: bayes
+metric:
+  name: eval/tuning_objective
+  goal: minimize
+early_terminate:
+  type: hyperband
+  min_iter: 1
+parameters:
+  target-rate-anchor:
+    distribution: log_uniform_values
+    min: 2.0
+    max: 8.0
+command:
+  - ${env}
+  - bash
+  - jobs/train_tokenizer/fanta_sweep_trial.sh
+  - ${args}

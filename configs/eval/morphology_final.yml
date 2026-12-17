@@ -1,0 +1,11 @@
+morphology_gold_dir: data/morphology_gold_ext_plus
+output_dir: output/results/morphology_final
+combined_output: output/results/morphology_final.json
+systems:
+  - name: superbpe
+    args: ["--checkpoint", "checkpoints/superbpe_8369554.pt", "--eval-data-source", "bouquet_test"]
+  - name: parity_bpe
+    args: ["--checkpoint", "checkpoints/parity_bpe_8275701.json", "--eval-data-source", "bouquet_test"]
+  - name: parity_bpe
+    label: parity_bpe_skip
+    args: ["--checkpoint", "checkpoints/parity_bpe_8433572.json", "--eval-data-source", "bouquet_test"]

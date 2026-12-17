@@ -1,0 +1,125 @@
+{
+  "label": "smoke_aligned_v1.2.sibft.tkfanta-lm0-af0.2-evinlang-onenc.s1",
+  "results": {
+    "sib200_eng_Latn": {
+      "acc,none": 0.09090909090909091,
+      "macro_f1,none": 0.03665509994623918
+    },
+    "sib200_deu_Latn": {
+      "acc,none": 0.12121212121212122,
+      "macro_f1,none": 0.048273604974635904
+    }
+  },
+  "checkpoint": "checkpoints/exp/smoke_aligned_v1/models/m0_a0.2.encoder.s1/final.pt",
+  "protocol": "in-language",
+  "train_config": null,
+  "epochs": 1,
+  "skipped": {},
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-17T19:58:21+00:00",
+    "git": {
+      "commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+      "branch": "main",
+      "dirty": true,
+      "untracked": 248
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/exp/smoke_aligned_v1/models/m0_a0.2.encoder.s1/final.pt",
+      "sha256": "8b34d7667eaa7cc3edf8be03d5889ff12820de4bd4a8872417b344aa111bd952",
+      "size_bytes": 190380227
+    },
+    "vocab_json": {
+      "path": "vocab_out/exp/smoke_aligned_v1/final/m0_a0.2_4k.json",
+      "sha256": "6dc556dd1927cb04a4e457c0cf917bb9ef9d8eaedf854ec9c880e695c52d0ad6",
+      "size_bytes": 73123,
+      "num_entries": 4000
+    },
+    "lineage": null,
+    "wandb": {
+      "run_id": "76b054bc",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/76b054bc",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "7788920",
+      "job_name": "smoke_aligned_v1.2.m0_a0.2.encoder.s1.eval_sib",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n915",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": null,
+      "benchmark": "sib200",
+      "protocol": "in-language",
+      "eval_configs": "eng_Latn,deu_Latn"
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7785543/shard_data",
+        "schema_version": 2,
+        "spec_name": "mix_mid_smoke",
+        "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+        "spec_role": "pretrain",
+        "git_commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+        "tokenizer_checkpoint_sha256": "0db6a36a30c6c0a470928dc5d97c310308343f210870b115d3ffbea97e3e7f87",
+        "vocab_json_sha256": "6dc556dd1927cb04a4e457c0cf917bb9ef9d8eaedf854ec9c880e695c52d0ad6",
+        "vocab_size": 4215,
+        "total_tokens": 1259193,
+        "num_docs": 2710,
+        "per_source": {
+          "fineweb_edu_en": {
+            "docs": 121,
+            "tokens": 44669,
+            "bytes": 509313,
+            "languages": 1
+          },
+          "wikipedia": {
+            "docs": 693,
+            "tokens": 445075,
+            "bytes": 13617616,
+            "languages": 8
+          },
+          "opus100_docs": {
+            "docs": 948,
+            "tokens": 375750,
+            "bytes": 2147317,
+            "languages": 7
+          },
+          "fineweb2": {
+            "docs": 948,
+            "tokens": 393699,
+            "bytes": 5259095,
+            "languages": 7
+          }
+        }
+      },
+      "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+      "git": {
+        "commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+        "branch": "main",
+        "dirty": true,
+        "untracked": 248
+      },
+      "step": 615,
+      "vocab_json": null
+    },
+    "lineage_notes": [],
+    "language_keys": {
+      "n": 2,
+      "status": {
+        "mapped": 2
+      },
+      "mapped": {
+        "eng_Latn": "en",
+        "deu_Latn": "de"
+      },
+      "no_canonical_key": []
+    }
+  }
+}

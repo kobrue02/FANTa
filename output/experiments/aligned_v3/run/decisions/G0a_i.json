@@ -1,0 +1,15 @@
+{
+ "gate": "G0a_i",
+ "weights": {
+  "lambda_fair": 0.3179593703191928,
+  "lambda_rate": 6.91922793366571,
+  "target_rate_anchor": 3.961261163772643
+ },
+ "source": "manual",
+ "trial": null,
+ "objective": null,
+ "n_trials": null,
+ "decided_at": "2026-10-19T07:34:46+00:00",
+ "manifest_hash": "19ac2916e6de4000f6bbf2d5e0a6f0c515dcb6bfddf9cc94b5847c5abb64c9ed",
+ "auto": false
+}

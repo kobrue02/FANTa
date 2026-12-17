@@ -1,0 +1,25 @@
+{
+ "gate": "G1",
+ "fanta_rank": 1,
+ "fanta": "m5_a0.2",
+ "automatic_rank": 2,
+ "rank_column": "decoder.bpb_fineweb2",
+ "values": {
+  "m5_a0.2": 1.1876215743674698,
+  "m5_a0.5": 1.1769665974643304
+ },
+ "ablation": {
+  "enabled": true,
+  "placeholder": false,
+  "label": "lr_x2",
+  "model": "decoder",
+  "config_overrides": {
+   "learning_rate": 0.0006
+  }
+ },
+ "accepted_placeholders": false,
+ "partial": true,
+ "decided_at": "2026-10-23T06:48:57+00:00",
+ "manifest_hash": "377ca779d0e6d0b5002071dc6fd9169a3ec5a6ecd91e1d47619afcd1aad9ab02",
+ "auto": false
+}

@@ -1,0 +1,545 @@
+{
+ "columns": [
+  "compression",
+  "gini",
+  "heldout_compression",
+  "morph_f1",
+  "parity_spread",
+  "oov_token_share",
+  "oov_byte_share",
+  "decoder.bpb_fineweb2",
+  "decoder.bpb_fineweb_edu_en",
+  "decoder.bpb_opus100",
+  "decoder.bpb_wikipedia",
+  "decoder.lm_xcopa",
+  "decoder.n_sib_in_language",
+  "decoder.n_sib_zero_shot",
+  "decoder.sib_in_language",
+  "decoder.sib_zero_shot",
+  "encoder.n_sib_in_language",
+  "encoder.n_sib_zero_shot",
+  "encoder.sib_in_language",
+  "encoder.sib_zero_shot",
+  "trigram.n_sib_in_language",
+  "trigram.n_sib_zero_shot",
+  "trigram.sib_in_language",
+  "trigram.sib_zero_shot"
+ ],
+ "rows": [
+  {
+   "row": "bpe",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "bpe",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "compression": 2.6087610709222266,
+    "gini": 0.05821799693140629,
+    "heldout_compression": 2.6653051041132043,
+    "morph_f1": 0.15459019878441282,
+    "parity_spread": 1.458701800062845,
+    "decoder.bpb_fineweb2": 3.2653070561256725,
+    "decoder.bpb_fineweb_edu_en": 3.259965635766527,
+    "decoder.bpb_opus100": 3.2321061282302193,
+    "decoder.bpb_wikipedia": 3.305247125608758,
+    "decoder.sib_in_language": 0.0,
+    "decoder.n_sib_in_language": 2.0,
+    "decoder.sib_zero_shot": 0.0,
+    "decoder.n_sib_zero_shot": 2.0,
+    "decoder.lm_xcopa": 0.5,
+    "encoder.sib_zero_shot": 0.1111111111111111,
+    "encoder.n_sib_zero_shot": 1.0
+   },
+   "runs": [
+    "bpe_128k_s0"
+   ],
+   "seed": 0,
+   "run_ids": [
+    "fanta/92109f71",
+    "bpe/16a3d3a8",
+    "pretraining/bd6be463",
+    "pretraining/7ea710da",
+    "pretraining/9899fc0f",
+    "pretraining/2801e105",
+    "pretraining/0ba8ebbf",
+    "pretraining/514adfb2",
+    "pretraining/b360603d",
+    "pretraining/51ba4793",
+    "pretraining/e9173c38",
+    "pretraining/897e71ea",
+    "pretraining/88148c7e"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  },
+  {
+   "row": "bpe [s1]",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "bpe",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "decoder.bpb_fineweb2": 3.198071030128054,
+    "decoder.bpb_fineweb_edu_en": 3.2707708100588473,
+    "decoder.bpb_opus100": 3.1914789896654443,
+    "decoder.bpb_wikipedia": 3.2497923118539744,
+    "decoder.sib_in_language": 0.1,
+    "decoder.n_sib_in_language": 2.0,
+    "decoder.sib_zero_shot": 0.1,
+    "decoder.n_sib_zero_shot": 2.0,
+    "decoder.lm_xcopa": 0.5272727272727272,
+    "encoder.sib_zero_shot": 0.09090909090909091,
+    "encoder.n_sib_zero_shot": 1.0,
+    "compression": 2.6087610709222266,
+    "gini": 0.05821799693140629,
+    "heldout_compression": 2.6653051041132043,
+    "morph_f1": 0.15459019878441282,
+    "parity_spread": 1.458701800062845
+   },
+   "seed": 1,
+   "run_ids": [
+    "pretraining/0893f496",
+    "pretraining/ce6c7d71",
+    "pretraining/01f5a77a",
+    "pretraining/f259aef0",
+    "pretraining/a85b640a",
+    "pretraining/170ef0ca",
+    "pretraining/f7dd66f9",
+    "pretraining/256bf5aa",
+    "pretraining/40533519",
+    "pretraining/cf3a0730",
+    "pretraining/a6154c2a"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  },
+  {
+   "row": "m0_a0.2",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "m0_a0.2",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "compression": 7.15524728403868,
+    "gini": 0.21975303582458622,
+    "heldout_compression": 6.220887277425685,
+    "morph_f1": 0.11969641731369157,
+    "parity_spread": 3.5765811743216926,
+    "oov_token_share": 0.8243685935611667,
+    "oov_byte_share": 0.872582610512836,
+    "decoder.bpb_fineweb2": 4.325924244568965,
+    "decoder.bpb_fineweb_edu_en": 4.395702439529081,
+    "decoder.bpb_opus100": 4.426554508725857,
+    "decoder.bpb_wikipedia": 4.402879700019201,
+    "decoder.sib_in_language": 0.1,
+    "decoder.n_sib_in_language": 2.0,
+    "decoder.sib_zero_shot": 0.1,
+    "decoder.n_sib_zero_shot": 2.0,
+    "decoder.lm_xcopa": 0.509090909090909,
+    "encoder.sib_in_language": 0.20202020202020202,
+    "encoder.n_sib_in_language": 2.0,
+    "encoder.sib_zero_shot": 0.1111111111111111,
+    "encoder.n_sib_zero_shot": 2.0,
+    "trigram.sib_in_language": 0.1414141414141414,
+    "trigram.n_sib_in_language": 2.0,
+    "trigram.sib_zero_shot": 0.1111111111111111,
+    "trigram.n_sib_zero_shot": 2.0
+   },
+   "runs": [
+    "m0_a0.2_s0",
+    "m0_a0.2_s1"
+   ],
+   "seed": 0,
+   "run_ids": [
+    "fanta/3a85e6f4",
+    "fanta/360dbcdf",
+    "fanta/0f035e78",
+    "fanta/58fa2e78",
+    "fanta/8d8de5be",
+    "fanta/7dd8098f",
+    "pretraining/5d3f2680",
+    "pretraining/cc97cadd",
+    "pretraining/cf3b2ecf",
+    "pretraining/2b58ab86",
+    "pretraining/2301fc8f",
+    "pretraining/47915ef6",
+    "pretraining/f03aa43c",
+    "pretraining/c591c577",
+    "pretraining/c21ba437",
+    "pretraining/b9d8968a",
+    "pretraining/b79f730a",
+    "pretraining/019c453d",
+    "pretraining/18fe6fda",
+    "pretraining/e1579d83"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  },
+  {
+   "row": "m0_a0.2 [s1]",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "m0_a0.2",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "decoder.bpb_fineweb2": 4.4732258211557046,
+    "decoder.bpb_fineweb_edu_en": 4.508414809898895,
+    "decoder.bpb_opus100": 4.557450983967751,
+    "decoder.bpb_wikipedia": 4.5517102742020334,
+    "decoder.sib_in_language": 0.2,
+    "decoder.n_sib_in_language": 2.0,
+    "decoder.sib_zero_shot": 0.15000000000000002,
+    "decoder.n_sib_zero_shot": 2.0,
+    "decoder.lm_xcopa": 0.4818181818181818,
+    "encoder.sib_in_language": 0.10606060606060606,
+    "encoder.n_sib_in_language": 2.0,
+    "encoder.sib_zero_shot": 0.20202020202020202,
+    "encoder.n_sib_zero_shot": 2.0,
+    "compression": 7.15524728403868,
+    "gini": 0.21975303582458622,
+    "heldout_compression": 6.220887277425685,
+    "morph_f1": 0.11969641731369157,
+    "parity_spread": 3.5765811743216926,
+    "oov_token_share": 0.8243685935611667,
+    "oov_byte_share": 0.872582610512836
+   },
+   "seed": 1,
+   "run_ids": [
+    "pretraining/c26fd838",
+    "pretraining/5905213d",
+    "pretraining/c381e6bc",
+    "pretraining/f80871c6",
+    "pretraining/e0b90bb4",
+    "pretraining/0a4f7878",
+    "pretraining/a8787655",
+    "pretraining/1b6d1833",
+    "pretraining/3babca1f",
+    "pretraining/76b054bc",
+    "pretraining/228d6b26"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  },
+  {
+   "row": "m0_a0.2 ablation:oov_weight_half",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "m0_a0.2",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "decoder.bpb_fineweb2": 4.3433201627681575,
+    "decoder.bpb_fineweb_edu_en": 4.404102046591931,
+    "decoder.bpb_opus100": 4.441688003722743,
+    "decoder.bpb_wikipedia": 4.419117576823935,
+    "decoder.sib_in_language": 0.0,
+    "decoder.n_sib_in_language": 2.0,
+    "decoder.sib_zero_shot": 0.15000000000000002,
+    "decoder.n_sib_zero_shot": 2.0,
+    "decoder.lm_xcopa": 0.5181818181818182,
+    "compression": 7.15524728403868,
+    "gini": 0.21975303582458622,
+    "heldout_compression": 6.220887277425685,
+    "morph_f1": 0.11969641731369157,
+    "parity_spread": 3.5765811743216926,
+    "oov_token_share": 0.8243685935611667,
+    "oov_byte_share": 0.872582610512836
+   },
+   "seed": 0,
+   "run_ids": [
+    "pretraining/456517fa",
+    "pretraining/9059cd45",
+    "pretraining/8dfc1625",
+    "pretraining/a995ff7c",
+    "pretraining/9ded0a66",
+    "pretraining/b0bb5ddf",
+    "pretraining/bfa183ab",
+    "pretraining/b8a34bb2"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  },
+  {
+   "row": "m0_a0.5",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "m0_a0.5",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "compression": 8.798556926809288,
+    "gini": 0.04101192060536918,
+    "heldout_compression": 7.088014780204075,
+    "morph_f1": 0.11401499493819636,
+    "parity_spread": 1.256660630325297,
+    "oov_token_share": 0.9415935829041499,
+    "oov_byte_share": 0.9602998624213497,
+    "decoder.bpb_fineweb2": 4.3465698251289995,
+    "decoder.bpb_fineweb_edu_en": 4.418863499699056,
+    "decoder.bpb_opus100": 4.425929656212916,
+    "decoder.bpb_wikipedia": 4.441545509658448,
+    "decoder.sib_in_language": 0.2,
+    "decoder.n_sib_in_language": 2.0,
+    "decoder.sib_zero_shot": 0.2,
+    "decoder.n_sib_zero_shot": 2.0,
+    "decoder.lm_xcopa": 0.4818181818181818,
+    "encoder.sib_in_language": 0.2474747474747475,
+    "encoder.n_sib_in_language": 2.0,
+    "encoder.sib_zero_shot": 0.20202020202020202,
+    "encoder.n_sib_zero_shot": 2.0,
+    "trigram.sib_in_language": 0.10606060606060605,
+    "trigram.n_sib_in_language": 2.0,
+    "trigram.sib_zero_shot": 0.15151515151515152,
+    "trigram.n_sib_zero_shot": 2.0
+   },
+   "runs": [
+    "m0_a0.5_s0",
+    "m0_a0.5_s1"
+   ],
+   "seed": 0,
+   "run_ids": [
+    "fanta/e5de53c9",
+    "fanta/a6089b33",
+    "fanta/14516f2b",
+    "fanta/5608833f",
+    "fanta/560d4237",
+    "fanta/7abca8f7",
+    "pretraining/3abf92db",
+    "pretraining/381b59b7",
+    "pretraining/eb07e91d",
+    "pretraining/98cb3987",
+    "pretraining/e00359cb",
+    "pretraining/d71aac40",
+    "pretraining/e80cfdab",
+    "pretraining/ab117043",
+    "pretraining/f96adcc3",
+    "pretraining/e52a8006",
+    "pretraining/7c442085",
+    "pretraining/d8c3b7b8",
+    "pretraining/0df6e568",
+    "pretraining/14b2ff90"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  },
+  {
+   "row": "m0_a0.5 +open_a",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "m0_a0.5",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "decoder.bpb_fineweb2": 4.114747354898802,
+    "decoder.bpb_fineweb_edu_en": 4.335458212025819,
+    "decoder.bpb_opus100": 4.2559417927065235,
+    "decoder.bpb_wikipedia": 4.22954825004882,
+    "decoder.sib_in_language": 0.15000000000000002,
+    "decoder.n_sib_in_language": 2.0,
+    "decoder.sib_zero_shot": 0.15000000000000002,
+    "decoder.n_sib_zero_shot": 2.0,
+    "decoder.lm_xcopa": 0.4818181818181818,
+    "compression": 8.798556926809288,
+    "gini": 0.04101192060536918,
+    "heldout_compression": 7.088014780204075,
+    "morph_f1": 0.11401499493819636,
+    "parity_spread": 1.256660630325297,
+    "oov_token_share": 0.9415935829041499,
+    "oov_byte_share": 0.9602998624213497
+   },
+   "seed": 0,
+   "run_ids": [
+    "pretraining/i9633w5m",
+    "pretraining/w7omsguh",
+    "pretraining/9dvxytvd",
+    "pretraining/nmgmz846",
+    "pretraining/c94656a4",
+    "pretraining/d0d31962",
+    "pretraining/2748b648",
+    "pretraining/ef3ec2fe"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  },
+  {
+   "row": "m0_a0.5 +open_b",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "m0_a0.5",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "decoder.bpb_fineweb2": 4.200011572456075,
+    "decoder.bpb_fineweb_edu_en": 4.391727884211723,
+    "decoder.bpb_opus100": 4.339451672684739,
+    "decoder.bpb_wikipedia": 4.306085129858243,
+    "decoder.sib_in_language": 0.2,
+    "decoder.n_sib_in_language": 2.0,
+    "decoder.sib_zero_shot": 0.2,
+    "decoder.n_sib_zero_shot": 2.0,
+    "decoder.lm_xcopa": 0.4818181818181818,
+    "compression": 8.798556926809288,
+    "gini": 0.04101192060536918,
+    "heldout_compression": 7.088014780204075,
+    "morph_f1": 0.11401499493819636,
+    "parity_spread": 1.256660630325297,
+    "oov_token_share": 0.9415935829041499,
+    "oov_byte_share": 0.9602998624213497
+   },
+   "seed": 0,
+   "run_ids": [
+    "pretraining/eekwqj4m",
+    "pretraining/k2x3sslw",
+    "pretraining/1qenb2k0",
+    "pretraining/t4p71gue",
+    "pretraining/2453eb5d",
+    "pretraining/0b779a5a",
+    "pretraining/23af8d84",
+    "pretraining/6f9be185"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  },
+  {
+   "row": "m3_a0.2",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "m3_a0.2",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "compression": 8.546250173118072,
+    "gini": 0.18836792187914653,
+    "heldout_compression": 4.777231695444915,
+    "morph_f1": 0.01055307821935668,
+    "parity_spread": 3.0374779363950193
+   },
+   "runs": [
+    "m3_a0.2_s0",
+    "m3_a0.2_s1"
+   ],
+   "run_ids": [
+    "fanta/807821d5",
+    "fanta/6c3b94d4",
+    "fanta/f08e86f6",
+    "fanta/3166b2bf"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  },
+  {
+   "row": "m3_a0.5",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "m3_a0.5",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "compression": 9.659743563222056,
+    "gini": 0.07888593859940737,
+    "heldout_compression": 5.041458210505549,
+    "morph_f1": 0.008293930849305315,
+    "parity_spread": 1.5915732126953812,
+    "oov_token_share": 0.6775440853840036,
+    "oov_byte_share": 0.8517413372731931
+   },
+   "runs": [
+    "m3_a0.5_s0",
+    "m3_a0.5_s1"
+   ],
+   "run_ids": [
+    "fanta/a8a02d70",
+    "fanta/f18389b5",
+    "fanta/deec1424",
+    "fanta/ef63606d",
+    "fanta/236bab9e",
+    "fanta/2bc0517a"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  },
+  {
+   "row": "m3_curr",
+   "experiment": "smoke_aligned_v1",
+   "tokenizer": "m3_curr",
+   "spec_hashes": [
+    "f7bd4bccfb18"
+   ],
+   "metrics": {
+    "compression": 9.838950094492292,
+    "gini": 0.10107456041576487,
+    "heldout_compression": 5.116374331154228,
+    "morph_f1": 0.011324189511935987,
+    "parity_spread": 1.8358621415765874
+   },
+   "runs": [
+    "m3_curr_s0",
+    "m3_curr_s1"
+   ],
+   "run_ids": [
+    "fanta/642bf7a8",
+    "fanta/e81f2488",
+    "fanta/4ad69d70",
+    "fanta/a95f11e6"
+   ],
+   "wandb": {
+    "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+    "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+    "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+   }
+  }
+ ],
+ "warnings": [
+  "smoke_aligned_v1/bpe [s1]: result file not readable yet: output/results/exp/smoke_aligned_v1/sib_enc/bpe.encoder.s1_in-language.json",
+  "smoke_aligned_v1/bpe: result file not readable yet: output/results/exp/smoke_aligned_v1/sib_enc/bpe.encoder.s0_in-language.json"
+ ],
+ "experiments": [
+  {
+   "id": "smoke_aligned_v1",
+   "kind": "smoke",
+   "manifest_hash": "6d6739bad4f432ca878835b5f939c928d0bd8e04e2b46f6724927839bbe2f413",
+   "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993"
+  }
+ ],
+ "links": {
+  "smoke_aligned_v1": {
+   "fanta": "https://wandb.ai/konradbrg-uni/fanta/groups/smoke_aligned_v1",
+   "bpe": "https://wandb.ai/konradbrg-uni/bpe/groups/smoke_aligned_v1",
+   "pretraining": "https://wandb.ai/konradbrg-uni/pretraining/groups/smoke_aligned_v1"
+  }
+ }
+}

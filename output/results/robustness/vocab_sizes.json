@@ -1,0 +1,209 @@
+[
+ {
+  "size": 32000,
+  "allocation": "balanced",
+  "heldout_oov_token_share": 0.3576038918856174,
+  "heldout_oov_byte_share": 0.5941855942008,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5198676020851667,
+  "bouquet_oov_byte_share": 0.7355389054909792
+ },
+ {
+  "size": 64000,
+  "allocation": "balanced",
+  "heldout_oov_token_share": 0.3064275287751561,
+  "heldout_oov_byte_share": 0.52853802614886,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.48064001788415395,
+  "bouquet_oov_byte_share": 0.6937769593171459
+ },
+ {
+  "size": 128000,
+  "allocation": "balanced",
+  "heldout_oov_token_share": 0.2570249722356052,
+  "heldout_oov_byte_share": 0.4597673714666388,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.4421742134557352,
+  "bouquet_oov_byte_share": 0.6495873498606212
+ },
+ {
+  "size": 192000,
+  "allocation": "balanced",
+  "heldout_oov_token_share": 0.22939659311775884,
+  "heldout_oov_byte_share": 0.4190847406005044,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.4207616673489206,
+  "bouquet_oov_byte_share": 0.6236263149784084
+ },
+ {
+  "size": 256000,
+  "allocation": "balanced",
+  "heldout_oov_token_share": 0.2103425454107275,
+  "heldout_oov_byte_share": 0.39011397633375605,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.4055100716905095,
+  "bouquet_oov_byte_share": 0.6050649261917251
+ },
+ {
+  "size": 384000,
+  "allocation": "balanced",
+  "heldout_oov_token_share": 0.18466714569625844,
+  "heldout_oov_byte_share": 0.3498655456002275,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.38443204150169435,
+  "bouquet_oov_byte_share": 0.5782970921246623
+ },
+ {
+  "size": 512000,
+  "allocation": "balanced",
+  "heldout_oov_token_share": 0.16748268870083238,
+  "heldout_oov_byte_share": 0.32208651484244205,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.36918682989817747,
+  "bouquet_oov_byte_share": 0.5588557030049596
+ },
+ {
+  "size": 32000,
+  "allocation": "equal_share",
+  "heldout_oov_token_share": 0.5656900863645163,
+  "heldout_oov_byte_share": 0.6568772269327144,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.6762699160123703,
+  "bouquet_oov_byte_share": 0.7715046787563427
+ },
+ {
+  "size": 64000,
+  "allocation": "equal_share",
+  "heldout_oov_token_share": 0.5130735452064309,
+  "heldout_oov_byte_share": 0.5914501956126056,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.6375787208393566,
+  "bouquet_oov_byte_share": 0.7308188375575108
+ },
+ {
+  "size": 128000,
+  "allocation": "equal_share",
+  "heldout_oov_token_share": 0.4600690259970782,
+  "heldout_oov_byte_share": 0.5201225641947024,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5980364941553035,
+  "bouquet_oov_byte_share": 0.6857182479793517
+ },
+ {
+  "size": 192000,
+  "allocation": "equal_share",
+  "heldout_oov_token_share": 0.4301109334058863,
+  "heldout_oov_byte_share": 0.4775444554631655,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5757615535915669,
+  "bouquet_oov_byte_share": 0.6590653649450697
+ },
+ {
+  "size": 256000,
+  "allocation": "equal_share",
+  "heldout_oov_token_share": 0.40940895991992465,
+  "heldout_oov_byte_share": 0.4471150332032979,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5600240439606968,
+  "bouquet_oov_byte_share": 0.6396593305735677
+ },
+ {
+  "size": 384000,
+  "allocation": "equal_share",
+  "heldout_oov_token_share": 0.3817657447516277,
+  "heldout_oov_byte_share": 0.4050632941267246,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.537815635163252,
+  "bouquet_oov_byte_share": 0.6120859808538895
+ },
+ {
+  "size": 512000,
+  "allocation": "equal_share",
+  "heldout_oov_token_share": 0.36324601787145505,
+  "heldout_oov_byte_share": 0.3760464728060517,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5225082903877803,
+  "bouquet_oov_byte_share": 0.5926907785520216
+ },
+ {
+  "size": 128000,
+  "allocation": "fair",
+  "heldout_oov_token_share": 0.48477617844254306,
+  "heldout_oov_byte_share": 0.5576498318017918,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.6231640546292253,
+  "bouquet_oov_byte_share": 0.7167946021293577
+ },
+ {
+  "size": 256000,
+  "allocation": "fair",
+  "heldout_oov_token_share": 0.43315496568696676,
+  "heldout_oov_byte_share": 0.48499302227989705,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5841675112118118,
+  "bouquet_oov_byte_share": 0.6709591516923379
+ },
+ {
+  "size": 32000,
+  "allocation": "unconstrained",
+  "heldout_oov_token_share": 0.5460719770492951,
+  "heldout_oov_byte_share": 0.6406817363582057,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.6690739364560787,
+  "bouquet_oov_byte_share": 0.7656935810496078
+ },
+ {
+  "size": 64000,
+  "allocation": "unconstrained",
+  "heldout_oov_token_share": 0.49584505575205456,
+  "heldout_oov_byte_share": 0.5768644678576219,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.6305363447722278,
+  "bouquet_oov_byte_share": 0.7245880835942956
+ },
+ {
+  "size": 128000,
+  "allocation": "unconstrained",
+  "heldout_oov_token_share": 0.44684119844049414,
+  "heldout_oov_byte_share": 0.5093129223788014,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5926568567812452,
+  "bouquet_oov_byte_share": 0.6813023962404158
+ },
+ {
+  "size": 192000,
+  "allocation": "unconstrained",
+  "heldout_oov_token_share": 0.41912428255196776,
+  "heldout_oov_byte_share": 0.46873662541269706,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5711968827064099,
+  "bouquet_oov_byte_share": 0.6558721822891919
+ },
+ {
+  "size": 256000,
+  "allocation": "unconstrained",
+  "heldout_oov_token_share": 0.39990790945121313,
+  "heldout_oov_byte_share": 0.439730931016629,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5561373800308318,
+  "bouquet_oov_byte_share": 0.6372327547962526
+ },
+ {
+  "size": 384000,
+  "allocation": "unconstrained",
+  "heldout_oov_token_share": 0.3739750148543285,
+  "heldout_oov_byte_share": 0.39950516308113726,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5347925583054596,
+  "bouquet_oov_byte_share": 0.6104092318995291
+ },
+ {
+  "size": 512000,
+  "allocation": "unconstrained",
+  "heldout_oov_token_share": 0.35661864940772936,
+  "heldout_oov_byte_share": 0.37174293611790504,
+  "heldout_compression": 5.509400062907361,
+  "bouquet_oov_token_share": 0.5202028096560352,
+  "bouquet_oov_byte_share": 0.5920053929837695
+ }
+]

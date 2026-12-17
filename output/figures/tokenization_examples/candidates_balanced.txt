@@ -1,0 +1,58 @@
+
+===== eng_Latn (balanced), 6 sentences pass the filters
+--- id 28: BPE 31 vs FANTA 23 (1.35x), 6 cuts inside words, 4 spelled spans
+  en:    . Scientists say this animal's plumage was chestnut-brown on top with a pale or carotenoid-colored underside.
+  FANTA: . |  Scientists |  say |  this | * animal's* | * plumage* |  was | * chestnut-brown* |  on |  top |  with |  a |  pale |  or | * carotenoid-colored* |  un | d | er | s | i | d | e | .
+--- id 188: BPE 31 vs FANTA 21 (1.48x), 4 cuts inside words, 5 spelled spans
+  en:    Chambers, an agnostic, argues that his lawsuit is "frivolous" and "anybody can sue anybody."
+  FANTA: *Chambers* | , |  an | * agnostic* | , |  argues |  that |  his | * lawsuit* |  is | * "frivolous"* |  and | * "anybody* |  can |  sue |  an | y | bo | d | y | ."
+--- id 735: BPE 30 vs FANTA 23 (1.30x), 3 cuts inside words, 4 spelled spans
+  en:    The Sundarbans cover an area of 3,850 km², of which about one-third is covered in water/marsh areas.
+  FANTA: The | * Sundarbans* |  cover |  an |  area |  of |  3 | *,850* |  km² | , |  of |  which |  about | * one-third* |  is |  covered |  in | * water/mar* | sh |  ar | ea | s | .
+--- id 584: BPE 28 vs FANTA 20 (1.40x), 2 cuts inside words, 4 spelled spans
+  en:    Both Assassin-bugs and Bed-bugs are nidicolous, adapted to living in nest or housing of their host.
+  FANTA: *Both* | * Assassin-bugs* |  and | * Bed-bugs* |  are | * nidicolous* | , |  adapted |  to |  living |  in |  nest |  or |  housing |  of |  the | ir |  ho | st | .
+--- id 717: BPE 32 vs FANTA 23 (1.39x), 2 cuts inside words, 5 spelled spans
+  en:    Combined with its relative inaccessibility, "Timbuktu" has come to be used as a metaphor for exotic, distant lands.
+  FANTA: *Combined* |  with |  its |  relative | * inaccessibility* | , | * "Timbuktu"* |  has |  come |  to |  be |  used |  as |  a | * metaphor* |  for | * exotic* | , |  distant |  lan | d | s | .
+--- id 760: BPE 24 vs FANTA 18 (1.33x), 2 cuts inside words, 3 spelled spans
+  en:    Montevideo is in the subtropics; in the summer months, temperatures above +30°C are common.
+  FANTA: *Montevideo* |  is |  in |  the | * subtropics;* |  in |  the |  summer |  months | , |  temperatures |  above | * +30°C* |  are |  co | m | mon | .
+
+===== deu_Latn (balanced), 14 sentences pass the filters
+--- id 34: BPE 30 vs FANTA 22 (1.36x), 7 cuts inside words, 5 spelled spans
+  en:    The governor's office said nineteen of the injured were police officers.
+  FANTA: *Nach* |  Angaben |  des |   | *Gouverneursbüros* |  handelt |  es |  sich |  bei | * neunzehn* |  der | * Verletzten* |  um | * Poliz* | e | i | b | ea | m | t | e | .
+--- id 194: BPE 30 vs FANTA 22 (1.36x), 5 cuts inside words, 5 spelled spans
+  en:    Bachmann, who won the Ames Straw Poll in August, decided to end her campaign.
+  FANTA: *Bachmann* | , |  die |  im |  August |  die | * Ames-Probeumfra* | ge | * gewann* | , | * beschloss* | , |  ihren | * Wahlkampf* |  zu |   | be | e | n | d | en | .
+--- id 922: BPE 27 vs FANTA 20 (1.35x), 5 cuts inside words, 5 spelled spans
+  en:    Most of the distinct Baltic Cruises feature an extended stay in St. Petersburg, Russia.
+  FANTA: Die |  meisten | * reinen* | * Ostseekreuzfahrten* | * umfassen* |  einen | * längeren* | * Aufenthalt* |  in |  St | . |  Peter | s | burg |  in |  Ru | s | slan | d | .
+--- id 456: BPE 35 vs FANTA 21 (1.67x), 3 cuts inside words, 5 spelled spans
+  en:    Same goes for the military because instead of army rankings being based on class they were now based on cailaber.
+  FANTA: *Dasselbe* |  gilt |  für |  das | * Militär* | , |  denn |  statt |  auf | * Klassenzugehörigkeit* | * basierten* |  die | * Armee-Ranglisten* |  nun |  auf |  dem |  Kal | i | b | er | .
+--- id 762: BPE 35 vs FANTA 21 (1.67x), 3 cuts inside words, 5 spelled spans
+  en:    There are no particular "rainy" and "dry" seasons: the amount of rain stays roughly the same throughout the year.
+  FANTA: *Es* |  gibt |  keine | * ausgeprägten* | * Regen-* |  oder | * Trockenzeiten:* |  Die | * Niederschlagsmenge* |  bleibt |  über |  das |  ganze |  Jahr |  in |  etwa |  gl | e | i | ch | .
+--- id 946: BPE 23 vs FANTA 17 (1.35x), 3 cuts inside words, 4 spelled spans
+  en:    In the churchyard, there are interesting marble sculptures of doves over some tombs.
+  FANTA: *Auf* |  dem | * Friedhof* |  gibt |  es |  über |  einigen |   | *Gräbern* |  interessante | * Marmorskulpturen* |  von |  Tau | b | e | n | .
+--- id 916: BPE 24 vs FANTA 18 (1.33x), 3 cuts inside words, 4 spelled spans
+  en:    Typically there will be a tuition fee to enroll in these educational programs.
+  FANTA: In |  der |  Regel |  wird |  für |  die | * Anmeldung* |  zu |  diesen | * Bildungsprogrammen* |  eine | * Studiengebühr* |   | *erh* | o | b | en | .
+--- id 851: BPE 34 vs FANTA 26 (1.31x), 3 cuts inside words, 4 spelled spans
+  en:    The idea of skiing is very old — cave paintings depicting skiers date back as far as 5000 BC!
+  FANTA: Die |  Idee |  des | * Skifahrens* |  ist |  sehr |  alt |  – | * Höhlenmalereien* |  mit | * Darstellungen* |  von | * Skifahrern* |  gehen |  bi | s |  5000 |  v | . |  Chr | . |  zurü | c | k!
+
+===== tur_Latn (balanced), 0 sentences pass the filters
+
+===== vie_Latn (balanced), 0 sentences pass the filters
+
+===== fin_Latn (balanced), 2 sentences pass the filters
+--- id 134: BPE 31 vs FANTA 23 (1.35x), 5 cuts inside words, 5 spelled spans
+  en:    Between 10:00-11:00 pm MDT, a fire was started by the inmates in the yard.
+  FANTA: *Pihalla* |  olleet | * vangit* | * sytyttivät* | * tulipalon* |   | k | ello |  22 | .00 |  ja |   | kello |  23 | .00 |  väl | illä | * Kalliovuort* | en |  a | i | kaa | .
+--- id 886: BPE 24 vs FANTA 17 (1.41x), 4 cuts inside words, 3 spelled spans
+  en:    Searches at security checkpoints have also become far more intrusive in the post-September 11, 2001 era.
+  FANTA: *Turvatarkastuksista* |  on |  myös |  tullut |  paljon | * tunkeilevampia* |  syy | s | kuun |  11 | . |  pä | *ivän* |  2001 |  jäl | keen | .

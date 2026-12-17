@@ -1,0 +1,60 @@
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    hs minipanel, ybar=1pt, bar width=5pt, symbolic x coords={0,1,2,3,4,5}, xtick={0,1,2,3,4,5}, enlarge x limits=0.15, ymin=0, ymax=0.45,
+    title={SIB-200 (8-shot, in-language)}, xlabel={Resource level}, ylabel={Accuracy},
+    legend style={at={(0.03,0.97)}, anchor=north west, legend columns=1},
+]
+\addplot[hs bar bpe] coordinates {(0,0.1501) (1,0.1542) (2,0.1564) (3,0.1613) (4,0.1574) (5,0.1696)};
+\addplot[hs bar ours] coordinates {(0,0.1719) (1,0.1761) (2,0.1800) (3,0.1854) (4,0.1855) (5,0.2006)};
+\draw[colRef, line width=0.55pt, dashed] (rel axis cs:0,0.3175) -- (rel axis cs:1,0.3175);
+\addlegendentry{BPE}
+\addlegendentry{FANTa}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    hs minipanel, ybar=1pt, bar width=5pt, symbolic x coords={2,3,4,5}, xtick={2,3,4,5}, enlarge x limits=0.15, ymin=0, ymax=0.45,
+    title={XNLI (8-shot)}, xlabel={Resource level}, ylabel={Accuracy},
+]
+\addplot[hs bar bpe] coordinates {(2,0.3610) (3,0.3525) (4,0.3638) (5,0.3858)};
+\addplot[hs bar ours] coordinates {(2,0.3540) (3,0.3410) (4,0.3500) (5,0.3600)};
+\draw[colRef, line width=0.55pt, dashed] (rel axis cs:0,0.7407) -- (rel axis cs:1,0.7407);
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\vspace{1.5ex}
+
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    hs minipanel, ybar=1pt, bar width=5pt, symbolic x coords={0,1,2,3,4,5}, xtick={0,1,2,3,4,5}, enlarge x limits=0.15, ymin=0, ymax=1.00,
+    title={MultiBLiMP}, xlabel={Resource level}, ylabel={Accuracy},
+]
+\addplot[hs bar bpe] coordinates {(0,0.6555) (1,0.7457) (2,0.8139) (3,0.9112) (4,0.9316) (5,0.8923)};
+\addplot[hs bar ours] coordinates {(0,0.6357) (1,0.7134) (2,0.7871) (3,0.8682) (4,0.8948) (5,0.8390)};
+\draw[colRef, line width=0.55pt, dashed] (rel axis cs:0,0.5000) -- (rel axis cs:1,0.5000);
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    hs minipanel, ybar=1pt, bar width=5pt, symbolic x coords={1,2,3,4,5}, xtick={1,2,3,4,5}, enlarge x limits=0.15, ymin=0, ymax=0.45,
+    title={mHellaSwag (8-shot)}, xlabel={Resource level}, ylabel={Accuracy},
+]
+\addplot[hs bar bpe] coordinates {(1,0.2833) (2,0.2720) (3,0.3007) (4,0.3165) (5,0.3195)};
+\addplot[hs bar ours] coordinates {(1,0.2822) (2,0.2840) (3,0.2914) (4,0.2988) (5,0.2997)};
+\draw[colRef, line width=0.55pt, dashed] (rel axis cs:0,0.5556) -- (rel axis cs:1,0.5556);
+\end{axis}
+\end{tikzpicture}
+\end{minipage}

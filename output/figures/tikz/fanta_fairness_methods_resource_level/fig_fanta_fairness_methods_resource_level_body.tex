@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+\begin{axis}[
+    width=13cm, height=8cm,
+    xlabel={Linguistic resource level (Joshi et al. 2020)},
+    ylabel={Mean token parity vs English},
+    xtick={0,1,2,3,4,5},
+    xticklabels={{0: Left-Behinds}, {1: Scraping-Bys}, {2: Hopefuls}, {3: Rising Stars}, {4: Underdogs}, {5: Winners}},
+    x tick label style={font=\scriptsize},
+    legend style={at={(1.02,1)}, anchor=north west, font=\scriptsize, draw=none},
+    grid=both, grid style={gray!15},
+    axis lines=left,
+]
+\addplot+[color=baseParityBpeCol, thick, mark=*, mark size=1.5pt] table [x=level, y=parity] {figures/tikz/fanta_fairness_methods_resource_level/fairnessmethods_parity_bpe.dat};
+\addlegendentry{parity\_bpe}
+\addplot+[color=baseMagnetCol, thick, mark=*, mark size=1.5pt] table [x=level, y=parity] {figures/tikz/fanta_fairness_methods_resource_level/fairnessmethods_magnet.dat};
+\addlegendentry{magnet}
+\addplot+[color=baseMantaCol, thick, mark=*, mark size=1.5pt] table [x=level, y=parity] {figures/tikz/fanta_fairness_methods_resource_level/fairnessmethods_manta.dat};
+\addlegendentry{manta}
+\addplot+[color=oursCol, ultra thick, mark=star, mark size=3pt, mark options={fill=oursCol}] table [x=level, y=parity] {figures/tikz/fanta_fairness_methods_resource_level/fairnessmethods_fanta.dat};
+\addlegendentry{fanta}
+\addplot+[color=baseBpeCol, thick, dashed, mark=square*, mark size=1.5pt] table [x=level, y=parity] {figures/tikz/fanta_fairness_methods_resource_level/fairnessmethods_bpe.dat};
+\addlegendentry{bpe}
+\end{axis}
+\end{tikzpicture}

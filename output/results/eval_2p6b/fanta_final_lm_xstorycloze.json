@@ -1,0 +1,202 @@
+{
+  "label": "fanta_final_lm_xstorycloze",
+  "tasks": [
+    "xstorycloze"
+  ],
+  "checkpoint": "checkpoints/pretrain_mix52b_fanta_oov_m5_a0.2/final.pt",
+  "system": "fanta",
+  "tokenizer_checkpoint": "checkpoints/exp/aligned_v3/seg/m5_a0.2_s0.pt",
+  "shard_dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/pretrain_data/mix_small_fanta_m5_a0.2/final",
+  "num_fewshot": 8,
+  "results": {
+    "xstorycloze_ar": {
+      "name": "xstorycloze_ar",
+      "alias": "xstorycloze_ar",
+      "sample_len": 1000,
+      "acc,none": 0.503,
+      "acc_stderr,none": 0.01581901517924682
+    },
+    "xstorycloze_en": {
+      "name": "xstorycloze_en",
+      "alias": "xstorycloze_en",
+      "sample_len": 1000,
+      "acc,none": 0.544,
+      "acc_stderr,none": 0.01575792855397918
+    },
+    "xstorycloze_es": {
+      "name": "xstorycloze_es",
+      "alias": "xstorycloze_es",
+      "sample_len": 1000,
+      "acc,none": 0.527,
+      "acc_stderr,none": 0.01579621855130273
+    },
+    "xstorycloze_eu": {
+      "name": "xstorycloze_eu",
+      "alias": "xstorycloze_eu",
+      "sample_len": 1000,
+      "acc,none": 0.558,
+      "acc_stderr,none": 0.01571250721186415
+    },
+    "xstorycloze_hi": {
+      "name": "xstorycloze_hi",
+      "alias": "xstorycloze_hi",
+      "sample_len": 1000,
+      "acc,none": 0.542,
+      "acc_stderr,none": 0.015763390640483554
+    },
+    "xstorycloze_id": {
+      "name": "xstorycloze_id",
+      "alias": "xstorycloze_id",
+      "sample_len": 1000,
+      "acc,none": 0.523,
+      "acc_stderr,none": 0.015802554246726087
+    },
+    "xstorycloze_my": {
+      "name": "xstorycloze_my",
+      "alias": "xstorycloze_my",
+      "sample_len": 1000,
+      "acc,none": 0.484,
+      "acc_stderr,none": 0.015811198373114985
+    },
+    "xstorycloze_ru": {
+      "name": "xstorycloze_ru",
+      "alias": "xstorycloze_ru",
+      "sample_len": 1000,
+      "acc,none": 0.534,
+      "acc_stderr,none": 0.01578268332993769
+    },
+    "xstorycloze_sw": {
+      "name": "xstorycloze_sw",
+      "alias": "xstorycloze_sw",
+      "sample_len": 1000,
+      "acc,none": 0.531,
+      "acc_stderr,none": 0.015788865959538965
+    },
+    "xstorycloze_te": {
+      "name": "xstorycloze_te",
+      "alias": "xstorycloze_te",
+      "sample_len": 1000,
+      "acc,none": 0.55,
+      "acc_stderr,none": 0.015740004693383918
+    },
+    "xstorycloze_zh": {
+      "name": "xstorycloze_zh",
+      "alias": "xstorycloze_zh",
+      "sample_len": 1000,
+      "acc,none": 0.49,
+      "acc_stderr,none": 0.015816135752773183
+    },
+    "xstorycloze": {
+      "alias": "xstorycloze",
+      "name": "xstorycloze",
+      "sample_len": 11000,
+      "acc,none": 0.526,
+      "acc_stderr,none": 0.004758146937235746,
+      "sample_count": {
+        "acc,none": 11000
+      }
+    }
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-11-13T13:03:51+00:00",
+    "git": {
+      "commit": "5359f8a587f9c11054c77e60ee079d1e2c78e62d",
+      "branch": "main",
+      "dirty": false,
+      "untracked": 139
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/pretrain_mix52b_fanta_oov_m5_a0.2/final.pt",
+      "sha256": "80b9f4b8c9edcfee641c4b9c3d8083b533fc04377783ad9cd43b53a72938289d",
+      "size_bytes": 38892464903
+    },
+    "vocab_json": {
+      "path": "vocab_out/exp/aligned_v3/final/m5_a0.2_128k.json",
+      "sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+      "size_bytes": 3155643,
+      "num_entries": 128000
+    },
+    "lineage": null,
+    "wandb": {
+      "run_id": "lj0a2ttd",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/lj0a2ttd",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "8705905",
+      "job_name": "fanta_final_lm_xstorycloze",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n916",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": null,
+      "benchmarks": [
+        "xstorycloze"
+      ],
+      "num_fewshot": 8,
+      "limit": 1000
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_8520250/shard_data",
+        "schema_version": 2,
+        "spec_name": null,
+        "spec_hash": null,
+        "spec_role": null,
+        "git_commit": "9699e6a8eb4d062ca64ff15998ba788db09c60e9",
+        "tokenizer_checkpoint_sha256": "20869bc70fdfffb43a6ae212cf7d831be159296f1d913957de200a31acee82a3",
+        "vocab_json_sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+        "vocab_size": 128071,
+        "total_tokens": 41322622030,
+        "num_docs": 88167113,
+        "per_source": {
+          "fineweb_edu_en": {
+            "docs": 3883584,
+            "tokens": 2505971530,
+            "bytes": 18783432829,
+            "languages": 1
+          },
+          "wikipedia": {
+            "docs": 7579326,
+            "tokens": 2055462188,
+            "bytes": 21651175294,
+            "languages": 107
+          },
+          "fineweb2": {
+            "docs": 73502089,
+            "tokens": 35434932594,
+            "bytes": 325987681835,
+            "languages": 106
+          },
+          "opus100_docs": {
+            "docs": 3202114,
+            "tokens": 1326255718,
+            "bytes": 6309857416,
+            "languages": 81
+          }
+        }
+      },
+      "spec_hash": null,
+      "git": {
+        "commit": "501ac95fc3a456c4fb9f09f97e759e193ae7f602",
+        "branch": "main",
+        "dirty": false,
+        "untracked": 151
+      },
+      "step": 39409,
+      "vocab_json": {
+        "path": "vocab_out/exp/aligned_v3/final/m5_a0.2_128k.json",
+        "sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+        "size_bytes": 3155643
+      }
+    },
+    "lineage_notes": []
+  }
+}

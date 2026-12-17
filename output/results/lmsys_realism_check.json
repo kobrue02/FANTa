@@ -1,0 +1,639 @@
+{
+  "languages": {
+    "Arabic": {
+      "n_sampled": 1000,
+      "resource_level": 5,
+      "total_conversations": 1240
+    },
+    "Chinese": {
+      "n_sampled": 1000,
+      "resource_level": 5,
+      "total_conversations": 19434
+    },
+    "Danish": {
+      "n_sampled": 667,
+      "resource_level": 3,
+      "total_conversations": 667
+    },
+    "Dutch": {
+      "n_sampled": 685,
+      "resource_level": 4,
+      "total_conversations": 685
+    },
+    "English": {
+      "n_sampled": 1000,
+      "resource_level": 5,
+      "total_conversations": 540686
+    },
+    "French": {
+      "n_sampled": 1000,
+      "resource_level": 5,
+      "total_conversations": 8984
+    },
+    "German": {
+      "n_sampled": 1000,
+      "resource_level": 5,
+      "total_conversations": 8902
+    },
+    "Greek": {
+      "n_sampled": 668,
+      "resource_level": 3,
+      "total_conversations": 668
+    },
+    "Indonesian": {
+      "n_sampled": 1000,
+      "resource_level": 3,
+      "total_conversations": 1357
+    },
+    "Italian": {
+      "n_sampled": 1000,
+      "resource_level": 4,
+      "total_conversations": 7193
+    },
+    "Japanese": {
+      "n_sampled": 1000,
+      "resource_level": 5,
+      "total_conversations": 4678
+    },
+    "Korean": {
+      "n_sampled": 1000,
+      "resource_level": 4,
+      "total_conversations": 2995
+    },
+    "Latin": {
+      "n_sampled": 682,
+      "resource_level": 3,
+      "total_conversations": 682
+    },
+    "Persian": {
+      "n_sampled": 520,
+      "resource_level": 4,
+      "total_conversations": 520
+    },
+    "Polish": {
+      "n_sampled": 1000,
+      "resource_level": 4,
+      "total_conversations": 1934
+    },
+    "Portuguese": {
+      "n_sampled": 1000,
+      "resource_level": 4,
+      "total_conversations": 14678
+    },
+    "Russian": {
+      "n_sampled": 1000,
+      "resource_level": 4,
+      "total_conversations": 14982
+    },
+    "Spanish": {
+      "n_sampled": 1000,
+      "resource_level": 5,
+      "total_conversations": 11683
+    },
+    "Turkish": {
+      "n_sampled": 963,
+      "resource_level": 4,
+      "total_conversations": 963
+    },
+    "Ukrainian": {
+      "n_sampled": 683,
+      "resource_level": 3,
+      "total_conversations": 683
+    },
+    "Vietnamese": {
+      "n_sampled": 911,
+      "resource_level": 4,
+      "total_conversations": 911
+    }
+  },
+  "tokenizers": {
+    "claude-opus-5": {
+      "by_language": {
+        "Arabic": {
+          "compression_rate": 2.5980328780453896,
+          "mean_cost_usd": 0.000719325,
+          "mean_tokens": 143.865,
+          "n": 1000
+        },
+        "Chinese": {
+          "compression_rate": 1.9551711861389665,
+          "mean_cost_usd": 0.00016853000000000004,
+          "mean_tokens": 33.706,
+          "n": 1000
+        },
+        "Danish": {
+          "compression_rate": 1.705727350228629,
+          "mean_cost_usd": 0.0007737931034482758,
+          "mean_tokens": 154.75862068965517,
+          "n": 667
+        },
+        "Dutch": {
+          "compression_rate": 2.0437446906778614,
+          "mean_cost_usd": 0.0008850291970802919,
+          "mean_tokens": 177.0058394160584,
+          "n": 685
+        },
+        "English": {
+          "compression_rate": 2.7417881029548807,
+          "mean_cost_usd": 0.0006062850000000001,
+          "mean_tokens": 121.257,
+          "n": 1000
+        },
+        "French": {
+          "compression_rate": 2.3236674304706546,
+          "mean_cost_usd": 0.000682985,
+          "mean_tokens": 136.597,
+          "n": 1000
+        },
+        "German": {
+          "compression_rate": 2.0061569803633073,
+          "mean_cost_usd": 0.0008835500000000001,
+          "mean_tokens": 176.71,
+          "n": 1000
+        },
+        "Greek": {
+          "compression_rate": 2.4517347820718607,
+          "mean_cost_usd": 0.0006062125748502995,
+          "mean_tokens": 121.24251497005989,
+          "n": 668
+        },
+        "Indonesian": {
+          "compression_rate": 2.0351042893222546,
+          "mean_cost_usd": 0.001201705,
+          "mean_tokens": 240.341,
+          "n": 1000
+        },
+        "Italian": {
+          "compression_rate": 2.200416518964906,
+          "mean_cost_usd": 0.0005642,
+          "mean_tokens": 112.84,
+          "n": 1000
+        },
+        "Japanese": {
+          "compression_rate": 2.5150804218713674,
+          "mean_cost_usd": 0.000236565,
+          "mean_tokens": 47.313,
+          "n": 1000
+        },
+        "Korean": {
+          "compression_rate": 2.1500155054786023,
+          "mean_cost_usd": 0.00058044,
+          "mean_tokens": 116.088,
+          "n": 1000
+        },
+        "Latin": {
+          "compression_rate": 1.9754869358669833,
+          "mean_cost_usd": 0.00015432551319648091,
+          "mean_tokens": 30.865102639296186,
+          "n": 682
+        },
+        "Persian": {
+          "compression_rate": 2.5698242804770133,
+          "mean_cost_usd": 0.00045636538461538465,
+          "mean_tokens": 91.27307692307693,
+          "n": 520
+        },
+        "Polish": {
+          "compression_rate": 1.9840415230274626,
+          "mean_cost_usd": 0.000645425,
+          "mean_tokens": 129.085,
+          "n": 1000
+        },
+        "Portuguese": {
+          "compression_rate": 2.29466623390674,
+          "mean_cost_usd": 0.000693225,
+          "mean_tokens": 138.645,
+          "n": 1000
+        },
+        "Russian": {
+          "compression_rate": 4.035077534791252,
+          "mean_cost_usd": 0.00062875,
+          "mean_tokens": 125.75,
+          "n": 1000
+        },
+        "Spanish": {
+          "compression_rate": 2.2993571367751824,
+          "mean_cost_usd": 0.00070466,
+          "mean_tokens": 140.932,
+          "n": 1000
+        },
+        "Turkish": {
+          "compression_rate": 1.912038843942872,
+          "mean_cost_usd": 0.0007848857736240914,
+          "mean_tokens": 156.97715472481826,
+          "n": 963
+        },
+        "Ukrainian": {
+          "compression_rate": 3.740690558453583,
+          "mean_cost_usd": 0.0006483601756954612,
+          "mean_tokens": 129.67203513909223,
+          "n": 683
+        },
+        "Vietnamese": {
+          "compression_rate": 2.19698428751857,
+          "mean_cost_usd": 0.0011341986827661911,
+          "mean_tokens": 226.8397365532382,
+          "n": 911
+        }
+      },
+      "display": "Claude Opus 5",
+      "input_price": 5.0
+    },
+    "deepseek-ai/DeepSeek-V4-Pro": {
+      "by_language": {
+        "Arabic": {
+          "compression_rate": 4.581588624662907,
+          "mean_cost_usd": 3.5487299999999995e-05,
+          "mean_tokens": 81.58,
+          "n": 1000
+        },
+        "Chinese": {
+          "compression_rate": 3.999332443257677,
+          "mean_cost_usd": 7.167930000000001e-06,
+          "mean_tokens": 16.478,
+          "n": 1000
+        },
+        "Danish": {
+          "compression_rate": 2.551990028118387,
+          "mean_cost_usd": 4.499608695652174e-05,
+          "mean_tokens": 103.43928035982009,
+          "n": 667
+        },
+        "Dutch": {
+          "compression_rate": 3.2967299044780884,
+          "mean_cost_usd": 4.773315328467153e-05,
+          "mean_tokens": 109.73138686131387,
+          "n": 685
+        },
+        "English": {
+          "compression_rate": 4.344816320129641,
+          "mean_cost_usd": 3.3285765e-05,
+          "mean_tokens": 76.519,
+          "n": 1000
+        },
+        "French": {
+          "compression_rate": 3.6572989042137647,
+          "mean_cost_usd": 3.7752345000000004e-05,
+          "mean_tokens": 86.787,
+          "n": 1000
+        },
+        "German": {
+          "compression_rate": 3.5924646081819196,
+          "mean_cost_usd": 4.2926235e-05,
+          "mean_tokens": 98.681,
+          "n": 1000
+        },
+        "Greek": {
+          "compression_rate": 3.752688375257498,
+          "mean_cost_usd": 3.445681886227545e-05,
+          "mean_tokens": 79.21107784431138,
+          "n": 668
+        },
+        "Indonesian": {
+          "compression_rate": 3.7119992107280275,
+          "mean_cost_usd": 5.731864499999999e-05,
+          "mean_tokens": 131.767,
+          "n": 1000
+        },
+        "Italian": {
+          "compression_rate": 3.5081807392336386,
+          "mean_cost_usd": 3.078756e-05,
+          "mean_tokens": 70.776,
+          "n": 1000
+        },
+        "Japanese": {
+          "compression_rate": 3.939873522497765,
+          "mean_cost_usd": 1.3138305e-05,
+          "mean_tokens": 30.203,
+          "n": 1000
+        },
+        "Korean": {
+          "compression_rate": 3.308645739434753,
+          "mean_cost_usd": 3.281466000000001e-05,
+          "mean_tokens": 75.436,
+          "n": 1000
+        },
+        "Latin": {
+          "compression_rate": 3.569748476264057,
+          "mean_cost_usd": 7.4300806451612905e-06,
+          "mean_tokens": 17.080645161290324,
+          "n": 682
+        },
+        "Persian": {
+          "compression_rate": 4.5734373242341295,
+          "mean_cost_usd": 2.230964423076923e-05,
+          "mean_tokens": 51.28653846153846,
+          "n": 520
+        },
+        "Polish": {
+          "compression_rate": 3.0744390958308823,
+          "mean_cost_usd": 3.6236805e-05,
+          "mean_tokens": 83.303,
+          "n": 1000
+        },
+        "Portuguese": {
+          "compression_rate": 3.601643779787848,
+          "mean_cost_usd": 3.8424855e-05,
+          "mean_tokens": 88.333,
+          "n": 1000
+        },
+        "Russian": {
+          "compression_rate": 5.6631956070448,
+          "mean_cost_usd": 3.897513e-05,
+          "mean_tokens": 89.598,
+          "n": 1000
+        },
+        "Spanish": {
+          "compression_rate": 3.664182817340962,
+          "mean_cost_usd": 3.8470530000000006e-05,
+          "mean_tokens": 88.438,
+          "n": 1000
+        },
+        "Turkish": {
+          "compression_rate": 2.6356242078291556,
+          "mean_cost_usd": 4.9538052959501556e-05,
+          "mean_tokens": 113.88058151609553,
+          "n": 963
+        },
+        "Ukrainian": {
+          "compression_rate": 4.054360329931224,
+          "mean_cost_usd": 5.204332357247438e-05,
+          "mean_tokens": 119.6398243045388,
+          "n": 683
+        },
+        "Vietnamese": {
+          "compression_rate": 3.0689762395646736,
+          "mean_cost_usd": 7.063855653128431e-05,
+          "mean_tokens": 162.3874862788145,
+          "n": 911
+        }
+      },
+      "display": "DeepSeek V4-Pro",
+      "input_price": 0.435
+    },
+    "moonshotai/Kimi-K3": {
+      "by_language": {
+        "Arabic": {
+          "compression_rate": 3.759578341732299,
+          "mean_cost_usd": 0.000298251,
+          "mean_tokens": 99.417,
+          "n": 1000
+        },
+        "Chinese": {
+          "compression_rate": 4.103424657534247,
+          "mean_cost_usd": 4.817999999999999e-05,
+          "mean_tokens": 16.06,
+          "n": 1000
+        },
+        "Danish": {
+          "compression_rate": 2.513124277415395,
+          "mean_cost_usd": 0.00031511694152923543,
+          "mean_tokens": 105.03898050974513,
+          "n": 667
+        },
+        "Dutch": {
+          "compression_rate": 3.003551386010206,
+          "mean_cost_usd": 0.00036132700729927007,
+          "mean_tokens": 120.44233576642335,
+          "n": 685
+        },
+        "English": {
+          "compression_rate": 4.365411381601407,
+          "mean_cost_usd": 0.000228474,
+          "mean_tokens": 76.158,
+          "n": 1000
+        },
+        "French": {
+          "compression_rate": 3.3304583228405944,
+          "mean_cost_usd": 0.00028591200000000004,
+          "mean_tokens": 95.304,
+          "n": 1000
+        },
+        "German": {
+          "compression_rate": 3.212054218614091,
+          "mean_cost_usd": 0.000331104,
+          "mean_tokens": 110.368,
+          "n": 1000
+        },
+        "Greek": {
+          "compression_rate": 3.0468927420592298,
+          "mean_cost_usd": 0.0002926796407185629,
+          "mean_tokens": 97.55988023952096,
+          "n": 668
+        },
+        "Indonesian": {
+          "compression_rate": 3.309822842371666,
+          "mean_cost_usd": 0.0004433339999999999,
+          "mean_tokens": 147.778,
+          "n": 1000
+        },
+        "Italian": {
+          "compression_rate": 3.1674320704171453,
+          "mean_cost_usd": 0.00023517,
+          "mean_tokens": 78.39,
+          "n": 1000
+        },
+        "Japanese": {
+          "compression_rate": 3.462205411696247,
+          "mean_cost_usd": 0.00010310999999999998,
+          "mean_tokens": 34.37,
+          "n": 1000
+        },
+        "Korean": {
+          "compression_rate": 2.81441764486993,
+          "mean_cost_usd": 0.00026604900000000003,
+          "mean_tokens": 88.683,
+          "n": 1000
+        },
+        "Latin": {
+          "compression_rate": 3.436978262666336,
+          "mean_cost_usd": 5.322140762463343e-05,
+          "mean_tokens": 17.740469208211145,
+          "n": 682
+        },
+        "Persian": {
+          "compression_rate": 3.775662456661714,
+          "mean_cost_usd": 0.00018636923076923077,
+          "mean_tokens": 62.12307692307692,
+          "n": 520
+        },
+        "Polish": {
+          "compression_rate": 2.582561082596376,
+          "mean_cost_usd": 0.000297507,
+          "mean_tokens": 99.169,
+          "n": 1000
+        },
+        "Portuguese": {
+          "compression_rate": 3.243818632299112,
+          "mean_cost_usd": 0.000294231,
+          "mean_tokens": 98.077,
+          "n": 1000
+        },
+        "Russian": {
+          "compression_rate": 4.507955827610409,
+          "mean_cost_usd": 0.00033767700000000004,
+          "mean_tokens": 112.559,
+          "n": 1000
+        },
+        "Spanish": {
+          "compression_rate": 3.2937905939034184,
+          "mean_cost_usd": 0.000295149,
+          "mean_tokens": 98.383,
+          "n": 1000
+        },
+        "Turkish": {
+          "compression_rate": 2.7307434315568697,
+          "mean_cost_usd": 0.0003297414330218069,
+          "mean_tokens": 109.91381100726895,
+          "n": 963
+        },
+        "Ukrainian": {
+          "compression_rate": 3.9841978040479598,
+          "mean_cost_usd": 0.0003652401171303075,
+          "mean_tokens": 121.74670571010249,
+          "n": 683
+        },
+        "Vietnamese": {
+          "compression_rate": 2.439780531582172,
+          "mean_cost_usd": 0.0006127969264544457,
+          "mean_tokens": 204.2656421514819,
+          "n": 911
+        }
+      },
+      "display": "Kimi K3",
+      "input_price": 3.0
+    },
+    "tiktoken:o200k_base": {
+      "by_language": {
+        "Arabic": {
+          "compression_rate": 5.307592905525341,
+          "mean_cost_usd": 0.0001760525,
+          "mean_tokens": 70.421,
+          "n": 1000
+        },
+        "Chinese": {
+          "compression_rate": 3.478910415456897,
+          "mean_cost_usd": 4.73575e-05,
+          "mean_tokens": 18.943,
+          "n": 1000
+        },
+        "Danish": {
+          "compression_rate": 2.7340372670807453,
+          "mean_cost_usd": 0.0002413793103448276,
+          "mean_tokens": 96.55172413793103,
+          "n": 667
+        },
+        "Dutch": {
+          "compression_rate": 3.7422716220910037,
+          "mean_cost_usd": 0.00024166788321167883,
+          "mean_tokens": 96.66715328467153,
+          "n": 685
+        },
+        "English": {
+          "compression_rate": 4.404565387316013,
+          "mean_cost_usd": 0.0001887025,
+          "mean_tokens": 75.481,
+          "n": 1000
+        },
+        "French": {
+          "compression_rate": 4.097041511771995,
+          "mean_cost_usd": 0.00019367999999999998,
+          "mean_tokens": 77.472,
+          "n": 1000
+        },
+        "German": {
+          "compression_rate": 4.1148654138567435,
+          "mean_cost_usd": 0.00021538250000000003,
+          "mean_tokens": 86.153,
+          "n": 1000
+        },
+        "Greek": {
+          "compression_rate": 4.606672234595397,
+          "mean_cost_usd": 0.00016131736526946104,
+          "mean_tokens": 64.52694610778443,
+          "n": 668
+        },
+        "Indonesian": {
+          "compression_rate": 4.002839769872251,
+          "mean_cost_usd": 0.0003054825,
+          "mean_tokens": 122.193,
+          "n": 1000
+        },
+        "Italian": {
+          "compression_rate": 3.736231491513182,
+          "mean_cost_usd": 0.00016614,
+          "mean_tokens": 66.456,
+          "n": 1000
+        },
+        "Japanese": {
+          "compression_rate": 3.7176955761059736,
+          "mean_cost_usd": 8.002000000000001e-05,
+          "mean_tokens": 32.008,
+          "n": 1000
+        },
+        "Korean": {
+          "compression_rate": 3.784663674410141,
+          "mean_cost_usd": 0.00016486999999999999,
+          "mean_tokens": 65.948,
+          "n": 1000
+        },
+        "Latin": {
+          "compression_rate": 3.899474868717179,
+          "mean_cost_usd": 3.909090909090909e-05,
+          "mean_tokens": 15.636363636363637,
+          "n": 682
+        },
+        "Persian": {
+          "compression_rate": 5.2143559488692235,
+          "mean_cost_usd": 0.00011245673076923077,
+          "mean_tokens": 44.98269230769231,
+          "n": 520
+        },
+        "Polish": {
+          "compression_rate": 3.217906997198105,
+          "mean_cost_usd": 0.00019897249999999999,
+          "mean_tokens": 79.589,
+          "n": 1000
+        },
+        "Portuguese": {
+          "compression_rate": 4.117622696210396,
+          "mean_cost_usd": 0.00019316,
+          "mean_tokens": 77.264,
+          "n": 1000
+        },
+        "Russian": {
+          "compression_rate": 6.42422515952598,
+          "mean_cost_usd": 0.00019745999999999997,
+          "mean_tokens": 78.984,
+          "n": 1000
+        },
+        "Spanish": {
+          "compression_rate": 4.110574117766446,
+          "mean_cost_usd": 0.000197085,
+          "mean_tokens": 78.834,
+          "n": 1000
+        },
+        "Turkish": {
+          "compression_rate": 3.526739631758117,
+          "mean_cost_usd": 0.00021276479750778816,
+          "mean_tokens": 85.10591900311526,
+          "n": 963
+        },
+        "Ukrainian": {
+          "compression_rate": 4.903977382062554,
+          "mean_cost_usd": 0.0002472803806734993,
+          "mean_tokens": 98.91215226939971,
+          "n": 683
+        },
+        "Vietnamese": {
+          "compression_rate": 4.148132920355599,
+          "mean_cost_usd": 0.000300354006586169,
+          "mean_tokens": 120.14160263446762,
+          "n": 911
+        }
+      },
+      "display": "GPT-4o",
+      "input_price": 2.5
+    }
+  }
+}

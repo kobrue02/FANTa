@@ -1,0 +1,50 @@
+[project]
+name = "thesis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "accelerate>=1.14.0",
+    "anthropic>=0.122.0",
+    "black>=26.5.1",
+    "datasets>=5.0.1",
+    "datasketch>=2.0.0",
+    "huggingface-hub>=1.27.0",
+    "ijson>=3.5.1",
+    "langcodes[data]>=3.5.1",
+    "lm-eval>=0.4.13",
+    "morfessor>=2.0.6",
+    "numba>=0.61",
+    "numpy>=2.5.1",
+    "pyarrow>=25.0.0",
+    "pyyaml>=6.0.3",
+    "sacrebleu>=2.6.0",
+    "scikit-learn>=1.9.0",
+    "sentencepiece>=0.2.2",
+    "seqeval>=1.2.2",
+    "tiktoken>=0.13.0",
+    "tokenizers>=0.22.2",
+    "torch>=2.13.0",
+    "tqdm>=4.70.0",
+    "transformers>=5.15.0",
+    "wandb>=0.28.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+# train.py is a loose top-level script (no package), so it needs an explicit py-modules entry; evaluate.py is
+# deliberately omitted: its name clashes with HuggingFace's `evaluate` package, so scripts load it by file path.
+py-modules = ["train"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

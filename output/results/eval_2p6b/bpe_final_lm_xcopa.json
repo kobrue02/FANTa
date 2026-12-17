@@ -1,0 +1,169 @@
+{
+  "label": "bpe_final_lm_xcopa",
+  "tasks": [
+    "xcopa"
+  ],
+  "checkpoint": "checkpoints/pretrain_mix52b_bpe128k/final.pt",
+  "system": "bpe",
+  "tokenizer_checkpoint": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/tokenizers/bpe_128k.json",
+  "num_fewshot": 8,
+  "results": {
+    "xcopa_et": {
+      "name": "xcopa_et",
+      "alias": "xcopa_et",
+      "sample_len": 500,
+      "acc,none": 0.55,
+      "acc_stderr,none": 0.02227087748536047
+    },
+    "xcopa_ht": {
+      "name": "xcopa_ht",
+      "alias": "xcopa_ht",
+      "sample_len": 500,
+      "acc,none": 0.534,
+      "acc_stderr,none": 0.022331264423258324
+    },
+    "xcopa_id": {
+      "name": "xcopa_id",
+      "alias": "xcopa_id",
+      "sample_len": 500,
+      "acc,none": 0.588,
+      "acc_stderr,none": 0.02203367799374094
+    },
+    "xcopa_it": {
+      "name": "xcopa_it",
+      "alias": "xcopa_it",
+      "sample_len": 500,
+      "acc,none": 0.532,
+      "acc_stderr,none": 0.022337186479044292
+    },
+    "xcopa_qu": {
+      "name": "xcopa_qu",
+      "alias": "xcopa_qu",
+      "sample_len": 500,
+      "acc,none": 0.518,
+      "acc_stderr,none": 0.022368565117387874
+    },
+    "xcopa_sw": {
+      "name": "xcopa_sw",
+      "alias": "xcopa_sw",
+      "sample_len": 500,
+      "acc,none": 0.582,
+      "acc_stderr,none": 0.022080014812228193
+    },
+    "xcopa_ta": {
+      "name": "xcopa_ta",
+      "alias": "xcopa_ta",
+      "sample_len": 500,
+      "acc,none": 0.552,
+      "acc_stderr,none": 0.022261697292270084
+    },
+    "xcopa_th": {
+      "name": "xcopa_th",
+      "alias": "xcopa_th",
+      "sample_len": 500,
+      "acc,none": 0.554,
+      "acc_stderr,none": 0.022252153078595932
+    },
+    "xcopa_tr": {
+      "name": "xcopa_tr",
+      "alias": "xcopa_tr",
+      "sample_len": 500,
+      "acc,none": 0.546,
+      "acc_stderr,none": 0.02228814759117707
+    },
+    "xcopa_vi": {
+      "name": "xcopa_vi",
+      "alias": "xcopa_vi",
+      "sample_len": 500,
+      "acc,none": 0.602,
+      "acc_stderr,none": 0.021912377885779953
+    },
+    "xcopa_zh": {
+      "name": "xcopa_zh",
+      "alias": "xcopa_zh",
+      "sample_len": 500,
+      "acc,none": 0.53,
+      "acc_stderr,none": 0.0223427481925028
+    },
+    "xcopa": {
+      "alias": "xcopa",
+      "name": "xcopa",
+      "sample_len": 5500,
+      "acc,none": 0.5534545454545454,
+      "acc_stderr,none": 0.006701328157105337,
+      "sample_count": {
+        "acc,none": 5500
+      }
+    }
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-27T10:48:23+00:00",
+    "git": {
+      "commit": "f3fbb0f112c8a46f53e91383c8aba16ded7e02cd",
+      "branch": "main",
+      "dirty": false,
+      "untracked": 127
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/pretrain_mix52b_bpe128k/final.pt",
+      "sha256": "1cf03e5695b7ab93a917c9d7250453f8b170ed45d5ecb9a932d8202f021905f9",
+      "size_bytes": 38321264363
+    },
+    "vocab_json": null,
+    "lineage": null,
+    "wandb": {
+      "run_id": "7xzimlcx",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/7xzimlcx",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "8020133",
+      "job_name": "bpe_final_lm_xcopa",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n916",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": null,
+      "benchmarks": [
+        "xcopa"
+      ],
+      "num_fewshot": 8,
+      "limit": 1000
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7935958/shard_data",
+        "schema_version": 1,
+        "spec_name": null,
+        "spec_hash": null,
+        "spec_role": null,
+        "git_commit": null,
+        "tokenizer_checkpoint_sha256": null,
+        "vocab_json_sha256": null,
+        "vocab_size": 128001,
+        "total_tokens": 51832488404,
+        "num_docs": 88172528,
+        "per_source": null
+      },
+      "spec_hash": null,
+      "git": {
+        "commit": "9699e6a8eb4d062ca64ff15998ba788db09c60e9",
+        "branch": "main",
+        "dirty": false,
+        "untracked": 127
+      },
+      "step": 49432,
+      "vocab_json": null
+    },
+    "lineage_notes": [
+      "model's training shards_meta not available: tokenizer/vocab not verified against the training data"
+    ]
+  }
+}

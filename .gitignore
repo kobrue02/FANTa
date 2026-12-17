@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+wandb/
+/data/
+.DS_Store
+*.egg-info/
+output/results/exp/aligned_v3/vs/*.pkl
+latex/*
+!latex/house_style.sty
+.claude/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.env

@@ -1,0 +1,17 @@
+shard_dir: ${B}/pretrain_data/spec_mid_bpe_128k/final
+model_size: medium
+seq_len: 2048
+per_device_batch_size: 3
+grad_accum_steps: 10
+total_steps: 12348
+learning_rate: 0.0003
+beta2: 0.95
+warmup_ratio: 0.01
+output_dir: checkpoints/pretrain_spec_mid_bpe
+use_wandb: true
+run_name: spec_mid_bpe
+resume_from: ""
+save_steps: 1000
+eval_interval: 1000
+lineage_strict: "true"
+data_spec: configs/data/mix_mid.yml

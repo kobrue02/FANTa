@@ -1,0 +1,230 @@
+{
+  "label": "fanta_final_lm_xnli",
+  "tasks": [
+    "xnli"
+  ],
+  "checkpoint": "checkpoints/pretrain_mix52b_fanta_oov_m5_a0.2/final.pt",
+  "system": "fanta",
+  "tokenizer_checkpoint": "checkpoints/exp/aligned_v3/seg/m5_a0.2_s0.pt",
+  "shard_dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/pretrain_data/mix_small_fanta_m5_a0.2/final",
+  "num_fewshot": 8,
+  "results": {
+    "xnli_ar": {
+      "name": "xnli_ar",
+      "alias": "xnli_ar",
+      "sample_len": 1000,
+      "acc,none": 0.334,
+      "acc_stderr,none": 0.014922019523732928
+    },
+    "xnli_bg": {
+      "name": "xnli_bg",
+      "alias": "xnli_bg",
+      "sample_len": 1000,
+      "acc,none": 0.361,
+      "acc_stderr,none": 0.015195720118175049
+    },
+    "xnli_de": {
+      "name": "xnli_de",
+      "alias": "xnli_de",
+      "sample_len": 1000,
+      "acc,none": 0.35,
+      "acc_stderr,none": 0.015090650341444127
+    },
+    "xnli_el": {
+      "name": "xnli_el",
+      "alias": "xnli_el",
+      "sample_len": 1000,
+      "acc,none": 0.335,
+      "acc_stderr,none": 0.014933117490932629
+    },
+    "xnli_en": {
+      "name": "xnli_en",
+      "alias": "xnli_en",
+      "sample_len": 1000,
+      "acc,none": 0.386,
+      "acc_stderr,none": 0.015402637476784335
+    },
+    "xnli_es": {
+      "name": "xnli_es",
+      "alias": "xnli_es",
+      "sample_len": 1000,
+      "acc,none": 0.375,
+      "acc_stderr,none": 0.015316971293620996
+    },
+    "xnli_fr": {
+      "name": "xnli_fr",
+      "alias": "xnli_fr",
+      "sample_len": 1000,
+      "acc,none": 0.364,
+      "acc_stderr,none": 0.015222868840522005
+    },
+    "xnli_hi": {
+      "name": "xnli_hi",
+      "alias": "xnli_hi",
+      "sample_len": 1000,
+      "acc,none": 0.354,
+      "acc_stderr,none": 0.015129868238451812
+    },
+    "xnli_ru": {
+      "name": "xnli_ru",
+      "alias": "xnli_ru",
+      "sample_len": 1000,
+      "acc,none": 0.38,
+      "acc_stderr,none": 0.015356947477797658
+    },
+    "xnli_sw": {
+      "name": "xnli_sw",
+      "alias": "xnli_sw",
+      "sample_len": 1000,
+      "acc,none": 0.354,
+      "acc_stderr,none": 0.015129868238451812
+    },
+    "xnli_th": {
+      "name": "xnli_th",
+      "alias": "xnli_th",
+      "sample_len": 1000,
+      "acc,none": 0.324,
+      "acc_stderr,none": 0.014806864733738984
+    },
+    "xnli_tr": {
+      "name": "xnli_tr",
+      "alias": "xnli_tr",
+      "sample_len": 1000,
+      "acc,none": 0.333,
+      "acc_stderr,none": 0.014910846164230029
+    },
+    "xnli_ur": {
+      "name": "xnli_ur",
+      "alias": "xnli_ur",
+      "sample_len": 1000,
+      "acc,none": 0.344,
+      "acc_stderr,none": 0.015029633724408919
+    },
+    "xnli_vi": {
+      "name": "xnli_vi",
+      "alias": "xnli_vi",
+      "sample_len": 1000,
+      "acc,none": 0.333,
+      "acc_stderr,none": 0.014910846164230029
+    },
+    "xnli_zh": {
+      "name": "xnli_zh",
+      "alias": "xnli_zh",
+      "sample_len": 1000,
+      "acc,none": 0.351,
+      "acc_stderr,none": 0.015100563798316508
+    },
+    "xnli": {
+      "alias": "xnli",
+      "name": "xnli",
+      "sample_len": 15000,
+      "acc,none": 0.35186666666666666,
+      "acc_stderr,none": 0.0038983628343631513,
+      "sample_count": {
+        "acc,none": 15000
+      }
+    }
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-11-13T13:47:05+00:00",
+    "git": {
+      "commit": "3fc7920834fbd3e0116646b1de7ba768a57e9335",
+      "branch": "main",
+      "dirty": false,
+      "untracked": 139
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/pretrain_mix52b_fanta_oov_m5_a0.2/final.pt",
+      "sha256": "80b9f4b8c9edcfee641c4b9c3d8083b533fc04377783ad9cd43b53a72938289d",
+      "size_bytes": 38892464903
+    },
+    "vocab_json": {
+      "path": "vocab_out/exp/aligned_v3/final/m5_a0.2_128k.json",
+      "sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+      "size_bytes": 3155643,
+      "num_entries": 128000
+    },
+    "lineage": null,
+    "wandb": {
+      "run_id": "cf7amd0i",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/cf7amd0i",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "8705904",
+      "job_name": "fanta_final_lm_xnli",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n916",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": null,
+      "benchmarks": [
+        "xnli"
+      ],
+      "num_fewshot": 8,
+      "limit": 1000
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_8520250/shard_data",
+        "schema_version": 2,
+        "spec_name": null,
+        "spec_hash": null,
+        "spec_role": null,
+        "git_commit": "9699e6a8eb4d062ca64ff15998ba788db09c60e9",
+        "tokenizer_checkpoint_sha256": "20869bc70fdfffb43a6ae212cf7d831be159296f1d913957de200a31acee82a3",
+        "vocab_json_sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+        "vocab_size": 128071,
+        "total_tokens": 41322622030,
+        "num_docs": 88167113,
+        "per_source": {
+          "fineweb_edu_en": {
+            "docs": 3883584,
+            "tokens": 2505971530,
+            "bytes": 18783432829,
+            "languages": 1
+          },
+          "wikipedia": {
+            "docs": 7579326,
+            "tokens": 2055462188,
+            "bytes": 21651175294,
+            "languages": 107
+          },
+          "fineweb2": {
+            "docs": 73502089,
+            "tokens": 35434932594,
+            "bytes": 325987681835,
+            "languages": 106
+          },
+          "opus100_docs": {
+            "docs": 3202114,
+            "tokens": 1326255718,
+            "bytes": 6309857416,
+            "languages": 81
+          }
+        }
+      },
+      "spec_hash": null,
+      "git": {
+        "commit": "501ac95fc3a456c4fb9f09f97e759e193ae7f602",
+        "branch": "main",
+        "dirty": false,
+        "untracked": 151
+      },
+      "step": 39409,
+      "vocab_json": {
+        "path": "vocab_out/exp/aligned_v3/final/m5_a0.2_128k.json",
+        "sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+        "size_bytes": 3155643
+      }
+    },
+    "lineage_notes": []
+  }
+}

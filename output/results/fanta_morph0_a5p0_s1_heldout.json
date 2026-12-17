@@ -1,0 +1,138 @@
+{
+  "fanta_morph0_a5p0_s1": {
+    "morphology_heldout": {
+      "aym": {
+        "med": 0.8680555555555565,
+        "consistency_f1": 0.15117958594126144,
+        "precision": 0.10600945307224847,
+        "recall": 0.2634228187919463,
+        "n_words": 576,
+        "source": "unimorph_aligned_approx"
+      },
+      "cat_Latn": {
+        "med": 0.9526316433096097,
+        "consistency_f1": 0.1337386018237082,
+        "precision": 0.0953757225433526,
+        "recall": 0.22372881355932203,
+        "n_words": 590,
+        "source": "morphynet"
+      },
+      "ces_Latn": {
+        "med": 0.9594431746031749,
+        "consistency_f1": 0.09406952965235174,
+        "precision": 0.06912096168294515,
+        "recall": 0.1472,
+        "n_words": 625,
+        "source": "morphynet"
+      },
+      "cni": {
+        "med": 0.8996058289536554,
+        "consistency_f1": 0.09739368998628259,
+        "precision": 0.060839760068551844,
+        "recall": 0.24398625429553264,
+        "n_words": 598,
+        "source": "unimorph_aligned_approx"
+      },
+      "deu_Latn": {
+        "med": 0.9593449770258978,
+        "consistency_f1": 0.16297117516629714,
+        "precision": 0.12694300518134716,
+        "recall": 0.22755417956656346,
+        "n_words": 608,
+        "source": "morphynet"
+      },
+      "eng_Latn": {
+        "med": 0.928147561467432,
+        "consistency_f1": 0.17914322803980962,
+        "precision": 0.13672391017173052,
+        "recall": 0.25972396486825594,
+        "n_words": 619,
+        "source": "sigmorphon2022segmentation"
+      },
+      "fin_Latn": {
+        "med": 0.9052716410697633,
+        "consistency_f1": 0.256672760511883,
+        "precision": 0.1916985253959585,
+        "recall": 0.38827433628318586,
+        "n_words": 639,
+        "source": "morphynet"
+      },
+      "fra_Latn": {
+        "med": 0.9699208966389059,
+        "consistency_f1": 0.08685162846803378,
+        "precision": 0.05825242718446602,
+        "recall": 0.17061611374407584,
+        "n_words": 633,
+        "source": "morphynet"
+      },
+      "hun_Latn": {
+        "med": 0.9290790475256496,
+        "consistency_f1": 0.26727584237578533,
+        "precision": 0.21920374707259954,
+        "recall": 0.3423555230431602,
+        "n_words": 618,
+        "source": "sigmorphon2022segmentation"
+      },
+      "ita_Latn": {
+        "med": 0.9863720634920635,
+        "consistency_f1": 0.042332613390928725,
+        "precision": 0.028994082840236687,
+        "recall": 0.0784,
+        "n_words": 625,
+        "source": "morphynet"
+      },
+      "khk_Cyrl": {
+        "med": 0.9659577922077921,
+        "consistency_f1": 0.1895452613684658,
+        "precision": 0.125775521714608,
+        "recall": 0.38448275862068965,
+        "n_words": 580,
+        "source": "morphynet"
+      },
+      "por_Latn_braz1246": {
+        "med": 0.9616858563193642,
+        "consistency_f1": 0.08918753817959683,
+        "precision": 0.06860902255639098,
+        "recall": 0.1273996509598604,
+        "n_words": 573,
+        "source": "morphynet"
+      },
+      "rus_Cyrl": {
+        "med": 0.9815862708719854,
+        "consistency_f1": 0.09177430319510536,
+        "precision": 0.10473235065942592,
+        "recall": 0.08166969147005444,
+        "n_words": 574,
+        "source": "sigmorphon2022segmentation"
+      },
+      "shp": {
+        "med": 0.7950041506301421,
+        "consistency_f1": 0.2667525773195876,
+        "precision": 0.19491525423728814,
+        "recall": 0.42244897959183675,
+        "n_words": 631,
+        "source": "unimorph_aligned_approx"
+      },
+      "spa_Latn": {
+        "med": 0.9699844542628052,
+        "consistency_f1": 0.07519446845289542,
+        "precision": 0.05023094688221709,
+        "recall": 0.14948453608247422,
+        "n_words": 582,
+        "source": "morphynet"
+      },
+      "swe_Latn": {
+        "med": 0.9342160935456574,
+        "consistency_f1": 0.15812229771463865,
+        "precision": 0.14797687861271677,
+        "recall": 0.16976127320954906,
+        "n_words": 619,
+        "source": "morphynet"
+      }
+    },
+    "mean": {
+      "med": 0.935394187967466,
+      "consistency_f1": 0.14638781884916446
+    }
+  }
+}

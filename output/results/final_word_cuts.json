@@ -1,0 +1,122 @@
+{
+ "eng_Latn": {
+  "fanta": {
+   "last_word_cut": 0.8152173913043478,
+   "other_words_cut": 0.031377245508982035,
+   "sentences": 1012
+  },
+  "bpe": {
+   "last_word_cut": 0.25592885375494073,
+   "other_words_cut": 0.14663473053892215,
+   "sentences": 1012
+  }
+ },
+ "deu_Latn": {
+  "fanta": {
+   "last_word_cut": 0.8073122529644269,
+   "other_words_cut": 0.03724790118691498,
+   "sentences": 1012
+  },
+  "bpe": {
+   "last_word_cut": 0.6274703557312253,
+   "other_words_cut": 0.40147640644600985,
+   "sentences": 1012
+  }
+ },
+ "fra_Latn": {
+  "fanta": {
+   "last_word_cut": 0.8162055335968379,
+   "other_words_cut": 0.032600205549845836,
+   "sentences": 1012
+  },
+  "bpe": {
+   "last_word_cut": 0.6709486166007905,
+   "other_words_cut": 0.33586844809866395,
+   "sentences": 1012
+  }
+ },
+ "spa_Latn": {
+  "fanta": {
+   "last_word_cut": 0.8330039525691699,
+   "other_words_cut": 0.03850143632301309,
+   "sentences": 1012
+  },
+  "bpe": {
+   "last_word_cut": 0.6156126482213439,
+   "other_words_cut": 0.2856686881583147,
+   "sentences": 1012
+  }
+ },
+ "tur_Latn": {
+  "fanta": {
+   "last_word_cut": 0.8952569169960475,
+   "other_words_cut": 0.042380033759344106,
+   "sentences": 1012
+  },
+  "bpe": {
+   "last_word_cut": 0.7509881422924901,
+   "other_words_cut": 0.5801181577043646,
+   "sentences": 1012
+  }
+ },
+ "fin_Latn": {
+  "fanta": {
+   "last_word_cut": 0.8883399209486166,
+   "other_words_cut": 0.054775280898876406,
+   "sentences": 1012
+  },
+  "bpe": {
+   "last_word_cut": 0.8646245059288538,
+   "other_words_cut": 0.6580390583199572,
+   "sentences": 1012
+  }
+ },
+ "rus_Cyrl": {
+  "fanta": {
+   "last_word_cut": 0.541501976284585,
+   "other_words_cut": 0.4064641450385798,
+   "sentences": 1012
+  },
+  "bpe": {
+   "last_word_cut": 0.841897233201581,
+   "other_words_cut": 0.5855500998219393,
+   "sentences": 1012
+  }
+ },
+ "hin_Deva": {
+  "fanta": {
+   "last_word_cut": 0.3211462450592885,
+   "other_words_cut": 0.21929289230644045,
+   "sentences": 1012
+  },
+  "bpe": {
+   "last_word_cut": 0.9723320158102767,
+   "other_words_cut": 0.8853899670450385,
+   "sentences": 1012
+  }
+ },
+ "vie_Latn": {
+  "fanta": {
+   "last_word_cut": 0.3092885375494071,
+   "other_words_cut": 0.04455745655395393,
+   "sentences": 1012
+  },
+  "bpe": {
+   "last_word_cut": 0.20059288537549408,
+   "other_words_cut": 0.13394180250572546,
+   "sentences": 1012
+  }
+ },
+ "ind_Latn": {
+  "fanta": {
+   "last_word_cut": 0.7964426877470355,
+   "other_words_cut": 0.04925714894296821,
+   "sentences": 1012
+  },
+  "bpe": {
+   "last_word_cut": 0.40019762845849804,
+   "other_words_cut": 0.28574471484104585,
+   "sentences": 1012
+  }
+ }
+}

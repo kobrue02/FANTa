@@ -1,0 +1,3433 @@
+{
+  "m0_a0.5": {
+    "eval_parts": {
+      "mix_heldout": {
+        "per_language": {
+          "af": {
+            "docs": 1500,
+            "bytes": 3016232,
+            "tokens": 638118,
+            "words": 476671,
+            "compression": 4.726762134902949,
+            "fertility": 1.3386969209370825,
+            "oov_tokens": 143687,
+            "oov_token_share": 0.22517308710928072,
+            "oov_bytes": 1174781,
+            "oov_byte_share": 0.38948628620079623
+          },
+          "als": {
+            "docs": 1000,
+            "bytes": 2345450,
+            "tokens": 609090,
+            "words": 360108,
+            "compression": 3.8507445533500797,
+            "fertility": 1.6914092438934987,
+            "oov_tokens": 119040,
+            "oov_token_share": 0.19543909767029502,
+            "oov_bytes": 894471,
+            "oov_byte_share": 0.3813643437293483
+          },
+          "am": {
+            "docs": 1500,
+            "bytes": 3853397,
+            "tokens": 658550,
+            "words": 399047,
+            "compression": 5.851335509832207,
+            "fertility": 1.6503068560846217,
+            "oov_tokens": 216761,
+            "oov_token_share": 0.329148887707843,
+            "oov_bytes": 2143984,
+            "oov_byte_share": 0.5563880389173501
+          },
+          "ar": {
+            "docs": 1500,
+            "bytes": 4240754,
+            "tokens": 715439,
+            "words": 438686,
+            "compression": 5.927485082585657,
+            "fertility": 1.630868092439695,
+            "oov_tokens": 229118,
+            "oov_token_share": 0.3202481273735427,
+            "oov_bytes": 2329102,
+            "oov_byte_share": 0.5492188417437088
+          },
+          "as": {
+            "docs": 1500,
+            "bytes": 4250933,
+            "tokens": 500852,
+            "words": 273349,
+            "compression": 8.487403464496499,
+            "fertility": 1.8322803449070602,
+            "oov_tokens": 182558,
+            "oov_token_share": 0.3644949006892256,
+            "oov_bytes": 2234084,
+            "oov_byte_share": 0.5255514495288446
+          },
+          "az": {
+            "docs": 1500,
+            "bytes": 4080902,
+            "tokens": 828086,
+            "words": 568954,
+            "compression": 4.928113746639842,
+            "fertility": 1.4554533406918662,
+            "oov_tokens": 206677,
+            "oov_token_share": 0.24958398040783203,
+            "oov_bytes": 1756960,
+            "oov_byte_share": 0.4305322695815778
+          },
+          "azb": {
+            "docs": 1000,
+            "bytes": 1606575,
+            "tokens": 329247,
+            "words": 138971,
+            "compression": 4.87954332157924,
+            "fertility": 2.3691777421188593,
+            "oov_tokens": 82324,
+            "oov_token_share": 0.2500372061096988,
+            "oov_bytes": 812615,
+            "oov_byte_share": 0.5058058291707515
+          },
+          "ba": {
+            "docs": 1000,
+            "bytes": 2635851,
+            "tokens": 459664,
+            "words": 191106,
+            "compression": 5.73429940130182,
+            "fertility": 2.4052829319853903,
+            "oov_tokens": 122720,
+            "oov_token_share": 0.26697761843433465,
+            "oov_bytes": 1345344,
+            "oov_byte_share": 0.5104021433684984
+          },
+          "be": {
+            "docs": 1500,
+            "bytes": 2628201,
+            "tokens": 410660,
+            "words": 217551,
+            "compression": 6.399943992597282,
+            "fertility": 1.887649332800125,
+            "oov_tokens": 163405,
+            "oov_token_share": 0.3979082452637218,
+            "oov_bytes": 1758647,
+            "oov_byte_share": 0.6691447876323006
+          },
+          "bg": {
+            "docs": 1500,
+            "bytes": 4157811,
+            "tokens": 614222,
+            "words": 404588,
+            "compression": 6.769231645886992,
+            "fertility": 1.5181419122663056,
+            "oov_tokens": 196318,
+            "oov_token_share": 0.3196205932057139,
+            "oov_bytes": 2291009,
+            "oov_byte_share": 0.5510132615455585
+          },
+          "bn": {
+            "docs": 1500,
+            "bytes": 5273083,
+            "tokens": 675024,
+            "words": 389756,
+            "compression": 7.8116970655858164,
+            "fertility": 1.7319143258859389,
+            "oov_tokens": 200892,
+            "oov_token_share": 0.29760719618857995,
+            "oov_bytes": 2435096,
+            "oov_byte_share": 0.46179739632393424
+          },
+          "bo": {
+            "docs": 1000,
+            "bytes": 1978970,
+            "tokens": 226830,
+            "words": 16868,
+            "compression": 8.724463254419609,
+            "fertility": 13.447355940241879,
+            "oov_tokens": 70979,
+            "oov_token_share": 0.3129171626328087,
+            "oov_bytes": 1129506,
+            "oov_byte_share": 0.570754483392876
+          },
+          "br": {
+            "docs": 1500,
+            "bytes": 1983124,
+            "tokens": 472323,
+            "words": 329344,
+            "compression": 4.19866066230101,
+            "fertility": 1.4341327001554605,
+            "oov_tokens": 113400,
+            "oov_token_share": 0.24008993845313484,
+            "oov_bytes": 867539,
+            "oov_byte_share": 0.43746079418130185
+          },
+          "bs": {
+            "docs": 1500,
+            "bytes": 2808025,
+            "tokens": 535386,
+            "words": 427591,
+            "compression": 5.2448607173142365,
+            "fertility": 1.2520983837358597,
+            "oov_tokens": 163076,
+            "oov_token_share": 0.3045951892653151,
+            "oov_bytes": 1396012,
+            "oov_byte_share": 0.4971508444547324
+          },
+          "ca": {
+            "docs": 1500,
+            "bytes": 3141116,
+            "tokens": 731377,
+            "words": 511792,
+            "compression": 4.294797348016139,
+            "fertility": 1.429051255197424,
+            "oov_tokens": 139372,
+            "oov_token_share": 0.19056109229576537,
+            "oov_bytes": 1114902,
+            "oov_byte_share": 0.3549381812069341
+          },
+          "ce": {
+            "docs": 1000,
+            "bytes": 1972654,
+            "tokens": 288195,
+            "words": 158357,
+            "compression": 6.844858515935391,
+            "fertility": 1.8199069191762915,
+            "oov_tokens": 107829,
+            "oov_token_share": 0.37415291729558114,
+            "oov_bytes": 1201124,
+            "oov_byte_share": 0.608887316275434
+          },
+          "ceb": {
+            "docs": 1000,
+            "bytes": 1738631,
+            "tokens": 311850,
+            "words": 288536,
+            "compression": 5.575215648548982,
+            "fertility": 1.0808010092328166,
+            "oov_tokens": 79314,
+            "oov_token_share": 0.25433381433381436,
+            "oov_bytes": 697044,
+            "oov_byte_share": 0.40091543288944004
+          },
+          "ckb": {
+            "docs": 1000,
+            "bytes": 2293532,
+            "tokens": 444665,
+            "words": 192169,
+            "compression": 5.157887398378555,
+            "fertility": 2.3139268040110528,
+            "oov_tokens": 116193,
+            "oov_token_share": 0.26130457760336434,
+            "oov_bytes": 1141637,
+            "oov_byte_share": 0.49776371116688145
+          },
+          "cs": {
+            "docs": 1500,
+            "bytes": 3051166,
+            "tokens": 674854,
+            "words": 425907,
+            "compression": 4.5212238498993855,
+            "fertility": 1.5845102334547214,
+            "oov_tokens": 174127,
+            "oov_token_share": 0.2580217350715859,
+            "oov_bytes": 1375895,
+            "oov_byte_share": 0.4509407223336914
+          },
+          "cy": {
+            "docs": 1500,
+            "bytes": 2497202,
+            "tokens": 536659,
+            "words": 403233,
+            "compression": 4.65323790339862,
+            "fertility": 1.330890576912108,
+            "oov_tokens": 146838,
+            "oov_token_share": 0.27361508891120806,
+            "oov_bytes": 1148059,
+            "oov_byte_share": 0.45973813892508497
+          },
+          "da": {
+            "docs": 1500,
+            "bytes": 2800734,
+            "tokens": 647431,
+            "words": 439791,
+            "compression": 4.325918901010301,
+            "fertility": 1.4721333542523607,
+            "oov_tokens": 127385,
+            "oov_token_share": 0.19675455762853494,
+            "oov_bytes": 1034192,
+            "oov_byte_share": 0.3692574875014907
+          },
+          "de": {
+            "docs": 1500,
+            "bytes": 3924966,
+            "tokens": 820129,
+            "words": 550040,
+            "compression": 4.785791015803611,
+            "fertility": 1.491035197440186,
+            "oov_tokens": 211460,
+            "oov_token_share": 0.25783748654175137,
+            "oov_bytes": 1756685,
+            "oov_byte_share": 0.44756693433777517
+          },
+          "dv": {
+            "docs": 1000,
+            "bytes": 2451559,
+            "tokens": 1414550,
+            "words": 147536,
+            "compression": 1.7331016931179528,
+            "fertility": 9.587829411126776,
+            "oov_tokens": 8507,
+            "oov_token_share": 0.006013926690466933,
+            "oov_bytes": 54176,
+            "oov_byte_share": 0.02209859114139207
+          },
+          "el": {
+            "docs": 1500,
+            "bytes": 4087438,
+            "tokens": 569352,
+            "words": 380199,
+            "compression": 7.179105368910621,
+            "fertility": 1.4975105142307055,
+            "oov_tokens": 223477,
+            "oov_token_share": 0.39251113546628447,
+            "oov_bytes": 2507067,
+            "oov_byte_share": 0.6133590283204295
+          },
+          "en": {
+            "docs": 1000,
+            "bytes": 3255008,
+            "tokens": 693087,
+            "words": 520189,
+            "compression": 4.696391650687432,
+            "fertility": 1.3323753481907537,
+            "oov_tokens": 99711,
+            "oov_token_share": 0.1438650559020729,
+            "oov_bytes": 820783,
+            "oov_byte_share": 0.25216005613503867
+          },
+          "es": {
+            "docs": 1500,
+            "bytes": 3602627,
+            "tokens": 804900,
+            "words": 574247,
+            "compression": 4.475869052056156,
+            "fertility": 1.4016616543055513,
+            "oov_tokens": 144246,
+            "oov_token_share": 0.17920983973164367,
+            "oov_bytes": 1185331,
+            "oov_byte_share": 0.3290185189862842
+          },
+          "et": {
+            "docs": 1500,
+            "bytes": 3060525,
+            "tokens": 592040,
+            "words": 400979,
+            "compression": 5.169456455644889,
+            "fertility": 1.4764862997812853,
+            "oov_tokens": 211845,
+            "oov_token_share": 0.35782210661441793,
+            "oov_bytes": 1774720,
+            "oov_byte_share": 0.5798743679597455
+          },
+          "eu": {
+            "docs": 1500,
+            "bytes": 3009942,
+            "tokens": 615203,
+            "words": 407093,
+            "compression": 4.892599678480112,
+            "fertility": 1.5112099692207923,
+            "oov_tokens": 158887,
+            "oov_token_share": 0.2582675962243357,
+            "oov_bytes": 1314657,
+            "oov_byte_share": 0.43677153911935845
+          },
+          "fa": {
+            "docs": 1500,
+            "bytes": 4080109,
+            "tokens": 737425,
+            "words": 465430,
+            "compression": 5.532913855646337,
+            "fertility": 1.5843950755215608,
+            "oov_tokens": 172865,
+            "oov_token_share": 0.23441705936196902,
+            "oov_bytes": 1687956,
+            "oov_byte_share": 0.4137036535053353
+          },
+          "fi": {
+            "docs": 1500,
+            "bytes": 3408676,
+            "tokens": 623905,
+            "words": 405371,
+            "compression": 5.463453570655789,
+            "fertility": 1.539096284638023,
+            "oov_tokens": 224595,
+            "oov_token_share": 0.3599826896723059,
+            "oov_bytes": 2018571,
+            "oov_byte_share": 0.5921862330124659
+          },
+          "fr": {
+            "docs": 1500,
+            "bytes": 4162885,
+            "tokens": 994188,
+            "words": 646212,
+            "compression": 4.1872211292029275,
+            "fertility": 1.5384858219903066,
+            "oov_tokens": 172513,
+            "oov_token_share": 0.1735215069986763,
+            "oov_bytes": 1393929,
+            "oov_byte_share": 0.3348468670165042
+          },
+          "fy": {
+            "docs": 1500,
+            "bytes": 2664299,
+            "tokens": 591435,
+            "words": 416042,
+            "compression": 4.504804416377117,
+            "fertility": 1.4215752255781868,
+            "oov_tokens": 148900,
+            "oov_token_share": 0.2517605484964535,
+            "oov_bytes": 1161247,
+            "oov_byte_share": 0.4358546094113311
+          },
+          "ga": {
+            "docs": 1500,
+            "bytes": 2624692,
+            "tokens": 663847,
+            "words": 405462,
+            "compression": 3.9537604297375752,
+            "fertility": 1.6372607050722385,
+            "oov_tokens": 117562,
+            "oov_token_share": 0.1770920106590826,
+            "oov_bytes": 894534,
+            "oov_byte_share": 0.3408148460847978
+          },
+          "gd": {
+            "docs": 1500,
+            "bytes": 1852230,
+            "tokens": 408292,
+            "words": 294320,
+            "compression": 4.536532677593487,
+            "fertility": 1.3872383799945638,
+            "oov_tokens": 99320,
+            "oov_token_share": 0.24325727665494304,
+            "oov_bytes": 810419,
+            "oov_byte_share": 0.4375369149619648
+          },
+          "gl": {
+            "docs": 1500,
+            "bytes": 2846092,
+            "tokens": 653405,
+            "words": 450526,
+            "compression": 4.355785462308981,
+            "fertility": 1.4503158530251306,
+            "oov_tokens": 116292,
+            "oov_token_share": 0.1779784360389039,
+            "oov_bytes": 934736,
+            "oov_byte_share": 0.32842789340611617
+          },
+          "gom": {
+            "docs": 1000,
+            "bytes": 3538661,
+            "tokens": 371938,
+            "words": 197292,
+            "compression": 9.514115255768434,
+            "fertility": 1.8852158222330353,
+            "oov_tokens": 142353,
+            "oov_token_share": 0.3827331436959923,
+            "oov_bytes": 1982173,
+            "oov_byte_share": 0.5601477508017864
+          },
+          "gu": {
+            "docs": 1500,
+            "bytes": 3847075,
+            "tokens": 363641,
+            "words": 270182,
+            "compression": 10.579321363652614,
+            "fertility": 1.3459112746222917,
+            "oov_tokens": 169781,
+            "oov_token_share": 0.4668917971295866,
+            "oov_bytes": 2410850,
+            "oov_byte_share": 0.6266709123165002
+          },
+          "he": {
+            "docs": 1500,
+            "bytes": 3891400,
+            "tokens": 580971,
+            "words": 400826,
+            "compression": 6.698096806897419,
+            "fertility": 1.4494344179269807,
+            "oov_tokens": 237723,
+            "oov_token_share": 0.40918221391429177,
+            "oov_bytes": 2470847,
+            "oov_byte_share": 0.6349506604306934
+          },
+          "hi": {
+            "docs": 1500,
+            "bytes": 4787878,
+            "tokens": 554873,
+            "words": 416135,
+            "compression": 8.628781721222694,
+            "fertility": 1.3333966140795654,
+            "oov_tokens": 154418,
+            "oov_token_share": 0.2782943123922051,
+            "oov_bytes": 1995017,
+            "oov_byte_share": 0.41668083439051706
+          },
+          "hr": {
+            "docs": 1500,
+            "bytes": 2926438,
+            "tokens": 551903,
+            "words": 442477,
+            "compression": 5.302449887027249,
+            "fertility": 1.2473032496604344,
+            "oov_tokens": 174615,
+            "oov_token_share": 0.31638711875093994,
+            "oov_bytes": 1498457,
+            "oov_byte_share": 0.5120412597157363
+          },
+          "ht": {
+            "docs": 1000,
+            "bytes": 1244778,
+            "tokens": 289798,
+            "words": 227429,
+            "compression": 4.295329850447553,
+            "fertility": 1.2742350359892538,
+            "oov_tokens": 54120,
+            "oov_token_share": 0.18675077122685457,
+            "oov_bytes": 394298,
+            "oov_byte_share": 0.31676170369334933
+          },
+          "hu": {
+            "docs": 1500,
+            "bytes": 3473168,
+            "tokens": 850176,
+            "words": 445868,
+            "compression": 4.085234116230051,
+            "fertility": 1.9067885562543174,
+            "oov_tokens": 198702,
+            "oov_token_share": 0.2337186653116531,
+            "oov_bytes": 1493783,
+            "oov_byte_share": 0.43009235372432314
+          },
+          "hy": {
+            "docs": 1442,
+            "bytes": 3625043,
+            "tokens": 591457,
+            "words": 287744,
+            "compression": 6.129005151684738,
+            "fertility": 2.055497247553381,
+            "oov_tokens": 200093,
+            "oov_token_share": 0.33830523605266316,
+            "oov_bytes": 2100430,
+            "oov_byte_share": 0.5794220923724215
+          },
+          "id": {
+            "docs": 1500,
+            "bytes": 3213814,
+            "tokens": 586609,
+            "words": 458435,
+            "compression": 5.478630569936704,
+            "fertility": 1.2795903454142898,
+            "oov_tokens": 128546,
+            "oov_token_share": 0.2191340398800564,
+            "oov_bytes": 1080127,
+            "oov_byte_share": 0.33608883401466294
+          },
+          "ilo": {
+            "docs": 1000,
+            "bytes": 1471507,
+            "tokens": 271551,
+            "words": 230703,
+            "compression": 5.41889737102791,
+            "fertility": 1.1770588158801576,
+            "oov_tokens": 73317,
+            "oov_token_share": 0.26999348188738026,
+            "oov_bytes": 647667,
+            "oov_byte_share": 0.4401385790213706
+          },
+          "is": {
+            "docs": 1500,
+            "bytes": 2680330,
+            "tokens": 752560,
+            "words": 389574,
+            "compression": 3.561616349526948,
+            "fertility": 1.9317510922186798,
+            "oov_tokens": 134866,
+            "oov_token_share": 0.1792096311257574,
+            "oov_bytes": 987764,
+            "oov_byte_share": 0.36852327884999236
+          },
+          "it": {
+            "docs": 1500,
+            "bytes": 3127322,
+            "tokens": 644872,
+            "words": 485256,
+            "compression": 4.849523626394075,
+            "fertility": 1.3289315330464744,
+            "oov_tokens": 148082,
+            "oov_token_share": 0.22963006612164893,
+            "oov_bytes": 1269698,
+            "oov_byte_share": 0.4060016845083429
+          },
+          "ja": {
+            "docs": 1500,
+            "bytes": 3578973,
+            "tokens": 1555088,
+            "words": 105977,
+            "compression": 2.301460110296009,
+            "fertility": 14.673825452692565,
+            "oov_tokens": 226620,
+            "oov_token_share": 0.14572808741370263,
+            "oov_bytes": 1586654,
+            "oov_byte_share": 0.4433266191167131
+          },
+          "jv": {
+            "docs": 1000,
+            "bytes": 1676406,
+            "tokens": 324019,
+            "words": 232072,
+            "compression": 5.1737891913745795,
+            "fertility": 1.3962003171429556,
+            "oov_tokens": 100793,
+            "oov_token_share": 0.3110712643394369,
+            "oov_bytes": 796355,
+            "oov_byte_share": 0.47503707335812445
+          },
+          "ka": {
+            "docs": 1500,
+            "bytes": 3982969,
+            "tokens": 533147,
+            "words": 233789,
+            "compression": 7.470676942756875,
+            "fertility": 2.2804622971996116,
+            "oov_tokens": 175907,
+            "oov_token_share": 0.32994089810127414,
+            "oov_bytes": 2276899,
+            "oov_byte_share": 0.5716587299574765
+          },
+          "kk": {
+            "docs": 1500,
+            "bytes": 3719431,
+            "tokens": 654604,
+            "words": 288200,
+            "compression": 5.681955808397138,
+            "fertility": 2.271353226925746,
+            "oov_tokens": 190656,
+            "oov_token_share": 0.2912539489523437,
+            "oov_bytes": 2044182,
+            "oov_byte_share": 0.5495953547733511
+          },
+          "km": {
+            "docs": 1500,
+            "bytes": 4006682,
+            "tokens": 531727,
+            "words": 141841,
+            "compression": 7.535223902491316,
+            "fertility": 3.74875388639392,
+            "oov_tokens": 181908,
+            "oov_token_share": 0.34210788618971766,
+            "oov_bytes": 2838649,
+            "oov_byte_share": 0.7084787362710592
+          },
+          "kn": {
+            "docs": 1500,
+            "bytes": 4261519,
+            "tokens": 442182,
+            "words": 228107,
+            "compression": 9.637477328339914,
+            "fertility": 1.9384850092281254,
+            "oov_tokens": 190835,
+            "oov_token_share": 0.43157568602973434,
+            "oov_bytes": 2694806,
+            "oov_byte_share": 0.6323580864006473
+          },
+          "ko": {
+            "docs": 1500,
+            "bytes": 3267139,
+            "tokens": 548488,
+            "words": 352416,
+            "compression": 5.956628039264305,
+            "fertility": 1.5563652047580132,
+            "oov_tokens": 253518,
+            "oov_token_share": 0.46221248231501877,
+            "oov_bytes": 2248881,
+            "oov_byte_share": 0.6883334317884853
+          },
+          "ky": {
+            "docs": 1500,
+            "bytes": 2974379,
+            "tokens": 485385,
+            "words": 222904,
+            "compression": 6.127875809924081,
+            "fertility": 2.1775517711660624,
+            "oov_tokens": 152339,
+            "oov_token_share": 0.313851890767123,
+            "oov_bytes": 1662675,
+            "oov_byte_share": 0.5589990381185451
+          },
+          "li": {
+            "docs": 1500,
+            "bytes": 2460770,
+            "tokens": 524960,
+            "words": 378672,
+            "compression": 4.687538098140811,
+            "fertility": 1.386318502556302,
+            "oov_tokens": 150066,
+            "oov_token_share": 0.28586177994513867,
+            "oov_bytes": 1181013,
+            "oov_byte_share": 0.4799363613828192
+          },
+          "lo": {
+            "docs": 1000,
+            "bytes": 2495367,
+            "tokens": 234214,
+            "words": 70977,
+            "compression": 10.654217937441826,
+            "fertility": 3.2998577003818137,
+            "oov_tokens": 113351,
+            "oov_token_share": 0.48396338391385657,
+            "oov_bytes": 1919324,
+            "oov_byte_share": 0.7691549980423721
+          },
+          "lt": {
+            "docs": 1500,
+            "bytes": 3707070,
+            "tokens": 666724,
+            "words": 479810,
+            "compression": 5.560126829092698,
+            "fertility": 1.3895583668535463,
+            "oov_tokens": 237850,
+            "oov_token_share": 0.356744319988481,
+            "oov_bytes": 2088899,
+            "oov_byte_share": 0.5634905734178205
+          },
+          "lv": {
+            "docs": 1500,
+            "bytes": 3787364,
+            "tokens": 673801,
+            "words": 496242,
+            "compression": 5.620894002828728,
+            "fertility": 1.3578072795128184,
+            "oov_tokens": 228764,
+            "oov_token_share": 0.3395127047896931,
+            "oov_bytes": 2028648,
+            "oov_byte_share": 0.5356358670568765
+          },
+          "mai": {
+            "docs": 1000,
+            "bytes": 1942159,
+            "tokens": 199129,
+            "words": 137164,
+            "compression": 9.753270492997002,
+            "fertility": 1.4517584789011695,
+            "oov_tokens": 72501,
+            "oov_token_share": 0.3640906146266993,
+            "oov_bytes": 979098,
+            "oov_byte_share": 0.5041286527004226
+          },
+          "mg": {
+            "docs": 1500,
+            "bytes": 3453853,
+            "tokens": 683786,
+            "words": 498330,
+            "compression": 5.051072996522303,
+            "fertility": 1.3721549976922922,
+            "oov_tokens": 163029,
+            "oov_token_share": 0.23842108495932937,
+            "oov_bytes": 1369586,
+            "oov_byte_share": 0.396538590380077
+          },
+          "min": {
+            "docs": 1000,
+            "bytes": 1635749,
+            "tokens": 298849,
+            "words": 247219,
+            "compression": 5.473496648809265,
+            "fertility": 1.2088431714390884,
+            "oov_tokens": 93731,
+            "oov_token_share": 0.3136399987953783,
+            "oov_bytes": 735350,
+            "oov_byte_share": 0.4495494113094368
+          },
+          "mk": {
+            "docs": 1500,
+            "bytes": 3738738,
+            "tokens": 567233,
+            "words": 351809,
+            "compression": 6.591185632711778,
+            "fertility": 1.6123322598341714,
+            "oov_tokens": 161961,
+            "oov_token_share": 0.285528169200311,
+            "oov_bytes": 1896381,
+            "oov_byte_share": 0.5072248978131123
+          },
+          "ml": {
+            "docs": 1500,
+            "bytes": 5296029,
+            "tokens": 444622,
+            "words": 260726,
+            "compression": 11.911306682980149,
+            "fertility": 1.7053228293304081,
+            "oov_tokens": 204005,
+            "oov_token_share": 0.45882794823468026,
+            "oov_bytes": 3726431,
+            "oov_byte_share": 0.7036273781733446
+          },
+          "mn": {
+            "docs": 1269,
+            "bytes": 3310633,
+            "tokens": 487610,
+            "words": 274056,
+            "compression": 6.789510059268678,
+            "fertility": 1.7792349008961672,
+            "oov_tokens": 164844,
+            "oov_token_share": 0.3380652570701995,
+            "oov_bytes": 1823573,
+            "oov_byte_share": 0.550823060121735
+          },
+          "mr": {
+            "docs": 1500,
+            "bytes": 3837268,
+            "tokens": 420836,
+            "words": 242860,
+            "compression": 9.118202815348496,
+            "fertility": 1.7328337313678663,
+            "oov_tokens": 157525,
+            "oov_token_share": 0.37431445978956174,
+            "oov_bytes": 2165325,
+            "oov_byte_share": 0.5642881862825323
+          },
+          "ms": {
+            "docs": 1500,
+            "bytes": 2741804,
+            "tokens": 500733,
+            "words": 399224,
+            "compression": 5.475580798549327,
+            "fertility": 1.2542657756046731,
+            "oov_tokens": 115863,
+            "oov_token_share": 0.23138678697030154,
+            "oov_bytes": 964446,
+            "oov_byte_share": 0.3517559971464043
+          },
+          "mt": {
+            "docs": 1500,
+            "bytes": 3724939,
+            "tokens": 686104,
+            "words": 495581,
+            "compression": 5.429117160080687,
+            "fertility": 1.384443713540269,
+            "oov_tokens": 211962,
+            "oov_token_share": 0.30893567155999674,
+            "oov_bytes": 1812215,
+            "oov_byte_share": 0.4865086381280338
+          },
+          "my": {
+            "docs": 1500,
+            "bytes": 4286880,
+            "tokens": 453487,
+            "words": 163580,
+            "compression": 9.453148601834231,
+            "fertility": 2.7722643354933365,
+            "oov_tokens": 173820,
+            "oov_token_share": 0.38329654433313415,
+            "oov_bytes": 3141818,
+            "oov_byte_share": 0.7328915201731796
+          },
+          "ne": {
+            "docs": 1500,
+            "bytes": 3700707,
+            "tokens": 419992,
+            "words": 235999,
+            "compression": 8.81137497857102,
+            "fertility": 1.779634659468896,
+            "oov_tokens": 152437,
+            "oov_token_share": 0.3629521514695518,
+            "oov_bytes": 2057951,
+            "oov_byte_share": 0.5560967134117886
+          },
+          "nl": {
+            "docs": 1500,
+            "bytes": 3229545,
+            "tokens": 662568,
+            "words": 507924,
+            "compression": 4.8742846017314445,
+            "fertility": 1.3044628723982328,
+            "oov_tokens": 150117,
+            "oov_token_share": 0.22656844278624985,
+            "oov_bytes": 1274448,
+            "oov_byte_share": 0.3946215333738963
+          },
+          "no": {
+            "docs": 1500,
+            "bytes": 2897943,
+            "tokens": 671343,
+            "words": 462099,
+            "compression": 4.316635460561889,
+            "fertility": 1.4528120597534295,
+            "oov_tokens": 139001,
+            "oov_token_share": 0.20704915371129215,
+            "oov_bytes": 1144719,
+            "oov_byte_share": 0.39501087495509746
+          },
+          "or": {
+            "docs": 1500,
+            "bytes": 3020925,
+            "tokens": 415633,
+            "words": 194097,
+            "compression": 7.268251077272498,
+            "fertility": 2.141367460599597,
+            "oov_tokens": 130458,
+            "oov_token_share": 0.3138778682154689,
+            "oov_bytes": 1451171,
+            "oov_byte_share": 0.48037306454148976
+          },
+          "pa": {
+            "docs": 1500,
+            "bytes": 3584900,
+            "tokens": 554975,
+            "words": 298660,
+            "compression": 6.459570250912203,
+            "fertility": 1.8582167012656532,
+            "oov_tokens": 129091,
+            "oov_token_share": 0.23260687418352177,
+            "oov_bytes": 1388089,
+            "oov_byte_share": 0.38720438505955534
+          },
+          "pl": {
+            "docs": 1500,
+            "bytes": 2989730,
+            "tokens": 533157,
+            "words": 411280,
+            "compression": 5.607597762010065,
+            "fertility": 1.2963358296051353,
+            "oov_tokens": 200140,
+            "oov_token_share": 0.37538661219865815,
+            "oov_bytes": 1757860,
+            "oov_byte_share": 0.5879661374104016
+          },
+          "pt": {
+            "docs": 1500,
+            "bytes": 3539112,
+            "tokens": 841974,
+            "words": 559374,
+            "compression": 4.20335069728994,
+            "fertility": 1.5052076070750517,
+            "oov_tokens": 142326,
+            "oov_token_share": 0.16903847387211482,
+            "oov_bytes": 1139830,
+            "oov_byte_share": 0.32206666531039424
+          },
+          "qu": {
+            "docs": 1000,
+            "bytes": 1299361,
+            "tokens": 223882,
+            "words": 157817,
+            "compression": 5.803776096336463,
+            "fertility": 1.4186177661468664,
+            "oov_tokens": 89736,
+            "oov_token_share": 0.4008182882053939,
+            "oov_bytes": 791945,
+            "oov_byte_share": 0.6094880483560766
+          },
+          "rm": {
+            "docs": 1000,
+            "bytes": 1104722,
+            "tokens": 239626,
+            "words": 176292,
+            "compression": 4.610192550057173,
+            "fertility": 1.35925623397545,
+            "oov_tokens": 54651,
+            "oov_token_share": 0.2280679058199027,
+            "oov_bytes": 444088,
+            "oov_byte_share": 0.4019907270788488
+          },
+          "ro": {
+            "docs": 1500,
+            "bytes": 3037493,
+            "tokens": 643544,
+            "words": 467958,
+            "compression": 4.719946110910831,
+            "fertility": 1.3752174340432262,
+            "oov_tokens": 167379,
+            "oov_token_share": 0.2600894422137414,
+            "oov_bytes": 1362538,
+            "oov_byte_share": 0.44857321481893125
+          },
+          "ru": {
+            "docs": 1500,
+            "bytes": 4522151,
+            "tokens": 729684,
+            "words": 388855,
+            "compression": 6.197410111774412,
+            "fertility": 1.8764938087461907,
+            "oov_tokens": 221549,
+            "oov_token_share": 0.30362321223981886,
+            "oov_bytes": 2548713,
+            "oov_byte_share": 0.5636063457412192
+          },
+          "scn": {
+            "docs": 1000,
+            "bytes": 1095406,
+            "tokens": 247024,
+            "words": 169941,
+            "compression": 4.434411231297364,
+            "fertility": 1.4535868330773623,
+            "oov_tokens": 64587,
+            "oov_token_share": 0.2614604248979856,
+            "oov_bytes": 508666,
+            "oov_byte_share": 0.46436298504846607
+          },
+          "sd": {
+            "docs": 1000,
+            "bytes": 2638388,
+            "tokens": 469631,
+            "words": 312591,
+            "compression": 5.618002218763242,
+            "fertility": 1.5023817064470826,
+            "oov_tokens": 117115,
+            "oov_token_share": 0.24937663825428902,
+            "oov_bytes": 1086600,
+            "oov_byte_share": 0.41184238254570593
+          },
+          "si": {
+            "docs": 1500,
+            "bytes": 4046016,
+            "tokens": 458213,
+            "words": 279076,
+            "compression": 8.82998954634635,
+            "fertility": 1.6418932477174677,
+            "oov_tokens": 195193,
+            "oov_token_share": 0.4259874774395314,
+            "oov_bytes": 2522322,
+            "oov_byte_share": 0.6234088051060599
+          },
+          "sk": {
+            "docs": 1500,
+            "bytes": 2766681,
+            "tokens": 599880,
+            "words": 387188,
+            "compression": 4.612057411482296,
+            "fertility": 1.5493248757709432,
+            "oov_tokens": 155028,
+            "oov_token_share": 0.25843168633726743,
+            "oov_bytes": 1248224,
+            "oov_byte_share": 0.4511629638545246
+          },
+          "sl": {
+            "docs": 1500,
+            "bytes": 2819438,
+            "tokens": 539935,
+            "words": 429640,
+            "compression": 5.22181003268912,
+            "fertility": 1.2567149241225213,
+            "oov_tokens": 173394,
+            "oov_token_share": 0.3211386555789123,
+            "oov_bytes": 1477406,
+            "oov_byte_share": 0.5240072666964125
+          },
+          "so": {
+            "docs": 1000,
+            "bytes": 1832497,
+            "tokens": 331803,
+            "words": 271701,
+            "compression": 5.522846387766235,
+            "fertility": 1.2212063996820033,
+            "oov_tokens": 102909,
+            "oov_token_share": 0.3101509027947306,
+            "oov_bytes": 867666,
+            "oov_byte_share": 0.4734883604175068
+          },
+          "sr": {
+            "docs": 1500,
+            "bytes": 3717384,
+            "tokens": 550386,
+            "words": 362952,
+            "compression": 6.754139821870469,
+            "fertility": 1.5164153937710771,
+            "oov_tokens": 193452,
+            "oov_token_share": 0.35148423106692395,
+            "oov_bytes": 2207686,
+            "oov_byte_share": 0.593881611369716
+          },
+          "su": {
+            "docs": 1000,
+            "bytes": 2336118,
+            "tokens": 478225,
+            "words": 338537,
+            "compression": 4.88497673689163,
+            "fertility": 1.4126225493816038,
+            "oov_tokens": 115526,
+            "oov_token_share": 0.24157248157248157,
+            "oov_bytes": 918661,
+            "oov_byte_share": 0.3932425502478899
+          },
+          "sv": {
+            "docs": 1500,
+            "bytes": 3184525,
+            "tokens": 773856,
+            "words": 482264,
+            "compression": 4.115138992267295,
+            "fertility": 1.6046314881475707,
+            "oov_tokens": 144007,
+            "oov_token_share": 0.18609017698383162,
+            "oov_bytes": 1137053,
+            "oov_byte_share": 0.35705576184831334
+          },
+          "sw": {
+            "docs": 1000,
+            "bytes": 2008031,
+            "tokens": 349806,
+            "words": 308549,
+            "compression": 5.7404132576342315,
+            "fertility": 1.1337129596919777,
+            "oov_tokens": 105564,
+            "oov_token_share": 0.3017787001938217,
+            "oov_bytes": 900307,
+            "oov_byte_share": 0.4483531379744635
+          },
+          "ta": {
+            "docs": 1500,
+            "bytes": 5436569,
+            "tokens": 464041,
+            "words": 288109,
+            "compression": 11.715708310257067,
+            "fertility": 1.6106438882506273,
+            "oov_tokens": 191780,
+            "oov_token_share": 0.4132824470251551,
+            "oov_bytes": 3553551,
+            "oov_byte_share": 0.6536385356278932
+          },
+          "te": {
+            "docs": 1500,
+            "bytes": 4469135,
+            "tokens": 398513,
+            "words": 252933,
+            "compression": 11.214527506003568,
+            "fertility": 1.5755674427615218,
+            "oov_tokens": 196284,
+            "oov_token_share": 0.4925410212464838,
+            "oov_bytes": 2997914,
+            "oov_byte_share": 0.6708040817742136
+          },
+          "tg": {
+            "docs": 1500,
+            "bytes": 3586586,
+            "tokens": 558801,
+            "words": 358812,
+            "compression": 6.418360024409405,
+            "fertility": 1.557364302197251,
+            "oov_tokens": 169752,
+            "oov_token_share": 0.30377898393166797,
+            "oov_bytes": 1873768,
+            "oov_byte_share": 0.5224377722993399
+          },
+          "th": {
+            "docs": 1500,
+            "bytes": 4063125,
+            "tokens": 401899,
+            "words": 132214,
+            "compression": 10.109816147838139,
+            "fertility": 3.0397612960805964,
+            "oov_tokens": 191378,
+            "oov_token_share": 0.47618431496470504,
+            "oov_bytes": 2947159,
+            "oov_byte_share": 0.7253429318566375
+          },
+          "tl": {
+            "docs": 1000,
+            "bytes": 2002056,
+            "tokens": 377195,
+            "words": 322162,
+            "compression": 5.307747981813121,
+            "fertility": 1.1708239953812056,
+            "oov_tokens": 98047,
+            "oov_token_share": 0.2599371677779398,
+            "oov_bytes": 854695,
+            "oov_byte_share": 0.426908637920218
+          },
+          "tr": {
+            "docs": 1500,
+            "bytes": 3202669,
+            "tokens": 637904,
+            "words": 411014,
+            "compression": 5.0206128194838096,
+            "fertility": 1.552024991849426,
+            "oov_tokens": 185226,
+            "oov_token_share": 0.2903665755348767,
+            "oov_bytes": 1572452,
+            "oov_byte_share": 0.49098174054202914
+          },
+          "tt": {
+            "docs": 1500,
+            "bytes": 4182716,
+            "tokens": 699635,
+            "words": 388713,
+            "compression": 5.978425893501612,
+            "fertility": 1.7998754865414843,
+            "oov_tokens": 200403,
+            "oov_token_share": 0.28643935766506823,
+            "oov_bytes": 2116384,
+            "oov_byte_share": 0.5059831936951971
+          },
+          "ug": {
+            "docs": 1500,
+            "bytes": 4522081,
+            "tokens": 921696,
+            "words": 393731,
+            "compression": 4.906260849564282,
+            "fertility": 2.340928197170149,
+            "oov_tokens": 229804,
+            "oov_token_share": 0.2493273270145471,
+            "oov_bytes": 2263839,
+            "oov_byte_share": 0.5006188522496612
+          },
+          "uk": {
+            "docs": 1500,
+            "bytes": 4116742,
+            "tokens": 625293,
+            "words": 347019,
+            "compression": 6.583700761083204,
+            "fertility": 1.8018984551278172,
+            "oov_tokens": 226198,
+            "oov_token_share": 0.3617472129065894,
+            "oov_bytes": 2601731,
+            "oov_byte_share": 0.6319878680762603
+          },
+          "ur": {
+            "docs": 1500,
+            "bytes": 4730396,
+            "tokens": 889295,
+            "words": 633866,
+            "compression": 5.319265260684025,
+            "fertility": 1.4029700283656168,
+            "oov_tokens": 162492,
+            "oov_token_share": 0.182720019790958,
+            "oov_bytes": 1479042,
+            "oov_byte_share": 0.31266769209174033
+          },
+          "uz": {
+            "docs": 1500,
+            "bytes": 4178287,
+            "tokens": 728494,
+            "words": 481159,
+            "compression": 5.735513264350839,
+            "fertility": 1.5140400574446284,
+            "oov_tokens": 264952,
+            "oov_token_share": 0.36369825969740316,
+            "oov_bytes": 2449121,
+            "oov_byte_share": 0.5861543259235185
+          },
+          "vi": {
+            "docs": 1500,
+            "bytes": 3631932,
+            "tokens": 853140,
+            "words": 611680,
+            "compression": 4.257134819607567,
+            "fertility": 1.3947488883076118,
+            "oov_tokens": 90867,
+            "oov_token_share": 0.1065088965468739,
+            "oov_bytes": 678538,
+            "oov_byte_share": 0.18682563440064406
+          },
+          "war": {
+            "docs": 1000,
+            "bytes": 1308079,
+            "tokens": 250343,
+            "words": 212029,
+            "compression": 5.225147098181295,
+            "fertility": 1.1807016964660495,
+            "oov_tokens": 54473,
+            "oov_token_share": 0.21759346177045094,
+            "oov_bytes": 461345,
+            "oov_byte_share": 0.35268894309900245
+          },
+          "wuu": {
+            "docs": 1000,
+            "bytes": 908017,
+            "tokens": 443928,
+            "words": 14181,
+            "compression": 2.0454150222558614,
+            "fertility": 31.30442140892744,
+            "oov_tokens": 71136,
+            "oov_token_share": 0.16024220143807102,
+            "oov_bytes": 424525,
+            "oov_byte_share": 0.4675297929444052
+          },
+          "yi": {
+            "docs": 1500,
+            "bytes": 2720153,
+            "tokens": 431502,
+            "words": 265608,
+            "compression": 6.303917478945636,
+            "fertility": 1.6245820909008766,
+            "oov_tokens": 129216,
+            "oov_token_share": 0.2994563176995703,
+            "oov_bytes": 1332446,
+            "oov_byte_share": 0.4898422993118402
+          },
+          "yo": {
+            "docs": 1500,
+            "bytes": 2551895,
+            "tokens": 607211,
+            "words": 394891,
+            "compression": 4.202649490868907,
+            "fertility": 1.5376673563084498,
+            "oov_tokens": 126417,
+            "oov_token_share": 0.20819286870626522,
+            "oov_bytes": 985999,
+            "oov_byte_share": 0.38637914177503385
+          },
+          "zh": {
+            "docs": 1500,
+            "bytes": 4074622,
+            "tokens": 1926814,
+            "words": 162465,
+            "compression": 2.114693997448638,
+            "fertility": 11.859871356907641,
+            "oov_tokens": 269585,
+            "oov_token_share": 0.13991231120388373,
+            "oov_bytes": 1603832,
+            "oov_byte_share": 0.3936149169174466
+          }
+        },
+        "macro": {
+          "mean_compression": 5.901255145740218,
+          "mean_fertility": 2.3123885506931026,
+          "mean_oov_token_share": 0.2878145942003236,
+          "mean_oov_byte_share": 0.4839794659335811
+        },
+        "languages_without_tokenizer": [],
+        "oov_vocab_size": 128000
+      }
+    }
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-11-03T17:50:03+00:00",
+    "git": {
+      "commit": "080b233090e9207043604947cbc64d624b65925c",
+      "branch": "main",
+      "dirty": false,
+      "untracked": 128
+    },
+    "spec": {
+      "name": "mix_mid",
+      "version": 1,
+      "hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+      "role": "tokenizer_eval",
+      "parts": [
+        {
+          "role": "tokenizer_eval",
+          "part": "bouquet_test",
+          "corpus": "bouquet",
+          "hf_split": "test",
+          "range": [
+            null,
+            null
+          ]
+        },
+        {
+          "role": "tokenizer_eval",
+          "part": "flores_devtest",
+          "corpus": "flores_plus",
+          "hf_split": "devtest",
+          "range": [
+            null,
+            null
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "web",
+          "corpus": "fineweb2",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "wikipedia",
+          "corpus": "wikipedia",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "opus100_docs",
+          "corpus": "opus100_docs",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "english_edu",
+          "corpus": "fineweb_edu_en",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    "checkpoint": {
+      "path": "checkpoints/exp/aligned_v3/seg/m0_a0.5_s0.pt",
+      "sha256": "36bbd0cf7c8447fba1eded0af951a29156efb2f3489c8d9e47404c37399b4bd1",
+      "size_bytes": 1030965
+    },
+    "vocab_json": {
+      "path": "vocab_out/exp/aligned_v3/final/m0_a0.5_128k.json",
+      "sha256": "203480962d2413995f86cb3bfc712c5adc0353b5bd92be88834ce6fde7a01415",
+      "size_bytes": 3207656,
+      "num_entries": 128000
+    },
+    "lineage": null,
+    "wandb": {
+      "run_id": "kwsm0f0y",
+      "url": "https://wandb.ai/konradbrg-uni/fanta/runs/kwsm0f0y",
+      "project": "fanta"
+    },
+    "slurm": {
+      "job_id": "8265467",
+      "job_name": "oov_eval_m0_a0.5",
+      "partition": "gpu_a100_il",
+      "nodelist": "uc2n904",
+      "num_nodes": "1",
+      "cpus_per_task": "16",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval": {
+      "data_source": "spec",
+      "reportable": true,
+      "key_space": "canonical",
+      "anchor_lang": "en",
+      "parts": [
+        "mix_heldout"
+      ],
+      "groups_per_part": {},
+      "docs_per_language": {
+        "af": 1500,
+        "als": 1000,
+        "am": 1500,
+        "ar": 1500,
+        "as": 1500,
+        "az": 1500,
+        "azb": 1000,
+        "ba": 1000,
+        "be": 1500,
+        "bg": 1500,
+        "bn": 1500,
+        "bo": 1000,
+        "br": 1500,
+        "bs": 1500,
+        "ca": 1500,
+        "ce": 1000,
+        "ceb": 1000,
+        "ckb": 1000,
+        "cs": 1500,
+        "cy": 1500,
+        "da": 1500,
+        "de": 1500,
+        "dv": 1000,
+        "el": 1500,
+        "es": 1500,
+        "et": 1500,
+        "eu": 1500,
+        "fa": 1500,
+        "fi": 1500,
+        "fr": 1500,
+        "fy": 1500,
+        "ga": 1500,
+        "gd": 1500,
+        "gl": 1500,
+        "gom": 1000,
+        "gu": 1500,
+        "he": 1500,
+        "hi": 1500,
+        "hr": 1500,
+        "ht": 1000,
+        "hu": 1500,
+        "hy": 1442,
+        "id": 1500,
+        "ilo": 1000,
+        "is": 1500,
+        "it": 1500,
+        "ja": 1500,
+        "jv": 1000,
+        "ka": 1500,
+        "kk": 1500,
+        "km": 1500,
+        "kn": 1500,
+        "ko": 1500,
+        "ky": 1500,
+        "li": 1500,
+        "lo": 1000,
+        "lt": 1500,
+        "lv": 1500,
+        "mai": 1000,
+        "mg": 1500,
+        "min": 1000,
+        "mk": 1500,
+        "ml": 1500,
+        "mn": 1269,
+        "mr": 1500,
+        "ms": 1500,
+        "mt": 1500,
+        "my": 1500,
+        "ne": 1500,
+        "nl": 1500,
+        "no": 1500,
+        "or": 1500,
+        "pa": 1500,
+        "pl": 1500,
+        "pt": 1500,
+        "qu": 1000,
+        "rm": 1000,
+        "ro": 1500,
+        "ru": 1500,
+        "scn": 1000,
+        "sd": 1000,
+        "si": 1500,
+        "sk": 1500,
+        "sl": 1500,
+        "so": 1000,
+        "sr": 1500,
+        "su": 1000,
+        "sv": 1500,
+        "sw": 1000,
+        "ta": 1500,
+        "te": 1500,
+        "tg": 1500,
+        "th": 1500,
+        "tl": 1000,
+        "tr": 1500,
+        "tt": 1500,
+        "ug": 1500,
+        "uk": 1500,
+        "ur": 1500,
+        "uz": 1500,
+        "vi": 1500,
+        "war": 1000,
+        "wuu": 1000,
+        "yi": 1500,
+        "yo": 1500,
+        "zh": 1500,
+        "en": 1000
+      },
+      "unmapped_keys": {
+        "web": {
+          "excluded": {},
+          "status_counts": {
+            "exact": 106
+          },
+          "merged": {},
+          "collisions": 0
+        },
+        "wikipedia": {
+          "excluded": {},
+          "status_counts": {
+            "exact": 107
+          },
+          "merged": {},
+          "collisions": 0
+        },
+        "opus100_docs": {
+          "excluded": {},
+          "status_counts": {
+            "exact": 81
+          },
+          "merged": {},
+          "collisions": 0
+        },
+        "english_edu": {
+          "excluded": {},
+          "status_counts": {
+            "exact": 1
+          },
+          "merged": {},
+          "collisions": 0
+        }
+      },
+      "load_report": {
+        "role": "tokenizer_eval",
+        "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+        "items": {
+          "web": 53000,
+          "wikipedia": 53500,
+          "opus100_docs": 40211,
+          "english_edu": 500
+        },
+        "languages": {
+          "web": {
+            "af": 500,
+            "als": 500,
+            "am": 500,
+            "ar": 500,
+            "as": 500,
+            "az": 500,
+            "azb": 500,
+            "ba": 500,
+            "be": 500,
+            "bg": 500,
+            "bn": 500,
+            "bo": 500,
+            "br": 500,
+            "bs": 500,
+            "ca": 500,
+            "ce": 500,
+            "ceb": 500,
+            "ckb": 500,
+            "cs": 500,
+            "cy": 500,
+            "da": 500,
+            "de": 500,
+            "dv": 500,
+            "el": 500,
+            "es": 500,
+            "et": 500,
+            "eu": 500,
+            "fa": 500,
+            "fi": 500,
+            "fr": 500,
+            "fy": 500,
+            "ga": 500,
+            "gd": 500,
+            "gl": 500,
+            "gom": 500,
+            "gu": 500,
+            "he": 500,
+            "hi": 500,
+            "hr": 500,
+            "ht": 500,
+            "hu": 500,
+            "hy": 500,
+            "id": 500,
+            "ilo": 500,
+            "is": 500,
+            "it": 500,
+            "ja": 500,
+            "jv": 500,
+            "ka": 500,
+            "kk": 500,
+            "km": 500,
+            "kn": 500,
+            "ko": 500,
+            "ky": 500,
+            "li": 500,
+            "lo": 500,
+            "lt": 500,
+            "lv": 500,
+            "mai": 500,
+            "mg": 500,
+            "min": 500,
+            "mk": 500,
+            "ml": 500,
+            "mn": 500,
+            "mr": 500,
+            "ms": 500,
+            "mt": 500,
+            "my": 500,
+            "ne": 500,
+            "nl": 500,
+            "no": 500,
+            "or": 500,
+            "pa": 500,
+            "pl": 500,
+            "pt": 500,
+            "qu": 500,
+            "rm": 500,
+            "ro": 500,
+            "ru": 500,
+            "scn": 500,
+            "sd": 500,
+            "si": 500,
+            "sk": 500,
+            "sl": 500,
+            "so": 500,
+            "sr": 500,
+            "su": 500,
+            "sv": 500,
+            "sw": 500,
+            "ta": 500,
+            "te": 500,
+            "tg": 500,
+            "th": 500,
+            "tl": 500,
+            "tr": 500,
+            "tt": 500,
+            "ug": 500,
+            "uk": 500,
+            "ur": 500,
+            "uz": 500,
+            "vi": 500,
+            "war": 500,
+            "wuu": 500,
+            "yi": 500,
+            "yo": 500,
+            "zh": 500
+          },
+          "wikipedia": {
+            "af": 500,
+            "als": 500,
+            "am": 500,
+            "ar": 500,
+            "as": 500,
+            "az": 500,
+            "azb": 500,
+            "ba": 500,
+            "be": 500,
+            "bg": 500,
+            "bn": 500,
+            "bo": 500,
+            "br": 500,
+            "bs": 500,
+            "ca": 500,
+            "ce": 500,
+            "ceb": 500,
+            "ckb": 500,
+            "cs": 500,
+            "cy": 500,
+            "da": 500,
+            "de": 500,
+            "dv": 500,
+            "el": 500,
+            "es": 500,
+            "et": 500,
+            "eu": 500,
+            "fa": 500,
+            "fi": 500,
+            "fr": 500,
+            "fy": 500,
+            "ga": 500,
+            "gd": 500,
+            "gl": 500,
+            "gom": 500,
+            "gu": 500,
+            "he": 500,
+            "hi": 500,
+            "hr": 500,
+            "ht": 500,
+            "hu": 500,
+            "hy": 500,
+            "id": 500,
+            "ilo": 500,
+            "is": 500,
+            "it": 500,
+            "ja": 500,
+            "jv": 500,
+            "ka": 500,
+            "kk": 500,
+            "km": 500,
+            "kn": 500,
+            "ko": 500,
+            "ky": 500,
+            "li": 500,
+            "lo": 500,
+            "lt": 500,
+            "lv": 500,
+            "mai": 500,
+            "mg": 500,
+            "min": 500,
+            "mk": 500,
+            "ml": 500,
+            "mn": 500,
+            "mr": 500,
+            "ms": 500,
+            "mt": 500,
+            "my": 500,
+            "ne": 500,
+            "nl": 500,
+            "no": 500,
+            "or": 500,
+            "pa": 500,
+            "pl": 500,
+            "pt": 500,
+            "qu": 500,
+            "rm": 500,
+            "ro": 500,
+            "ru": 500,
+            "scn": 500,
+            "sd": 500,
+            "si": 500,
+            "sk": 500,
+            "sl": 500,
+            "so": 500,
+            "sr": 500,
+            "su": 500,
+            "sv": 500,
+            "sw": 500,
+            "ta": 500,
+            "te": 500,
+            "tg": 500,
+            "th": 500,
+            "tl": 500,
+            "tr": 500,
+            "tt": 500,
+            "ug": 500,
+            "uk": 500,
+            "ur": 500,
+            "uz": 500,
+            "vi": 500,
+            "war": 500,
+            "wuu": 500,
+            "yi": 500,
+            "yo": 500,
+            "zh": 500,
+            "en": 500
+          },
+          "opus100_docs": {
+            "af": 500,
+            "am": 500,
+            "ar": 500,
+            "as": 500,
+            "az": 500,
+            "be": 500,
+            "bg": 500,
+            "bn": 500,
+            "br": 500,
+            "bs": 500,
+            "ca": 500,
+            "cs": 500,
+            "cy": 500,
+            "da": 500,
+            "de": 500,
+            "el": 500,
+            "es": 500,
+            "et": 500,
+            "eu": 500,
+            "fa": 500,
+            "fi": 500,
+            "fr": 500,
+            "fy": 500,
+            "ga": 500,
+            "gd": 500,
+            "gl": 500,
+            "gu": 500,
+            "he": 500,
+            "hi": 500,
+            "hr": 500,
+            "hu": 500,
+            "hy": 442,
+            "id": 500,
+            "is": 500,
+            "it": 500,
+            "ja": 500,
+            "ka": 500,
+            "kk": 500,
+            "km": 500,
+            "kn": 500,
+            "ko": 500,
+            "ky": 500,
+            "li": 500,
+            "lt": 500,
+            "lv": 500,
+            "mg": 500,
+            "mk": 500,
+            "ml": 500,
+            "mn": 269,
+            "mr": 500,
+            "ms": 500,
+            "mt": 500,
+            "my": 500,
+            "ne": 500,
+            "nl": 500,
+            "no": 500,
+            "or": 500,
+            "pa": 500,
+            "pl": 500,
+            "pt": 500,
+            "ro": 500,
+            "ru": 500,
+            "si": 500,
+            "sk": 500,
+            "sl": 500,
+            "sr": 500,
+            "sv": 500,
+            "ta": 500,
+            "te": 500,
+            "tg": 500,
+            "th": 500,
+            "tr": 500,
+            "tt": 500,
+            "ug": 500,
+            "uk": 500,
+            "ur": 500,
+            "uz": 500,
+            "vi": 500,
+            "yi": 500,
+            "yo": 500,
+            "zh": 500
+          },
+          "english_edu": {
+            "en": 500
+          }
+        },
+        "bytes": {
+          "web": {
+            "af": 1092748,
+            "als": 1117660,
+            "am": 1432098,
+            "ar": 1298337,
+            "as": 1757199,
+            "az": 1015006,
+            "azb": 1153481,
+            "ba": 1252660,
+            "be": 1280040,
+            "bg": 1415732,
+            "bn": 1693982,
+            "bo": 1271844,
+            "br": 648977,
+            "bs": 1061716,
+            "ca": 1023559,
+            "ce": 1396118,
+            "ceb": 1410917,
+            "ckb": 1212778,
+            "cs": 1100073,
+            "cy": 822698,
+            "da": 866204,
+            "de": 990135,
+            "dv": 1337404,
+            "el": 1421100,
+            "es": 1071365,
+            "et": 931818,
+            "eu": 965836,
+            "fa": 1561858,
+            "fi": 1017217,
+            "fr": 1052671,
+            "fy": 900434,
+            "ga": 908307,
+            "gd": 845996,
+            "gl": 1000487,
+            "gom": 1847508,
+            "gu": 1590144,
+            "he": 1372433,
+            "hi": 1453439,
+            "hr": 1467884,
+            "ht": 1018773,
+            "hu": 1203861,
+            "hy": 1330629,
+            "id": 1134814,
+            "ilo": 1026298,
+            "is": 955504,
+            "it": 1003603,
+            "ja": 1127617,
+            "jv": 1104832,
+            "ka": 1614453,
+            "kk": 1417312,
+            "km": 1576700,
+            "kn": 1704412,
+            "ko": 875007,
+            "ky": 1278930,
+            "li": 902561,
+            "lo": 1595493,
+            "lt": 1112432,
+            "lv": 971838,
+            "mai": 1517998,
+            "mg": 1232649,
+            "min": 1218029,
+            "mk": 1391169,
+            "ml": 1763353,
+            "mn": 1598341,
+            "mr": 1674004,
+            "ms": 1209141,
+            "mt": 1254556,
+            "my": 1806844,
+            "ne": 1698901,
+            "nl": 846630,
+            "no": 857405,
+            "or": 1638850,
+            "pa": 1589739,
+            "pl": 967852,
+            "pt": 1037733,
+            "qu": 863021,
+            "rm": 642340,
+            "ro": 1118761,
+            "ru": 1369029,
+            "scn": 629113,
+            "sd": 1453260,
+            "si": 1649872,
+            "sk": 1053880,
+            "sl": 977137,
+            "so": 999780,
+            "sr": 1336352,
+            "su": 1263687,
+            "sv": 995187,
+            "sw": 894922,
+            "ta": 1747578,
+            "te": 1766628,
+            "tg": 1121289,
+            "th": 1519094,
+            "tl": 1163777,
+            "tr": 991793,
+            "tt": 1814178,
+            "ug": 1659037,
+            "uk": 1496565,
+            "ur": 1372905,
+            "uz": 1067901,
+            "vi": 1469949,
+            "war": 894417,
+            "wuu": 355379,
+            "yi": 1013627,
+            "yo": 1188211,
+            "zh": 1066269
+          },
+          "wikipedia": {
+            "af": 1425695,
+            "als": 1227790,
+            "am": 760430,
+            "ar": 1850485,
+            "as": 1700560,
+            "az": 1409294,
+            "azb": 453094,
+            "ba": 1383191,
+            "be": 827309,
+            "bg": 1979162,
+            "bn": 1840580,
+            "bo": 707126,
+            "br": 979839,
+            "bs": 1235989,
+            "ca": 1523860,
+            "ce": 576536,
+            "ceb": 327714,
+            "ckb": 1080754,
+            "cs": 1326330,
+            "cy": 1250570,
+            "da": 1084306,
+            "de": 1839463,
+            "dv": 1114155,
+            "el": 1789899,
+            "es": 1597199,
+            "et": 1386691,
+            "eu": 1330657,
+            "fa": 1688605,
+            "fi": 1658240,
+            "fr": 1748194,
+            "fy": 1251353,
+            "ga": 1120025,
+            "gd": 439516,
+            "gl": 1281926,
+            "gom": 1691153,
+            "gu": 1452095,
+            "he": 1909597,
+            "hi": 1688092,
+            "hr": 968697,
+            "ht": 226005,
+            "hu": 1674661,
+            "hy": 1684587,
+            "id": 1550234,
+            "ilo": 445209,
+            "is": 1237479,
+            "it": 1325540,
+            "ja": 1828736,
+            "jv": 571574,
+            "ka": 1602414,
+            "kk": 1655385,
+            "km": 1129244,
+            "kn": 1588202,
+            "ko": 1703756,
+            "ky": 1197141,
+            "li": 1101298,
+            "lo": 899874,
+            "lt": 1492545,
+            "lv": 1465991,
+            "mai": 424161,
+            "mg": 711858,
+            "min": 417720,
+            "mk": 1600731,
+            "ml": 1736206,
+            "mn": 1487555,
+            "mr": 1439581,
+            "ms": 1029704,
+            "mt": 1048851,
+            "my": 1367502,
+            "ne": 1194700,
+            "nl": 1632160,
+            "no": 1553632,
+            "or": 603476,
+            "pa": 1418706,
+            "pl": 1373556,
+            "pt": 1741166,
+            "qu": 436340,
+            "rm": 462382,
+            "ro": 1336934,
+            "ru": 1888887,
+            "scn": 466293,
+            "sd": 1185128,
+            "si": 1604808,
+            "sk": 927884,
+            "sl": 1226727,
+            "so": 832717,
+            "sr": 1886359,
+            "su": 1072431,
+            "sv": 1411578,
+            "sw": 1113109,
+            "ta": 1754497,
+            "te": 1916620,
+            "tg": 1078553,
+            "th": 1587066,
+            "tl": 838279,
+            "tr": 1685131,
+            "tt": 327674,
+            "ug": 816614,
+            "uk": 1928151,
+            "ur": 1320033,
+            "uz": 1460064,
+            "vi": 1615518,
+            "war": 413662,
+            "wuu": 552638,
+            "yi": 1074991,
+            "yo": 664044,
+            "zh": 1722694,
+            "en": 1897378
+          },
+          "opus100_docs": {
+            "af": 497789,
+            "am": 1660869,
+            "ar": 1091932,
+            "as": 793174,
+            "az": 1656602,
+            "be": 520852,
+            "bg": 762917,
+            "bn": 1738521,
+            "br": 354308,
+            "bs": 510320,
+            "ca": 593697,
+            "cs": 624763,
+            "cy": 423934,
+            "da": 850224,
+            "de": 1095368,
+            "el": 876439,
+            "es": 934063,
+            "et": 742016,
+            "eu": 713449,
+            "fa": 829646,
+            "fi": 733219,
+            "fr": 1362020,
+            "fy": 512512,
+            "ga": 596360,
+            "gd": 566718,
+            "gl": 563679,
+            "gu": 804836,
+            "he": 609370,
+            "hi": 1646347,
+            "hr": 489857,
+            "hu": 594646,
+            "hy": 609827,
+            "id": 528766,
+            "is": 487347,
+            "it": 798179,
+            "ja": 622620,
+            "ka": 766102,
+            "kk": 646734,
+            "km": 1300738,
+            "kn": 968905,
+            "ko": 688376,
+            "ky": 498308,
+            "li": 456911,
+            "lt": 1102093,
+            "lv": 1349535,
+            "mg": 1509346,
+            "mk": 746838,
+            "ml": 1796470,
+            "mn": 224737,
+            "mr": 723683,
+            "ms": 502959,
+            "mt": 1421532,
+            "my": 1112534,
+            "ne": 807106,
+            "nl": 750755,
+            "no": 486906,
+            "or": 778599,
+            "pa": 576455,
+            "pl": 648322,
+            "pt": 760213,
+            "ro": 581798,
+            "ru": 1264235,
+            "si": 791336,
+            "sk": 784917,
+            "sl": 615574,
+            "sr": 494673,
+            "sv": 777760,
+            "ta": 1934494,
+            "te": 785887,
+            "tg": 1386744,
+            "th": 956965,
+            "tr": 525745,
+            "tt": 2040864,
+            "ug": 2046430,
+            "uk": 692026,
+            "ur": 2037458,
+            "uz": 1650322,
+            "vi": 546465,
+            "yi": 631535,
+            "yo": 699640,
+            "zh": 1285659
+          },
+          "english_edu": {
+            "en": 1357630
+          }
+        },
+        "ranges": {
+          "web": {
+            "af": [
+              0,
+              500
+            ],
+            "als": [
+              0,
+              500
+            ],
+            "am": [
+              0,
+              500
+            ],
+            "ar": [
+              0,
+              500
+            ],
+            "as": [
+              0,
+              500
+            ],
+            "az": [
+              0,
+              500
+            ],
+            "azb": [
+              0,
+              500
+            ],
+            "ba": [
+              0,
+              500
+            ],
+            "be": [
+              0,
+              500
+            ],
+            "bg": [
+              0,
+              500
+            ],
+            "bn": [
+              0,
+              500
+            ],
+            "bo": [
+              0,
+              500
+            ],
+            "br": [
+              0,
+              500
+            ],
+            "bs": [
+              0,
+              500
+            ],
+            "ca": [
+              0,
+              500
+            ],
+            "ce": [
+              0,
+              500
+            ],
+            "ceb": [
+              0,
+              500
+            ],
+            "ckb": [
+              0,
+              500
+            ],
+            "cs": [
+              0,
+              500
+            ],
+            "cy": [
+              0,
+              500
+            ],
+            "da": [
+              0,
+              500
+            ],
+            "de": [
+              0,
+              500
+            ],
+            "dv": [
+              0,
+              500
+            ],
+            "el": [
+              0,
+              500
+            ],
+            "es": [
+              0,
+              500
+            ],
+            "et": [
+              0,
+              500
+            ],
+            "eu": [
+              0,
+              500
+            ],
+            "fa": [
+              0,
+              500
+            ],
+            "fi": [
+              0,
+              500
+            ],
+            "fr": [
+              0,
+              500
+            ],
+            "fy": [
+              0,
+              500
+            ],
+            "ga": [
+              0,
+              500
+            ],
+            "gd": [
+              0,
+              500
+            ],
+            "gl": [
+              0,
+              500
+            ],
+            "gom": [
+              0,
+              500
+            ],
+            "gu": [
+              0,
+              500
+            ],
+            "he": [
+              0,
+              500
+            ],
+            "hi": [
+              0,
+              500
+            ],
+            "hr": [
+              0,
+              500
+            ],
+            "ht": [
+              0,
+              500
+            ],
+            "hu": [
+              0,
+              500
+            ],
+            "hy": [
+              0,
+              500
+            ],
+            "id": [
+              0,
+              500
+            ],
+            "ilo": [
+              0,
+              500
+            ],
+            "is": [
+              0,
+              500
+            ],
+            "it": [
+              0,
+              500
+            ],
+            "ja": [
+              0,
+              500
+            ],
+            "jv": [
+              0,
+              500
+            ],
+            "ka": [
+              0,
+              500
+            ],
+            "kk": [
+              0,
+              500
+            ],
+            "km": [
+              0,
+              500
+            ],
+            "kn": [
+              0,
+              500
+            ],
+            "ko": [
+              0,
+              500
+            ],
+            "ky": [
+              0,
+              500
+            ],
+            "li": [
+              0,
+              500
+            ],
+            "lo": [
+              0,
+              500
+            ],
+            "lt": [
+              0,
+              500
+            ],
+            "lv": [
+              0,
+              500
+            ],
+            "mai": [
+              0,
+              500
+            ],
+            "mg": [
+              0,
+              500
+            ],
+            "min": [
+              0,
+              500
+            ],
+            "mk": [
+              0,
+              500
+            ],
+            "ml": [
+              0,
+              500
+            ],
+            "mn": [
+              0,
+              500
+            ],
+            "mr": [
+              0,
+              500
+            ],
+            "ms": [
+              0,
+              500
+            ],
+            "mt": [
+              0,
+              500
+            ],
+            "my": [
+              0,
+              500
+            ],
+            "ne": [
+              0,
+              500
+            ],
+            "nl": [
+              0,
+              500
+            ],
+            "no": [
+              0,
+              500
+            ],
+            "or": [
+              0,
+              500
+            ],
+            "pa": [
+              0,
+              500
+            ],
+            "pl": [
+              0,
+              500
+            ],
+            "pt": [
+              0,
+              500
+            ],
+            "qu": [
+              0,
+              500
+            ],
+            "rm": [
+              0,
+              500
+            ],
+            "ro": [
+              0,
+              500
+            ],
+            "ru": [
+              0,
+              500
+            ],
+            "scn": [
+              0,
+              500
+            ],
+            "sd": [
+              0,
+              500
+            ],
+            "si": [
+              0,
+              500
+            ],
+            "sk": [
+              0,
+              500
+            ],
+            "sl": [
+              0,
+              500
+            ],
+            "so": [
+              0,
+              500
+            ],
+            "sr": [
+              0,
+              500
+            ],
+            "su": [
+              0,
+              500
+            ],
+            "sv": [
+              0,
+              500
+            ],
+            "sw": [
+              0,
+              500
+            ],
+            "ta": [
+              0,
+              500
+            ],
+            "te": [
+              0,
+              500
+            ],
+            "tg": [
+              0,
+              500
+            ],
+            "th": [
+              0,
+              500
+            ],
+            "tl": [
+              0,
+              500
+            ],
+            "tr": [
+              0,
+              500
+            ],
+            "tt": [
+              0,
+              500
+            ],
+            "ug": [
+              0,
+              500
+            ],
+            "uk": [
+              0,
+              500
+            ],
+            "ur": [
+              0,
+              500
+            ],
+            "uz": [
+              0,
+              500
+            ],
+            "vi": [
+              0,
+              500
+            ],
+            "war": [
+              0,
+              500
+            ],
+            "wuu": [
+              0,
+              500
+            ],
+            "yi": [
+              0,
+              500
+            ],
+            "yo": [
+              0,
+              500
+            ],
+            "zh": [
+              0,
+              500
+            ]
+          },
+          "wikipedia": {
+            "af": [
+              0,
+              500
+            ],
+            "als": [
+              0,
+              500
+            ],
+            "am": [
+              0,
+              500
+            ],
+            "ar": [
+              0,
+              500
+            ],
+            "as": [
+              0,
+              500
+            ],
+            "az": [
+              0,
+              500
+            ],
+            "azb": [
+              0,
+              500
+            ],
+            "ba": [
+              0,
+              500
+            ],
+            "be": [
+              0,
+              500
+            ],
+            "bg": [
+              0,
+              500
+            ],
+            "bn": [
+              0,
+              500
+            ],
+            "bo": [
+              0,
+              500
+            ],
+            "br": [
+              0,
+              500
+            ],
+            "bs": [
+              0,
+              500
+            ],
+            "ca": [
+              0,
+              500
+            ],
+            "ce": [
+              0,
+              500
+            ],
+            "ceb": [
+              0,
+              500
+            ],
+            "ckb": [
+              0,
+              500
+            ],
+            "cs": [
+              0,
+              500
+            ],
+            "cy": [
+              0,
+              500
+            ],
+            "da": [
+              0,
+              500
+            ],
+            "de": [
+              0,
+              500
+            ],
+            "dv": [
+              0,
+              500
+            ],
+            "el": [
+              0,
+              500
+            ],
+            "es": [
+              0,
+              500
+            ],
+            "et": [
+              0,
+              500
+            ],
+            "eu": [
+              0,
+              500
+            ],
+            "fa": [
+              0,
+              500
+            ],
+            "fi": [
+              0,
+              500
+            ],
+            "fr": [
+              0,
+              500
+            ],
+            "fy": [
+              0,
+              500
+            ],
+            "ga": [
+              0,
+              500
+            ],
+            "gd": [
+              0,
+              500
+            ],
+            "gl": [
+              0,
+              500
+            ],
+            "gom": [
+              0,
+              500
+            ],
+            "gu": [
+              0,
+              500
+            ],
+            "he": [
+              0,
+              500
+            ],
+            "hi": [
+              0,
+              500
+            ],
+            "hr": [
+              0,
+              500
+            ],
+            "ht": [
+              0,
+              500
+            ],
+            "hu": [
+              0,
+              500
+            ],
+            "hy": [
+              0,
+              500
+            ],
+            "id": [
+              0,
+              500
+            ],
+            "ilo": [
+              0,
+              500
+            ],
+            "is": [
+              0,
+              500
+            ],
+            "it": [
+              0,
+              500
+            ],
+            "ja": [
+              0,
+              500
+            ],
+            "jv": [
+              0,
+              500
+            ],
+            "ka": [
+              0,
+              500
+            ],
+            "kk": [
+              0,
+              500
+            ],
+            "km": [
+              0,
+              500
+            ],
+            "kn": [
+              0,
+              500
+            ],
+            "ko": [
+              0,
+              500
+            ],
+            "ky": [
+              0,
+              500
+            ],
+            "li": [
+              0,
+              500
+            ],
+            "lo": [
+              0,
+              500
+            ],
+            "lt": [
+              0,
+              500
+            ],
+            "lv": [
+              0,
+              500
+            ],
+            "mai": [
+              0,
+              500
+            ],
+            "mg": [
+              0,
+              500
+            ],
+            "min": [
+              0,
+              500
+            ],
+            "mk": [
+              0,
+              500
+            ],
+            "ml": [
+              0,
+              500
+            ],
+            "mn": [
+              0,
+              500
+            ],
+            "mr": [
+              0,
+              500
+            ],
+            "ms": [
+              0,
+              500
+            ],
+            "mt": [
+              0,
+              500
+            ],
+            "my": [
+              0,
+              500
+            ],
+            "ne": [
+              0,
+              500
+            ],
+            "nl": [
+              0,
+              500
+            ],
+            "no": [
+              0,
+              500
+            ],
+            "or": [
+              0,
+              500
+            ],
+            "pa": [
+              0,
+              500
+            ],
+            "pl": [
+              0,
+              500
+            ],
+            "pt": [
+              0,
+              500
+            ],
+            "qu": [
+              0,
+              500
+            ],
+            "rm": [
+              0,
+              500
+            ],
+            "ro": [
+              0,
+              500
+            ],
+            "ru": [
+              0,
+              500
+            ],
+            "scn": [
+              0,
+              500
+            ],
+            "sd": [
+              0,
+              500
+            ],
+            "si": [
+              0,
+              500
+            ],
+            "sk": [
+              0,
+              500
+            ],
+            "sl": [
+              0,
+              500
+            ],
+            "so": [
+              0,
+              500
+            ],
+            "sr": [
+              0,
+              500
+            ],
+            "su": [
+              0,
+              500
+            ],
+            "sv": [
+              0,
+              500
+            ],
+            "sw": [
+              0,
+              500
+            ],
+            "ta": [
+              0,
+              500
+            ],
+            "te": [
+              0,
+              500
+            ],
+            "tg": [
+              0,
+              500
+            ],
+            "th": [
+              0,
+              500
+            ],
+            "tl": [
+              0,
+              500
+            ],
+            "tr": [
+              0,
+              500
+            ],
+            "tt": [
+              0,
+              500
+            ],
+            "ug": [
+              0,
+              500
+            ],
+            "uk": [
+              0,
+              500
+            ],
+            "ur": [
+              0,
+              500
+            ],
+            "uz": [
+              0,
+              500
+            ],
+            "vi": [
+              0,
+              500
+            ],
+            "war": [
+              0,
+              500
+            ],
+            "wuu": [
+              0,
+              500
+            ],
+            "yi": [
+              0,
+              500
+            ],
+            "yo": [
+              0,
+              500
+            ],
+            "zh": [
+              0,
+              500
+            ],
+            "en": [
+              0,
+              500
+            ]
+          },
+          "opus100_docs": {
+            "af": [
+              0,
+              500
+            ],
+            "am": [
+              0,
+              500
+            ],
+            "ar": [
+              0,
+              500
+            ],
+            "as": [
+              0,
+              500
+            ],
+            "az": [
+              0,
+              500
+            ],
+            "be": [
+              0,
+              500
+            ],
+            "bg": [
+              0,
+              500
+            ],
+            "bn": [
+              0,
+              500
+            ],
+            "br": [
+              0,
+              500
+            ],
+            "bs": [
+              0,
+              500
+            ],
+            "ca": [
+              0,
+              500
+            ],
+            "cs": [
+              0,
+              500
+            ],
+            "cy": [
+              0,
+              500
+            ],
+            "da": [
+              0,
+              500
+            ],
+            "de": [
+              0,
+              500
+            ],
+            "el": [
+              0,
+              500
+            ],
+            "es": [
+              0,
+              500
+            ],
+            "et": [
+              0,
+              500
+            ],
+            "eu": [
+              0,
+              500
+            ],
+            "fa": [
+              0,
+              500
+            ],
+            "fi": [
+              0,
+              500
+            ],
+            "fr": [
+              0,
+              500
+            ],
+            "fy": [
+              0,
+              500
+            ],
+            "ga": [
+              0,
+              500
+            ],
+            "gd": [
+              0,
+              500
+            ],
+            "gl": [
+              0,
+              500
+            ],
+            "gu": [
+              0,
+              500
+            ],
+            "he": [
+              0,
+              500
+            ],
+            "hi": [
+              0,
+              500
+            ],
+            "hr": [
+              0,
+              500
+            ],
+            "hu": [
+              0,
+              500
+            ],
+            "hy": [
+              0,
+              442
+            ],
+            "id": [
+              0,
+              500
+            ],
+            "is": [
+              0,
+              500
+            ],
+            "it": [
+              0,
+              500
+            ],
+            "ja": [
+              0,
+              500
+            ],
+            "ka": [
+              0,
+              500
+            ],
+            "kk": [
+              0,
+              500
+            ],
+            "km": [
+              0,
+              500
+            ],
+            "kn": [
+              0,
+              500
+            ],
+            "ko": [
+              0,
+              500
+            ],
+            "ky": [
+              0,
+              500
+            ],
+            "li": [
+              0,
+              500
+            ],
+            "lt": [
+              0,
+              500
+            ],
+            "lv": [
+              0,
+              500
+            ],
+            "mg": [
+              0,
+              500
+            ],
+            "mk": [
+              0,
+              500
+            ],
+            "ml": [
+              0,
+              500
+            ],
+            "mn": [
+              0,
+              269
+            ],
+            "mr": [
+              0,
+              500
+            ],
+            "ms": [
+              0,
+              500
+            ],
+            "mt": [
+              0,
+              500
+            ],
+            "my": [
+              0,
+              500
+            ],
+            "ne": [
+              0,
+              500
+            ],
+            "nl": [
+              0,
+              500
+            ],
+            "no": [
+              0,
+              500
+            ],
+            "or": [
+              0,
+              500
+            ],
+            "pa": [
+              0,
+              500
+            ],
+            "pl": [
+              0,
+              500
+            ],
+            "pt": [
+              0,
+              500
+            ],
+            "ro": [
+              0,
+              500
+            ],
+            "ru": [
+              0,
+              500
+            ],
+            "si": [
+              0,
+              500
+            ],
+            "sk": [
+              0,
+              500
+            ],
+            "sl": [
+              0,
+              500
+            ],
+            "sr": [
+              0,
+              500
+            ],
+            "sv": [
+              0,
+              500
+            ],
+            "ta": [
+              0,
+              500
+            ],
+            "te": [
+              0,
+              500
+            ],
+            "tg": [
+              0,
+              500
+            ],
+            "th": [
+              0,
+              500
+            ],
+            "tr": [
+              0,
+              500
+            ],
+            "tt": [
+              0,
+              500
+            ],
+            "ug": [
+              0,
+              500
+            ],
+            "uk": [
+              0,
+              500
+            ],
+            "ur": [
+              0,
+              500
+            ],
+            "uz": [
+              0,
+              500
+            ],
+            "vi": [
+              0,
+              500
+            ],
+            "yi": [
+              0,
+              500
+            ],
+            "yo": [
+              0,
+              500
+            ],
+            "zh": [
+              0,
+              500
+            ]
+          },
+          "english_edu": {
+            "en": [
+              0,
+              500
+            ]
+          }
+        },
+        "normalization": {
+          "web": {
+            "collisions": [],
+            "excluded": {},
+            "groups_seen": 53000,
+            "merged": {},
+            "status_counts": {
+              "exact": 106
+            }
+          },
+          "wikipedia": {
+            "collisions": [],
+            "excluded": {},
+            "groups_seen": 53500,
+            "merged": {},
+            "status_counts": {
+              "exact": 107
+            }
+          },
+          "opus100_docs": {
+            "collisions": [],
+            "excluded": {},
+            "groups_seen": 40211,
+            "merged": {},
+            "status_counts": {
+              "exact": 81
+            }
+          },
+          "english_edu": {
+            "collisions": [],
+            "excluded": {},
+            "groups_seen": 500,
+            "merged": {},
+            "status_counts": {
+              "exact": 1
+            }
+          }
+        },
+        "truncated": {
+          "web": 17109,
+          "wikipedia": 23048,
+          "opus100_docs": 3080,
+          "english_edu": 166
+        }
+      },
+      "data_cache": {
+        "dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/aligned_v1/spec_cache",
+        "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+        "parts": {
+          "mix_heldout": {
+            "dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/aligned_v1/spec_cache/parts/ea88d29ac0010521",
+            "key_sha256": "ea88d29ac0010521832d245a85ecb8ecdc5d902c44ce0458d333173f2cffcf1a",
+            "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+            "unit": "mix_heldout",
+            "format": 1,
+            "items": 147211,
+            "bytes": 338155059,
+            "completed_at": "2026-10-18T13:16:49Z",
+            "code_version": "e78a02f29cfa04a772e4b4f4dd1f6084c17c8bc7"
+          }
+        },
+        "fallback_used": [],
+        "peak_rss_mb_after_load": 1520.9
+      }
+    }
+  }
+}

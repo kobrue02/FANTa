@@ -1,0 +1,15 @@
+{
+  "languages": {
+    "en": {
+      "nats": 1006903.6050357819,
+      "bytes": 1277461,
+      "targets": 292216,
+      "bits_per_byte": 1.1371422201056174
+    }
+  },
+  "pooled_bits_per_byte": 1.1371422201056174,
+  "mean_bits_per_byte": 1.1371422201056174,
+  "max_over_min": 1.0,
+  "gini": 0.0,
+  "lossy": false
+}

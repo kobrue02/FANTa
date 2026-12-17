@@ -1,0 +1,258 @@
+===== aeb_Arab (balanced), 4 sentences pass the filters
+--- id 769: BPE 28 vs FANTA 24 (1.17x), 8 cuts inside words, 4 spelled spans
+  en:    Apia was founded in the 1850s and has been the official capital of Samoa since 1959.
+  FANTA: *تأسست* |  أب | يا |  في |  خم | *سين* | يات |  القرن | * تسعطاش* |  وكان | ت |  العاصم | ة |  الرسم | ية | * لسام* | وا |  م | ن |  عام |  1959 | .
+===== afr_Latn (balanced), 8 sentences pass the filters
+--- id 177: BPE 41 vs FANTA 25 (1.64x), 3 cuts inside words, 4 spelled spans
+  en:    The final score was a one-point victory, 21 to 20, ending the All Blacks' 15 game winning streak.
+  FANTA: Die |  finale |  telling |  was |  ‘n |  een |  punt | * oorwinning* | , |  21 |  tot |  20 | , |  wat |  die |  All | * Blacks* |  se | * 15-onoorwonne-wedstryde-rekord* | * beeïn* | d | i | g |  het | .
+===== afr_Latn (balanced), 8 sentences pass the filters
+--- id 138: BPE 27 vs FANTA 22 (1.23x), 3 cuts inside words, 4 spelled spans
+  en:    This sediment was necessary for creating sandbars and beaches, which served as wildlife habitats.
+  FANTA: Hierdie | * afsaksels* |  was |  nodig |  vir |  die |  skep |  van | * sandbanke* |  en | * strande* | , |  wat |  as | * wildlewe* |  habitats |  ge | d | i | en |  het | .
+
+===== amh_Ethi (balanced), 3 sentences pass the filters
+--- id 281: BPE 28 vs FANTA 22 (1.27x), 5 cuts inside words, 4 spelled spans
+  en:    Although three people were inside the house when the car impacted it, none of them were hurt.
+  FANTA: ም | ንም |  እንኳን |  መኪና | ው | * በተጋጨ* | በት |  ጊዜ |  ሶስት |  ሰዎች | * በቤት* |  ውስጥ |  የ | ነበሩ |  ቢሆ | ንም | ፣ | * አንዳቸውም* | * አልተጎዱም* | ።
+
+===== asm_Beng (balanced), 5 sentences pass the filters
+--- id 212: BPE 45 vs FANTA 23 (1.96x), 6 cuts inside words, 3 spelled spans
+  en:    Before The Simpsons Simon had worked on several shows in various positions.
+  FANTA: *ছিমছন* | ৰ |  আ | গতে | * ছিমন* | ে |  বহু | তো |  অ | ন | ু | ষ্ঠান | ত |  বিভিন | ্ন |  অ | ৱস্থ | ান | ত | * কাৰ্য* |  কৰিছিল।
+===== azb_Arab (balanced), 1 sentences pass the filters
+--- id 959: BPE 25 vs FANTA 20 (1.25x), 2 cuts inside words, 3 spelled spans
+  en:    Parisians have a reputation for being egocentric, rude and arrogant.
+  FANTA: *پاریسی* |  لر | * تکبر* | * لی،* |  و |  توجه |  سیز |  و |  ادب |  سیز |  اولم | اغا |  م | عروف |  اولوب |  لار | .
+
+
+===== ben_Beng (balanced), 13 sentences pass the filters
+--- id 899: BPE 69 vs FANTA 33 (2.09x), 6 cuts inside words, 4 spelled spans
+  en:    You can see the pyramids in the dark and you can see them in silence before the show begins.
+  FANTA: আ | পন | ি |  অ | ন | ্ধক | *ারে* | * পিরামিডগুলো* |  দেখতে |  পারেন |  এবং |  অ | ন | ু | ষ্ঠান |  শুরু |  হও | য়ার |  আ | গে |  আ | পন | ি | * সেগুলো* |  ন | *ীরবে* |  দেখতে |  পারেন | ।
+===== bug_Latn (balanced), 2 sentences pass the filters
+--- id 78: BPE 23 vs FANTA 18 (1.28x), 4 cuts inside words, 3 spelled spans
+  en:    U.S. President George W. Bush welcomed the announcement.
+  FANTA: Pre | si | deng |  A | .S | . |   | George |  W | . |  Bu | sh | * nasumbuk* | * makanjai* | * pappallebban* | g |  é | .
+===== bug_Latn (balanced), 2 sentences pass the filters
+--- id 756: BPE 28 vs FANTA 22 (1.27x), 3 cuts inside words, 4 spelled spans
+  en:    British pounds will generally be accepted anywhere in the islands and within Stanley credit cards and United States dollars are also often accepted.
+  FANTA: *Pound* |  Inggris |  umumna |  diterima |  mua | * ripulauè* | * namua* |  ni |  kartu |  kredit |  Stanley | * nennia* |  dolar |  Amerika |  Serikat |  nat | er | i | ma |  to | .
+
+===== cat_Latn (balanced), 4 sentences pass the filters
+--- id 937: BPE 31 vs FANTA 25 (1.24x), 3 cuts inside words, 4 spelled spans
+  en:    The capital of Moldova is Chişinău. The local language is Romanian, but Russian is widely used.
+  FANTA: La |  capital |  de | * Moldàvia* |  és |  Ch | i? | *in?u* | . |  La |  llengua |  pròpia |  és |  el | * romanè* | s | , |  però |  el |  rus |  és | * d'ú* | s |  comú | .
+===== cat_Latn (balanced), 4 sentences pass the filters
+--- id 8: BPE 26 vs FANTA 20 (1.30x), 2 cuts inside words, 4 spelled spans
+  en:    In late 2017, Siminoff appeared on shopping television channel QVC.
+  FANTA: *Cap* |  a |  finals |  de |  2017 | , | * Siminoff* |  va |  aparè | ixer |  en |  la |  cadena |  de | * televisió* |  de |  compre | s | * QVC* | .
+===== cat_Latn_vale1252 (balanced), 4 sentences pass the filters
+--- id 937: BPE 31 vs FANTA 24 (1.29x), 2 cuts inside words, 4 spelled spans
+  en:    The capital of Moldova is Chişinău. The local language is Romanian, but Russian is widely used.
+  FANTA: La |  capital |  de | * Moldàvia* |  és |  Ch | i? | *in?u* | . |  La |  llengua |  pròpia |  és |  el | * romanés* | , |  però |  el |  rus |  és | * d'ú* | s |  comú | .
+===== ceb_Latn (balanced), 6 sentences pass the filters
+--- id 230: BPE 23 vs FANTA 20 (1.15x), 3 cuts inside words, 3 spelled spans
+  en:    The program started at 8:30 p.m. local time (15.00 UTC).
+  FANTA: *Nagsugod* |  ang |  programa |  ala | s | * 8:30* |  p | .m | . |   | sa |  lo | kal |  nga |  ora | s |  (15 | .00 | * UTC)* | .
+
+
+
+
+
+
+
+
+===== dan_Latn (balanced), 7 sentences pass the filters
+--- id 902: BPE 21 vs FANTA 16 (1.31x), 3 cuts inside words, 3 spelled spans
+  en:    The scenes are displayed on the pyramids and the different pyramids are lit up.
+  FANTA: *Scenerne* |  bliver |  vist |  på | * pyramiderne* | , |  og |  de |  forskellige | * pyramider* |  l | y | s | er |  op | .
+
+===== deu_Latn (balanced), 1 sentences pass the filters
+--- id 851: BPE 34 vs FANTA 26 (1.31x), 3 cuts inside words, 4 spelled spans
+  en:    The idea of skiing is very old — cave paintings depicting skiers date back as far as 5000 BC!
+  FANTA: Die |  Idee |  des | * Skifahrens* |  ist |  sehr |  alt |  – | * Höhlenmalereien* |  mit | * Darstellungen* |  von | * Skifahrern* |  gehen |  bi | s |  5000 |  v | . |  Chr | . |  zurü | c | k!
+
+===== dyu_Latn (balanced), 4 sentences pass the filters
+--- id 113: BPE 29 vs FANTA 24 (1.21x), 3 cuts inside words, 4 spelled spans
+  en:    The disease is carried by pigs, which then migrates to humans through mosquitos.
+  FANTA: *Bana* |  ni |  be | * tubabulè* | w |  le |  fari |  la | , |  a |  be |  ban |  kata |  don | * adamadenw* |  fari |  la | * sossow* |  le |  saba | b | u |  la | .
+===== ekk_Latn (balanced), 1 sentences pass the filters
+--- id 230: BPE 20 vs FANTA 15 (1.33x), 2 cuts inside words, 3 spelled spans
+  en:    The program started at 8:30 p.m. local time (15.00 UTC).
+  FANTA: *Programm* |  alga | s |  kell |  8 | .30 |  õhtul | * kohaliku* |  aja |  järg | i |  (15 | .00 | * UTC)* | .
+
+
+
+===== fra_Latn (balanced), 3 sentences pass the filters
+--- id 38: BPE 30 vs FANTA 24 (1.25x), 2 cuts inside words, 4 spelled spans
+  en:    The smaller the Rossby number, the less active the star with respect to magnetic reversals.
+  FANTA: En |  ce |  qui |  concerne |  les | * inversions* | * magnétiques* | , |  plus |  le |  nombre |  de | * Rossby* |  est |  petit | , |  moins | * l’étoile* |  est |  act | iv | e |   | .
+===== gle_Latn (balanced), 4 sentences pass the filters
+--- id 230: BPE 23 vs FANTA 18 (1.28x), 2 cuts inside words, 3 spelled spans
+  en:    The program started at 8:30 p.m. local time (15.00 UTC).
+  FANTA: *Thosaigh* |  an |  clár |  ar |  a |  8 | .30 | * tráthnóna* | , |  am |  na |  há | it | e |  (15 | .00 | * UTC)* | .
+===== gle_Latn (balanced), 4 sentences pass the filters
+--- id 402: BPE 29 vs FANTA 24 (1.21x), 2 cuts inside words, 4 spelled spans
+  en:    However, that is not true. Although there is something written on the back of the document, it is not a treasure map.
+  FANTA: *Níl* |  sé |  seo |  fíor | , | * áfach.* |  Cé |  go |  bhfuil |  rud |  éigin |  scríofa |  ar | * chúl* |  an | * doiciméid* | , |  ní |  mapa |  ta | i | sce |  é | .
+
+===== hye_Armn (balanced), 2 sentences pass the filters
+--- id 118: BPE 23 vs FANTA 15 (1.53x), 2 cuts inside words, 3 spelled spans
+  en:    He produced over 1,000 stamps for Sweden and 28 other countries.
+  FANTA: Ն | ա |  1 |  000 | * նամականիշից* |  ավելի |  է | * ստեղծել* | * Շվեդիայի* |  և |  28 |  այլ |  ե | րկրի |  համար:
+
+
+===== isl_Latn (balanced), 2 sentences pass the filters
+--- id 886: BPE 22 vs FANTA 19 (1.16x), 4 cuts inside words, 3 spelled spans
+  en:    Searches at security checkpoints have also become far more intrusive in the post-September 11, 2001 era.
+  FANTA: *Leit* |  á | * öryggisstöðvum* |  hefur |  einnig |  orðið |  mun | * ágengari* |  e | ft | ir |  11 | . |   | septe | m | ber |  2001 | .
+===== ita_Latn (balanced), 1 sentences pass the filters
+--- id 554: BPE 32 vs FANTA 26 (1.23x), 2 cuts inside words, 4 spelled spans
+  en:    Goats seem to have been first domesticated roughly 10,000 years ago in the Zagros Mountains of Iran.
+  FANTA: A |  quanto |  sembra | , |  le | * capre* |  furono | * addomesticate* |  per |  la |  prima |  volta |  c | irca |  10 | .000 |  ann | i |  fa |  sui | * monti* | * Zagros* | , |  in |  Iran | .
+
+===== jav_Latn (balanced), 7 sentences pass the filters
+--- id 730: BPE 24 vs FANTA 20 (1.20x), 3 cuts inside words, 3 spelled spans
+  en:    The great majority of Hong Kong Island's urban development is densely packed on reclaimed land along the northern shore.
+  FANTA: *Sebagean* |  gedhe |  pulo |  Kong |  Kong |  perkembangan |  urban | * padhet* |  banget |  ing |  lemah |  sing | * direklamasi* |  ing |  pes | i | s | ir |  lor | .
+===== jav_Latn (balanced), 7 sentences pass the filters
+--- id 977: BPE 28 vs FANTA 21 (1.33x), 2 cuts inside words, 4 spelled spans
+  en:    Also, make sure to pronounce r and rr differently: caro means dear, whereas carro means chariot.
+  FANTA: Uga | * priksa* |  manawa | * ngucapake* |  r |  lan |  rr |  kanthi | * beda:* |  caro |  tegese |  sayang | , |  dene |  carro |  tege | s | e |   | *sepur* | .
+
+===== lim_Latn (balanced), 2 sentences pass the filters
+--- id 723: BPE 38 vs FANTA 25 (1.52x), 4 cuts inside words, 4 spelled spans
+  en:    The park covers 19,500 km² and is divided in 14 different ecozones, each supporting different wildlife.
+  FANTA: *‘t* |  Park |  be | sle | it |  19 | .500 |   | km² |  en |  is | * verdeilt* |  in |  14 |  versjè | llende | * ecozones* | , |  allemaol |  opt | imaal |  veur | * versjèllende* |  natuur | .
+===== lim_Latn (balanced), 2 sentences pass the filters
+--- id 397: BPE 23 vs FANTA 20 (1.15x), 3 cuts inside words, 3 spelled spans
+  en:    There were no large forests in the land of Canaan, so wood was extremely expensive.
+  FANTA: Dao |  waore |  gein |  groete | * bosse* |  in |  ‘t |  land | * Kanaän* | , |  dus |  hout |  waor | * extr* | e | e | m |   | deur | .
+
+
+
+
+===== lld_Latn_gard1241 (balanced), 2 sentences pass the filters
+--- id 118: BPE 24 vs FANTA 18 (1.33x), 2 cuts inside words, 3 spelled spans
+  en:    He produced over 1,000 stamps for Sweden and 28 other countries.
+  FANTA: L |  à | * realisà* |  passa |  1 | .000 |  bo | i |  per |  la | * Svezia* |  y |  28 | * d'autr* | i |   | stac | .
+===== luo_Latn (balanced), 2 sentences pass the filters
+--- id 123: BPE 27 vs FANTA 20 (1.35x), 2 cuts inside words, 4 spelled spans
+  en:    The truck driver, who is aged 64, was not injured in the crash.
+  FANTA: *Jariembo* |  mar |  lori |  no | , |  ma |  ja | * higni* |  64 | , |  ne |  ok | * oyudo* | * hinyruok* |  e |  ma | s | ira |  no | .
+
+===== lus_Latn (balanced), 3 sentences pass the filters
+--- id 626: BPE 32 vs FANTA 25 (1.28x), 2 cuts inside words, 4 spelled spans
+  en:    The Amazon is also the widest river on Earth, at times six miles wide.
+  FANTA: *Amazon* |  lui |  hi | * khawvela* |  lui |  zau |  ber |  a |  ni | * bawk* |  a | , |  mel | * ruk* |  la | ia |  zau |  te |  a |  ni |  the | i |  a |  ni | .
+===== mal_Mlym (balanced), 3 sentences pass the filters
+--- id 624: BPE 74 vs FANTA 25 (2.96x), 2 cuts inside words, 4 spelled spans
+  en:    This seems sensible, because the Earth doesn't feel as if it's moving, does it?
+  FANTA: *ഇത്* | * യുക്തിഭദ്രമായി* |  തോന | ്ന | ു | ന | ്ന | ു | , |  കാരണം | * ഭൂമിക്ക്* |  അ | ത് | * ചലിക്കുന* | ്ന | തായി |  സ്വയം |  തോന | ്ന | ുന | ്ന | ില്ല | , |  ഉണ്ടോ | ?
+===== mal_Mlym (balanced), 3 sentences pass the filters
+--- id 111: BPE 59 vs FANTA 20 (2.95x), 2 cuts inside words, 4 spelled spans
+  en:    Police said that the body appeared to have been there for about a day.
+  FANTA: *കാണപ്പെ* | ട്ട | * മൃതശരീരം* |  ഒരു | * ദിവസമായി* |  അ | വിടെ | *തന* | ്ന | െ |  ഉണ്ടായിരു | ന | ്ന | തായി |  പോല | ീസ് |  പറഞ്ഞു | .
+
+===== mar_Deva (balanced), 3 sentences pass the filters
+--- id 514: BPE 53 vs FANTA 24 (2.21x), 3 cuts inside words, 4 spelled spans
+  en:    We perceive the Foster Care System to be a safety zone for these children.
+  FANTA: आ | म् | ही |  या | * मुलांसाठी* |  फॉ | *स्* | टर |  केअ | र |  सिस् | *टम* |  हे |  सुरक्षा |  क्षेत्र |  अ | सल | ् | याचे | * जाणतो* | .
+===== min_Latn (balanced), 3 sentences pass the filters
+--- id 985: BPE 29 vs FANTA 23 (1.26x), 3 cuts inside words, 4 spelled spans
+  en:    Cherry blossom viewing, known as hanami, has been a part of Japanese culture since the 8th century.
+  FANTA: *Pamandangan* |  bungo | * sakura* | , | * disabuik* |  juo | * hanami* | , |  alah |  manjad | i |  bagian |  dari |  adat |  Japang |  sajak |  aba | i | k |   | ka |  8 | .
+===== nob_Latn_radical (balanced), 5 sentences pass the filters
+--- id 886: BPE 25 vs FANTA 21 (1.19x), 3 cuts inside words, 3 spelled spans
+  en:    Searches at security checkpoints have also become far more intrusive in the post-September 11, 2001 era.
+  FANTA: *Søk* |  i | * sikkerhetskontroller* |  har |  også |  blitt |  langt |  mer | * påtrengende* |  i |  tida |  etter |  11 | . |   | sept | e | m | ber |  2001 | .
+===== ory_Orya (balanced), 1 sentences pass the filters
+--- id 784: BPE 80 vs FANTA 27 (2.96x), 3 cuts inside words, 4 spelled spans
+  en:    Still, take advice from authorities, obey all signs, and pay close attention to safety warnings.
+  FANTA: *ତଥାପି* | , | * କର୍ତ୍ତୃପକ୍ଷଙ୍କଠାରୁ* |  ପରାମର୍ଶ |  ନିଅ | ନ | ୍ତୁ | , |  ସମସ୍ତ | * ସଙ୍କେତ* |  ମାନ | ନ | ୍ତୁ | , |  ଏବଂ |  ସୁରକ୍ଷା | * ଚେତାବନୀ* |  ପ୍ରତି |  ଭଲ |  ଭାବରେ |  ଧ୍ୟାନ |  ଦିଅ | ନ | ୍ତୁ | ।
+
+===== pag_Latn (balanced), 2 sentences pass the filters
+--- id 84: BPE 22 vs FANTA 16 (1.38x), 2 cuts inside words, 3 spelled spans
+  en:    Water is spilling over the levee in a section 100 feet wide.
+  FANTA: *Linmippua* |  lay |  danum |  ed | * dike* | * diad* |  parte |  ya |  100 |  feet |  so |  kaa | wan | g |  to | .
+===== pag_Latn (balanced), 2 sentences pass the filters
+--- id 632: BPE 19 vs FANTA 16 (1.19x), 2 cuts inside words, 3 spelled spans
+  en:    Vatican City uses Italian in its legislation and official communications.
+  FANTA: *Uusaren* |  na | * Vaitican* |  City |  so |  Italian |  ed |  legislation |  tan |  opisyal |  ya | * komunika* | s | yon |  to | .
+
+===== plt_Latn (balanced), 4 sentences pass the filters
+--- id 843: BPE 33 vs FANTA 23 (1.43x), 2 cuts inside words, 4 spelled spans
+  en:    They provide greater stability for the rider but can have safety concerns due to the potential for a rider's feet to get stuck in them.
+  FANTA: *Mampitombina* |  kokoa |  ny |  mpitondra |  izy |  ireo | * kanefa* |  mety | * hampidi-doza* |  ihany |  noho |  ny | * tongotry* |  ny |  mpitondra |  izay |  mety |  ho |  rai | k | itra |  ao | .
+
+
+===== ron_Latn (balanced), 2 sentences pass the filters
+--- id 886: BPE 25 vs FANTA 21 (1.19x), 2 cuts inside words, 4 spelled spans
+  en:    Searches at security checkpoints have also become far more intrusive in the post-September 11, 2001 era.
+  FANTA: *Perchezițiile* |  la | * punctele* |  de |  control |  au | * devenit* | , |  de |  asemenea | , |  mult |  mai | * intruzive* |  după |  11 |  septembr | i | e |  2001 | .
+
+
+===== sun_Latn (balanced), 3 sentences pass the filters
+--- id 44: BPE 36 vs FANTA 30 (1.20x), 3 cuts inside words, 4 spelled spans
+  en:    Duvall, who is married with two adult children, did not leave a big impression on Miller, to whom the story was related.
+  FANTA: Du | vall | , |  anu |  tos | * nikah* |  sareng |  gaduh |  dua | * murangkalih* |  nu |  tos |  ageung | , |  henteu | * ninggalkeun* |  kesan |  anu |  saé |  ka | * Miller* | , |  anu |  patal | i |  sareng |  car | ita |  éta | .
+===== sun_Latn (balanced), 3 sentences pass the filters
+--- id 985: BPE 26 vs FANTA 20 (1.30x), 2 cuts inside words, 4 spelled spans
+  en:    Cherry blossom viewing, known as hanami, has been a part of Japanese culture since the 8th century.
+  FANTA: *Ningali* |  Bunga | * Sakura* | , | * dipikanyahona* | * hanami* | , |  tos |  jadi |  bag | ian |  budaya |  Jepang |  ti |  aba | d |   | ka |  8 | .
+===== sun_Latn (balanced), 3 sentences pass the filters
+--- id 514: BPE 19 vs FANTA 15 (1.27x), 2 cuts inside words, 3 spelled spans
+  en:    We perceive the Foster Care System to be a safety zone for these children.
+  FANTA: Urang | * nganggap* |  Sistem | * Murangkalih* | * Asuh* |  janten |  zona |  aman |  jang |  baru | da | k |   | ieu | .
+
+===== swh_Latn (balanced), 6 sentences pass the filters
+--- id 41: BPE 28 vs FANTA 24 (1.17x), 7 cuts inside words, 4 spelled spans
+  en:    The 802.11n standard operates on both the 2.4Ghz and 5.0Ghz frequencies.
+  FANTA: *Kiwango* |  cha |  802 | *.11n* | * hufanya* |  kazi |  katika | * masafa* |  ya |  gi | gah | ez | i |  2 | .4 |  na |  g | i | gah | ez | i |  5 | .0 | .
+===== tam_Taml (balanced), 1 sentences pass the filters
+--- id 111: BPE 54 vs FANTA 21 (2.57x), 2 cuts inside words, 4 spelled spans
+  en:    Police said that the body appeared to have been there for about a day.
+  FANTA: அ | ந்த |  உடல் |  அ | *ங்கேயே* |  ஒரு | ந | ாள் |  மு | ழு | வது | ம் |  இரு | ந | *்ததாக* |  போல | ீஸ் | * தரப்பில்* | * கூறப்பட்டது* | .
+
+
+
+===== tgk_Cyrl (balanced), 10 sentences pass the filters
+--- id 930: BPE 35 vs FANTA 30 (1.17x), 8 cuts inside words, 4 spelled spans
+  en:    On some routes, the larger companies have their own planes, but for other routes and smaller firms there was a problem.
+  FANTA: Дар |  баъзе |  х | *атсайрҳо* |  ширка | тҳои |  бузург |  дорои |  ҳав | *опаймоҳои* |  худ |  мебошанд | , |  вал | е |  барои |  х | *атсайрҳои* |  дигар |  в | а |  ширка | тҳои | * хурд* |  ин |  як |  мушкил | ие |  буд | .
+
+===== tsn_Latn (balanced), 1 sentences pass the filters
+--- id 81: BPE 26 vs FANTA 19 (1.37x), 2 cuts inside words, 3 spelled spans
+  en:    The National Hurricane Center (NHC) says that at this point Jerry poses no threat to land.
+  FANTA: The |  National | * Hurricane* |  Center | * (NHC)* |  ba |  re |  mo |  nako |  e |  Jerry |  ga |  e |  supe | * matshoset* | s | i |  ape | .
+
+===== tso_Latn (balanced), 1 sentences pass the filters
+--- id 195: BPE 32 vs FANTA 24 (1.33x), 3 cuts inside words, 4 spelled spans
+  en:    The photographer was transported to Ronald Reagan UCLA Medical Center, where he subsequently died.
+  FANTA: *Muteki* |  wa | * swifaniso* |  u | * tleketliwile* |  ku |  ya |  le |  Ronald |  Reagan | * UCLA* |  Medical |  Center | , |  laha |  a |  fik | e | k | e |  a |   | fa | .
+
+
+
+
+
+
+
+
+
+===== vec_Latn (balanced), 1 sentences pass the filters
+--- id 144: BPE 26 vs FANTA 22 (1.18x), 2 cuts inside words, 4 spelled spans
+  en:    "This is not going to be goodbye. This is the closing of one chapter and the opening of a new one."
+  FANTA: *“No* |  sarà |  un | * addio* | . |  Que | sto |  xe |  un | * capitoło* |  che |  se |  sè | ra |  e |  uno |  novo |  che |  se | * vèrze* | .”
+
+===== war_Latn (balanced), 4 sentences pass the filters
+--- id 885: BPE 31 vs FANTA 24 (1.29x), 4 cuts inside words, 3 spelled spans
+  en:    Willingness of foreign governments to honour these documents is just as widely variable.
+  FANTA: An | * pagkaruyag* |  han |  mga |  langyaw |  nga |  gobyerno |  nga |  hatagan |  hin |  dungog |  ini |  nga |  mga | * dokumento* | * kalyap* |  nga |  na | g | ba | ba | g | -o | .
+===== yor_Latn (balanced), 8 sentences pass the filters
+--- id 144: BPE 23 vs FANTA 20 (1.15x), 3 cuts inside words, 3 spelled spans
+  en:    "This is not going to be goodbye. This is the closing of one chapter and the opening of a new one."
+  FANTA: *“Eyi* |  kii |  se |  o |  d | i |  gba | . |  Ey | i |  je |  ipari | * abala* |  kan |  ati |  ib | ere | * titu* | .”
+
+
+

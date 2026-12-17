@@ -1,0 +1,1066 @@
+{
+  "baseline": {
+    "morphology_heldout": {
+      "aym": {
+        "med": 0.9508101851851853,
+        "consistency_f1": 0.05285118219749653,
+        "precision": 0.15447154471544716,
+        "recall": 0.031879194630872486,
+        "n_words": 576,
+        "source": "unimorph_aligned_approx"
+      },
+      "cat_Latn": {
+        "med": 0.9961864406779661,
+        "consistency_f1": 0.009404388714733541,
+        "precision": 0.0625,
+        "recall": 0.005084745762711864,
+        "n_words": 590,
+        "source": "morphynet"
+      },
+      "ces_Latn": {
+        "med": 1.0,
+        "consistency_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "n_words": 625,
+        "source": "morphynet"
+      },
+      "cni": {
+        "med": 0.49498327759197325,
+        "consistency_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "n_words": 598,
+        "source": "unimorph_aligned_approx"
+      },
+      "deu_Latn": {
+        "med": 0.9983552631578947,
+        "consistency_f1": 0.0022573363431151244,
+        "precision": 0.004166666666666667,
+        "recall": 0.0015479876160990713,
+        "n_words": 608,
+        "source": "morphynet"
+      },
+      "eng_Latn": {
+        "med": 0.8385837372105546,
+        "consistency_f1": 0.03218390804597701,
+        "precision": 0.1917808219178082,
+        "recall": 0.01756587202007528,
+        "n_words": 619,
+        "source": "sigmorphon2022segmentation"
+      },
+      "fin_Latn": {
+        "med": 0.9666145018257696,
+        "consistency_f1": 0.07399794450154162,
+        "precision": 0.5217391304347826,
+        "recall": 0.03982300884955752,
+        "n_words": 639,
+        "source": "morphynet"
+      },
+      "fra_Latn": {
+        "med": 0.9931542917324907,
+        "consistency_f1": 0.014727540500736375,
+        "precision": 0.10869565217391304,
+        "recall": 0.007898894154818325,
+        "n_words": 633,
+        "source": "morphynet"
+      },
+      "hun_Latn": {
+        "med": 0.9739751887810142,
+        "consistency_f1": 0.02902557014512785,
+        "precision": 0.2625,
+        "recall": 0.015362106803218726,
+        "n_words": 618,
+        "source": "sigmorphon2022segmentation"
+      },
+      "ita_Latn": {
+        "med": 1.0,
+        "consistency_f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "n_words": 625,
+        "source": "morphynet"
+      },
+      "khk_Cyrl": {
+        "med": 0.9925554187192117,
+        "consistency_f1": 0.04732690622261174,
+        "precision": 0.0481283422459893,
+        "recall": 0.04655172413793104,
+        "n_words": 580,
+        "source": "morphynet"
+      },
+      "por_Latn_braz1246": {
+        "med": 0.9938336242001164,
+        "consistency_f1": 0.016233766233766232,
+        "precision": 0.11627906976744186,
+        "recall": 0.008726003490401396,
+        "n_words": 573,
+        "source": "morphynet"
+      },
+      "rus_Cyrl": {
+        "med": 0.9982578397212544,
+        "consistency_f1": 0.002244668911335578,
+        "precision": 0.015503875968992248,
+        "recall": 0.0012099213551119178,
+        "n_words": 574,
+        "source": "sigmorphon2022segmentation"
+      },
+      "shp": {
+        "med": 0.7443211833069202,
+        "consistency_f1": 0.035650623885918,
+        "precision": 0.14084507042253522,
+        "recall": 0.02040816326530612,
+        "n_words": 631,
+        "source": "unimorph_aligned_approx"
+      },
+      "spa_Latn": {
+        "med": 0.979381443298969,
+        "consistency_f1": 0.03908794788273616,
+        "precision": 0.375,
+        "recall": 0.020618556701030927,
+        "n_words": 582,
+        "source": "morphynet"
+      },
+      "swe_Latn": {
+        "med": 0.9531502423263328,
+        "consistency_f1": 0.07389749702026222,
+        "precision": 0.36470588235294116,
+        "recall": 0.04111405835543767,
+        "n_words": 619,
+        "source": "morphynet"
+      }
+    },
+    "mean": {
+      "med": 0.9296351648584783,
+      "consistency_f1": 0.026805580037834873
+    },
+    "diagnostic": {
+      "isolated": {
+        "per_language": {
+          "aym": {
+            "n_words": 566,
+            "ranking": {
+              "top1": 0.1169445262928946,
+              "top1_chance": 0.10094633420345331,
+              "mrr": 0.1990872092106653,
+              "mrr_chance": 0.2875558752188359,
+              "auroc": 0.5086260680790144,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.031879194630872486,
+              "precision": 0.15447154471544716,
+              "share_words_cut": 0.19964664310954064,
+              "cuts_per_word": 0.21731448763250882,
+              "gold_per_word": 1.0530035335689045
+            },
+            "mass": {
+              "mass_in_word_mean": 0.21677942663536476,
+              "expected_gold_per_word": 1.0530035335689045,
+              "max_p_mean": 0.19911158211239657,
+              "max_p_median": 0.0,
+              "max_p_p90": 1.0,
+              "p_at_gold_mean": 0.0313710662342558,
+              "p_at_other_mean": 0.01786634598866174
+            }
+          },
+          "cat_Latn": {
+            "n_words": 590,
+            "ranking": {
+              "top1": 0.13247824278856182,
+              "top1_chance": 0.13830747476186162,
+              "mrr": 0.24103425432438394,
+              "mrr_chance": 0.35583385688522445,
+              "auroc": 0.4970422139066207,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.005084745762711864,
+              "precision": 0.0625,
+              "share_words_cut": 0.07796610169491526,
+              "cuts_per_word": 0.08135593220338982,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.08135597061044159,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.07796614010196702,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.005084745762711864,
+              "p_at_other_mean": 0.010845992446411313
+            }
+          },
+          "ces_Latn": {
+            "n_words": 625,
+            "ranking": {
+              "top1": 0.12219718595580664,
+              "top1_chance": 0.12976370388232458,
+              "mrr": 0.22617628410804883,
+              "mrr_chance": 0.342882915532465,
+              "auroc": 0.4956176534576534,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "share_words_cut": 0.0752,
+              "cuts_per_word": 0.0768,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.072,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.0704,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.0,
+              "p_at_other_mean": 0.009727626459143969
+            }
+          },
+          "cni": {
+            "n_words": 279,
+            "ranking": {
+              "top1": 0.13035075992273304,
+              "top1_chance": 0.13107061951356033,
+              "mrr": 0.2228153754086708,
+              "mrr_chance": 0.3398310696637192,
+              "auroc": 0.4998747717833739,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "share_words_cut": 0.03225806451612903,
+              "cuts_per_word": 0.03225806451612903,
+              "gold_per_word": 1.043010752688172
+            },
+            "mass": {
+              "mass_in_word_mean": 0.03225806457704592,
+              "expected_gold_per_word": 1.043010752688172,
+              "max_p_mean": 0.03225806457704592,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 5.840485483559795e-11,
+              "p_at_other_mean": 0.004061371841155234
+            }
+          },
+          "deu_Latn": {
+            "n_words": 594,
+            "ranking": {
+              "top1": 0.09387641047251861,
+              "top1_chance": 0.13609897837467652,
+              "mrr": 0.21668276997112193,
+              "mrr_chance": 0.34818911938273506,
+              "auroc": 0.4766452753195177,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0015479876160990713,
+              "precision": 0.004424778761061947,
+              "share_words_cut": 0.3686868686868687,
+              "cuts_per_word": 0.38047138047138046,
+              "gold_per_word": 1.0875420875420876
+            },
+            "mass": {
+              "mass_in_word_mean": 0.38047533021146346,
+              "expected_gold_per_word": 1.0875420875420876,
+              "max_p_mean": 0.36869081842695167,
+              "max_p_median": 0.0,
+              "max_p_p90": 1.0,
+              "p_at_gold_mean": 0.0015479876160990713,
+              "p_at_other_mean": 0.049538165157553785
+            }
+          },
+          "eng_Latn": {
+            "n_words": 327,
+            "ranking": {
+              "top1": 0.1463781447037618,
+              "top1_chance": 0.1607350204138485,
+              "mrr": 0.2233276347685414,
+              "mrr_chance": 0.379827128592972,
+              "auroc": 0.4938854907959063,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.006802721088435374,
+              "precision": 0.06521739130434782,
+              "share_words_cut": 0.13149847094801223,
+              "cuts_per_word": 0.14067278287461774,
+              "gold_per_word": 1.348623853211009
+            },
+            "mass": {
+              "mass_in_word_mean": 0.14067278287461774,
+              "expected_gold_per_word": 1.348623853211009,
+              "max_p_mean": 0.13149847094801223,
+              "max_p_median": 0.0,
+              "max_p_p90": 1.0,
+              "p_at_gold_mean": 0.006802721088435374,
+              "p_at_other_mean": 0.017373737373737375
+            }
+          },
+          "fin_Latn": {
+            "n_words": 639,
+            "ranking": {
+              "top1": 0.1917157167502376,
+              "top1_chance": 0.15195376595542295,
+              "mrr": 0.24119871198939585,
+              "mrr_chance": 0.365530575820305,
+              "auroc": 0.5175801072514687,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.03982300884955752,
+              "precision": 0.5217391304347826,
+              "share_words_cut": 0.10015649452269171,
+              "cuts_per_word": 0.107981220657277,
+              "gold_per_word": 1.4147104851330203
+            },
+            "mass": {
+              "mass_in_word_mean": 0.10172857294127481,
+              "expected_gold_per_word": 1.4147104851330203,
+              "max_p_mean": 0.09546879203360657,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0004683224833570421,
+              "p_at_gold_mean": 0.03982700635442114,
+              "p_at_other_mean": 0.005457460362265315
+            }
+          },
+          "fra_Latn": {
+            "n_words": 633,
+            "ranking": {
+              "top1": 0.12723133376974735,
+              "top1_chance": 0.12661490175521106,
+              "mrr": 0.22755091413807832,
+              "mrr_chance": 0.33559511868392766,
+              "auroc": 0.5006146258515927,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.007898894154818325,
+              "precision": 0.10869565217391304,
+              "share_words_cut": 0.06951026856240126,
+              "cuts_per_word": 0.07266982622432859,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.07266982622432859,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.06951026856240126,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.007898894154818325,
+              "p_at_other_mean": 0.008246178600160902
+            }
+          },
+          "hun_Latn": {
+            "n_words": 371,
+            "ranking": {
+              "top1": 0.2161859909738207,
+              "top1_chance": 0.21613101296379272,
+              "mrr": 0.21930935400805973,
+              "mrr_chance": 0.44192260709964815,
+              "auroc": 0.5004583130256985,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.010471204188481676,
+              "precision": 0.20512820512820512,
+              "share_words_cut": 0.10512129380053908,
+              "cuts_per_word": 0.10512129380053908,
+              "gold_per_word": 2.059299191374663
+            },
+            "mass": {
+              "mass_in_word_mean": 0.10512129380053908,
+              "expected_gold_per_word": 2.059299191374663,
+              "max_p_mean": 0.10512129380053908,
+              "max_p_median": 0.0,
+              "max_p_p90": 1.0,
+              "p_at_gold_mean": 0.010471204188481676,
+              "p_at_other_mean": 0.010938602681721948
+            }
+          },
+          "ita_Latn": {
+            "n_words": 625,
+            "ranking": {
+              "top1": 0.08766643536030533,
+              "top1_chance": 0.09434250595637593,
+              "mrr": 0.17096111600817482,
+              "mrr_chance": 0.27978761101882677,
+              "auroc": 0.4963619846819847,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "share_words_cut": 0.0816,
+              "cuts_per_word": 0.0816,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.0816,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.0816,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.0,
+              "p_at_other_mean": 0.008144362823379112
+            }
+          },
+          "khk_Cyrl": {
+            "n_words": 580,
+            "ranking": {
+              "top1": 0.1411472244230865,
+              "top1_chance": 0.1419114888942475,
+              "mrr": 0.25796462299251344,
+              "mrr_chance": 0.3633839648490658,
+              "auroc": 0.5009666243717967,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.04655172413793104,
+              "precision": 0.0481283422459893,
+              "share_words_cut": 0.33620689655172414,
+              "cuts_per_word": 0.9672413793103448,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.3551724136071682,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.18275862050371994,
+              "max_p_median": 0.0,
+              "max_p_p90": 1.0,
+              "p_at_gold_mean": 0.04655172413793104,
+              "p_at_other_mean": 0.046529763424007685
+            }
+          },
+          "por_Latn_braz1246": {
+            "n_words": 573,
+            "ranking": {
+              "top1": 0.13671851950647762,
+              "top1_chance": 0.13618950686243572,
+              "mrr": 0.24168670708391585,
+              "mrr_chance": 0.3528211741618461,
+              "auroc": 0.5007583784743471,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.008726003490401396,
+              "precision": 0.11627906976744186,
+              "share_words_cut": 0.06108202443280977,
+              "cuts_per_word": 0.07504363001745201,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.07155325672978868,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.05759162303664921,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.008726031598898629,
+              "p_at_other_mean": 0.00881704628949302
+            }
+          },
+          "rus_Cyrl": {
+            "n_words": 61,
+            "ranking": {
+              "top1": 0.17239052600672658,
+              "top1_chance": 0.17239052600672658,
+              "mrr": 0.25275412201641706,
+              "mrr_chance": 0.3989689925312251,
+              "auroc": 0.5,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "share_words_cut": 0.22950819672131148,
+              "cuts_per_word": 0.2786885245901639,
+              "gold_per_word": 1.180327868852459
+            },
+            "mass": {
+              "mass_in_word_mean": 0.0,
+              "expected_gold_per_word": 1.180327868852459,
+              "max_p_mean": 0.0,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.0,
+              "p_at_other_mean": 0.0
+            }
+          },
+          "shp": {
+            "n_words": 470,
+            "ranking": {
+              "top1": 0.1651101380888615,
+              "top1_chance": 0.16113371852733555,
+              "mrr": 0.27788764427062296,
+              "mrr_chance": 0.388654474132764,
+              "auroc": 0.5029457569617144,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.02040816326530612,
+              "precision": 0.15873015873015872,
+              "share_words_cut": 0.12340425531914893,
+              "cuts_per_word": 0.13404255319148936,
+              "gold_per_word": 1.0425531914893618
+            },
+            "mass": {
+              "mass_in_word_mean": 0.1340425531923799,
+              "expected_gold_per_word": 1.0425531914893618,
+              "max_p_mean": 0.12340425532003947,
+              "max_p_median": 0.0,
+              "max_p_p90": 1.0,
+              "p_at_gold_mean": 0.020408163265338647,
+              "p_at_other_mean": 0.018282166264367926
+            }
+          },
+          "spa_Latn": {
+            "n_words": 582,
+            "ranking": {
+              "top1": 0.11841504388981328,
+              "top1_chance": 0.10316358095793798,
+              "mrr": 0.20274778480509226,
+              "mrr_chance": 0.29667089719945333,
+              "auroc": 0.5083968389380761,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.020618556701030927,
+              "precision": 0.375,
+              "share_words_cut": 0.054982817869415807,
+              "cuts_per_word": 0.054982817869415807,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.05498140282237653,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.05498140282237653,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.020618556701030927,
+              "p_at_other_mean": 0.003745865600790998
+            }
+          },
+          "swe_Latn": {
+            "n_words": 619,
+            "ranking": {
+              "top1": 0.20267061515042128,
+              "top1_chance": 0.1726646491186071,
+              "mrr": 0.2865027145555512,
+              "mrr_chance": 0.3998591673400309,
+              "auroc": 0.5176302919840885,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.04111405835543767,
+              "precision": 0.36470588235294116,
+              "share_words_cut": 0.12439418416801293,
+              "cuts_per_word": 0.13731825525040386,
+              "gold_per_word": 1.2180936995153473
+            },
+            "mass": {
+              "mass_in_word_mean": 0.1340882487040098,
+              "expected_gold_per_word": 1.2180936995153473,
+              "max_p_mean": 0.12116417762161882,
+              "max_p_median": 0.0,
+              "max_p_p90": 1.0,
+              "p_at_gold_mean": 0.04111405835543767,
+              "p_at_other_mean": 0.01300340733878021
+            }
+          }
+        },
+        "mean": {
+          "n_words": 508.375,
+          "ranking": {
+            "top1": 0.1438423008784859,
+            "top1_chance": 0.14208861175923862,
+            "mrr": 0.23173045122870337,
+            "mrr_chance": 0.3548321592570653,
+            "auroc": 0.5010877746801784,
+            "auroc_chance": 0.5
+          },
+          "hard_cut": {
+            "recall": 0.015057891390067716,
+            "precision": 0.13656375972589305,
+            "share_words_cut": 0.13570141130647007,
+            "cuts_per_word": 0.18397263428809002,
+            "gold_per_word": 1.152947791460939
+          },
+          "mass": {
+            "mass_in_word_mean": 0.12715619643317494,
+            "expected_gold_per_word": 1.152947791460939,
+            "max_p_mean": 0.11072034436670777,
+            "max_p_median": 0.0,
+            "max_p_p90": 0.4375292701552098,
+            "p_at_gold_mean": 0.015026384969766564,
+            "p_at_other_mean": 0.014536130790726909
+          }
+        }
+      },
+      "context": {
+        "per_language": {
+          "aym": {
+            "n_words": 566,
+            "ranking": {
+              "top1": 0.10951909588367705,
+              "top1_chance": 0.10094633420345331,
+              "mrr": 0.18404821766060814,
+              "mrr_chance": 0.2875558752188359,
+              "auroc": 0.5052716376154851,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.013422818791946308,
+              "precision": 0.25,
+              "share_words_cut": 0.04240282685512368,
+              "cuts_per_word": 0.05653710247349823,
+              "gold_per_word": 1.0530035335689045
+            },
+            "mass": {
+              "mass_in_word_mean": 0.05610030194474615,
+              "expected_gold_per_word": 1.0530035335689045,
+              "max_p_mean": 0.04240282685512368,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.013422818791946308,
+              "p_at_other_mean": 0.004080530991363394
+            }
+          },
+          "cat_Latn": {
+            "n_words": 590,
+            "ranking": {
+              "top1": 0.14570047253621532,
+              "top1_chance": 0.13830747476186162,
+              "mrr": 0.24659882158386645,
+              "mrr_chance": 0.35583385688522445,
+              "auroc": 0.5041525423728813,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.00847457627118644,
+              "precision": 0.8333333333333334,
+              "share_words_cut": 0.010169491525423728,
+              "cuts_per_word": 0.010169491525423728,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.010169491525423728,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.010169491525423728,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.00847457627118644,
+              "p_at_other_mean": 0.00024102193299590263
+            }
+          },
+          "ces_Latn": {
+            "n_words": 625,
+            "ranking": {
+              "top1": 0.13647110314972383,
+              "top1_chance": 0.12976370388232458,
+              "mrr": 0.2344075062192709,
+              "mrr_chance": 0.342882915532465,
+              "auroc": 0.5052374514374515,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0112,
+              "precision": 0.4375,
+              "share_words_cut": 0.0128,
+              "cuts_per_word": 0.0256,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.0192,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.0128,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.0112,
+              "p_at_other_mean": 0.00108084738434933
+            }
+          },
+          "cni": {
+            "n_words": 279,
+            "ranking": {
+              "top1": 0.13079490956043105,
+              "top1_chance": 0.13107061951356033,
+              "mrr": 0.22076121690289938,
+              "mrr_chance": 0.3398310696637192,
+              "auroc": 0.4998506571087217,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "share_words_cut": 0.0035842293906810036,
+              "cuts_per_word": 0.0035842293906810036,
+              "gold_per_word": 1.043010752688172
+            },
+            "mass": {
+              "mass_in_word_mean": 0.0035842293906810036,
+              "expected_gold_per_word": 1.043010752688172,
+              "max_p_mean": 0.0035842293906810036,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.0,
+              "p_at_other_mean": 0.0004512635379061372
+            }
+          },
+          "deu_Latn": {
+            "n_words": 594,
+            "ranking": {
+              "top1": 0.11346731106089396,
+              "top1_chance": 0.13609897837467652,
+              "mrr": 0.21991575235591654,
+              "mrr_chance": 0.34818911938273506,
+              "auroc": 0.48746547831143794,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0015479876160990713,
+              "precision": 0.00684931506849315,
+              "share_words_cut": 0.24579124579124578,
+              "cuts_per_word": 0.24579124579124578,
+              "gold_per_word": 1.0875420875420876
+            },
+            "mass": {
+              "mass_in_word_mean": 0.24579124579124578,
+              "expected_gold_per_word": 1.0875420875420876,
+              "max_p_mean": 0.24579124579124578,
+              "max_p_median": 0.0,
+              "max_p_p90": 1.0,
+              "p_at_gold_mean": 0.0015479876160990713,
+              "p_at_other_mean": 0.03192426243945398
+            }
+          },
+          "eng_Latn": {
+            "n_words": 327,
+            "ranking": {
+              "top1": 0.16390841005512805,
+              "top1_chance": 0.1607350204138485,
+              "mrr": 0.22484417390330985,
+              "mrr_chance": 0.379827128592972,
+              "auroc": 0.501119484491044,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0045351473922902496,
+              "precision": 0.3333333333333333,
+              "share_words_cut": 0.01834862385321101,
+              "cuts_per_word": 0.01834862385321101,
+              "gold_per_word": 1.348623853211009
+            },
+            "mass": {
+              "mass_in_word_mean": 0.01834862385321101,
+              "expected_gold_per_word": 1.348623853211009,
+              "max_p_mean": 0.01834862385321101,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.0045351473922902496,
+              "p_at_other_mean": 0.0016161616161616162
+            }
+          },
+          "fin_Latn": {
+            "n_words": 639,
+            "ranking": {
+              "top1": 0.15263315090710838,
+              "top1_chance": 0.15195376595542295,
+              "mrr": 0.19969332987368513,
+              "mrr_chance": 0.365530575820305,
+              "auroc": 0.5004525013327831,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0011061946902654867,
+              "precision": 0.2,
+              "share_words_cut": 0.00782472613458529,
+              "cuts_per_word": 0.00782472613458529,
+              "gold_per_word": 1.4147104851330203
+            },
+            "mass": {
+              "mass_in_word_mean": 0.00782472613458529,
+              "expected_gold_per_word": 1.4147104851330203,
+              "max_p_mean": 0.00782472613458529,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.0011061946902654867,
+              "p_at_other_mean": 0.0007527286413248024
+            }
+          },
+          "fra_Latn": {
+            "n_words": 633,
+            "ranking": {
+              "top1": 0.137997384464708,
+              "top1_chance": 0.12661490175521106,
+              "mrr": 0.2332237787390165,
+              "mrr_chance": 0.33559511868392766,
+              "auroc": 0.5070910527071665,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.01579778830963665,
+              "precision": 0.5263157894736842,
+              "share_words_cut": 0.026856240126382307,
+              "cuts_per_word": 0.030015797788309637,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.030015797788309637,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.026856240126382307,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.01579778830963665,
+              "p_at_other_mean": 0.0018101367658889783
+            }
+          },
+          "hun_Latn": {
+            "n_words": 371,
+            "ranking": {
+              "top1": 0.21126416078244875,
+              "top1_chance": 0.21613101296379272,
+              "mrr": 0.20820663845736057,
+              "mrr_chance": 0.44192260709964815,
+              "auroc": 0.49981110159681585,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.009162303664921465,
+              "precision": 0.1590909090909091,
+              "share_words_cut": 0.06199460916442048,
+              "cuts_per_word": 0.11859838274932614,
+              "gold_per_word": 2.059299191374663
+            },
+            "mass": {
+              "mass_in_word_mean": 0.09703504043126684,
+              "expected_gold_per_word": 2.059299191374663,
+              "max_p_mean": 0.05929919137466307,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.009162303664921465,
+              "p_at_other_mean": 0.010232886379675371
+            }
+          },
+          "ita_Latn": {
+            "n_words": 625,
+            "ranking": {
+              "top1": 0.09352660852047849,
+              "top1_chance": 0.09434250595637593,
+              "mrr": 0.171724962880257,
+              "mrr_chance": 0.27978761101882677,
+              "auroc": 0.4995025108225108,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "share_words_cut": 0.0096,
+              "cuts_per_word": 0.0096,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.009600000000529072,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.0096,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.0,
+              "p_at_other_mean": 0.0009581603322150544
+            }
+          },
+          "khk_Cyrl": {
+            "n_words": 580,
+            "ranking": {
+              "top1": 0.12766258167120237,
+              "top1_chance": 0.1419114888942475,
+              "mrr": 0.24428531681774449,
+              "mrr_chance": 0.3633839648490658,
+              "auroc": 0.48647120838931185,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.008620689655172414,
+              "precision": 0.010869565217391304,
+              "share_words_cut": 0.3086206896551724,
+              "cuts_per_word": 0.7931034482758621,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.318921809566432,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.15172413793103448,
+              "max_p_median": 0.0,
+              "max_p_p90": 1.0,
+              "p_at_gold_mean": 0.008620689655172414,
+              "p_at_other_mean": 0.046783116596966615
+            }
+          },
+          "por_Latn_braz1246": {
+            "n_words": 573,
+            "ranking": {
+              "top1": 0.14293975125126956,
+              "top1_chance": 0.13618950686243572,
+              "mrr": 0.24376377344339673,
+              "mrr_chance": 0.3528211741618461,
+              "auroc": 0.5046751326528813,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.010471204188481676,
+              "precision": 0.46153846153846156,
+              "share_words_cut": 0.017452006980802792,
+              "cuts_per_word": 0.02268760907504363,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.02268760907504363,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.017452006980802792,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.010471204188481676,
+              "p_at_other_mean": 0.0017144256674014205
+            }
+          },
+          "rus_Cyrl": {
+            "n_words": 61,
+            "ranking": {
+              "top1": 0.17034134567885773,
+              "top1_chance": 0.17239052600672658,
+              "mrr": 0.25238982329146264,
+              "mrr_chance": 0.3989689925312251,
+              "auroc": 0.49882903981264637,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "share_words_cut": 0.21311475409836064,
+              "cuts_per_word": 0.26229508196721313,
+              "gold_per_word": 1.180327868852459
+            },
+            "mass": {
+              "mass_in_word_mean": 0.01639344262295082,
+              "expected_gold_per_word": 1.180327868852459,
+              "max_p_mean": 0.01639344262295082,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.0,
+              "p_at_other_mean": 0.002564102564102564
+            }
+          },
+          "shp": {
+            "n_words": 470,
+            "ranking": {
+              "top1": 0.1627826546975483,
+              "top1_chance": 0.16113371852733555,
+              "mrr": 0.2656422064932703,
+              "mrr_chance": 0.388654474132764,
+              "auroc": 0.5009456264775414,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.0020408163265306124,
+              "precision": 0.5,
+              "share_words_cut": 0.00425531914893617,
+              "cuts_per_word": 0.00425531914893617,
+              "gold_per_word": 1.0425531914893618
+            },
+            "mass": {
+              "mass_in_word_mean": 0.00425531914893617,
+              "expected_gold_per_word": 1.0425531914893618,
+              "max_p_mean": 0.00425531914893617,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.0020408163265306124,
+              "p_at_other_mean": 0.00034494653328734045
+            }
+          },
+          "spa_Latn": {
+            "n_words": 582,
+            "ranking": {
+              "top1": 0.10716108061468886,
+              "top1_chance": 0.10316358095793798,
+              "mrr": 0.19038211019714962,
+              "mrr_chance": 0.29667089719945333,
+              "auroc": 0.5021931080565102,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.005154639175257732,
+              "precision": 0.375,
+              "share_words_cut": 0.013745704467353952,
+              "cuts_per_word": 0.013745704467353952,
+              "gold_per_word": 1.0
+            },
+            "mass": {
+              "mass_in_word_mean": 0.013745704467353952,
+              "expected_gold_per_word": 1.0,
+              "max_p_mean": 0.013745704467353952,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.005154639175257732,
+              "p_at_other_mean": 0.0009365049634763064
+            }
+          },
+          "swe_Latn": {
+            "n_words": 619,
+            "ranking": {
+              "top1": 0.17474183059805032,
+              "top1_chance": 0.1726646491186071,
+              "mrr": 0.25289289147504485,
+              "mrr_chance": 0.3998591673400309,
+              "auroc": 0.5008500855633328,
+              "auroc_chance": 0.5
+            },
+            "hard_cut": {
+              "recall": 0.002652519893899204,
+              "precision": 0.2857142857142857,
+              "share_words_cut": 0.011308562197092083,
+              "cuts_per_word": 0.011308562197092083,
+              "gold_per_word": 1.2180936995153473
+            },
+            "mass": {
+              "mass_in_word_mean": 0.011308562197092083,
+              "expected_gold_per_word": 1.2180936995153473,
+              "max_p_mean": 0.011308562197092083,
+              "max_p_median": 0.0,
+              "max_p_p90": 0.0,
+              "p_at_gold_mean": 0.002652519893899204,
+              "p_at_other_mean": 0.001250312578144536
+            }
+          }
+        },
+        "mean": {
+          "n_words": 508.375,
+          "ranking": {
+            "top1": 0.14255699071452688,
+            "top1_chance": 0.14208861175923862,
+            "mrr": 0.2245487825183912,
+            "mrr_chance": 0.3548321592570653,
+            "auroc": 0.5002449136717826,
+            "auroc_chance": 0.5
+          },
+          "hard_cut": {
+            "recall": 0.005886667873480457,
+            "precision": 0.2737215620481182,
+            "share_words_cut": 0.06299181433679946,
+            "cuts_per_word": 0.10209158280236137,
+            "gold_per_word": 1.152947791460939
+          },
+          "mass": {
+            "mass_in_word_mean": 0.05531136899611295,
+            "expected_gold_per_word": 1.152947791460939,
+            "max_p_mean": 0.040722234274967885,
+            "max_p_median": 0.0,
+            "max_p_p90": 0.125,
+            "p_at_gold_mean": 0.005886667873480457,
+            "p_at_other_mean": 0.006671338057794584
+          }
+        }
+      }
+    }
+  }
+}

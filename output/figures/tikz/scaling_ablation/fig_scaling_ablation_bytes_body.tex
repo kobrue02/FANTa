@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+\begin{axis}[
+  xlabel={Text seen (GB)}, ylabel={Pooled bits per byte (held-out)}, xmode=log,
+  xtick={10.517,10.518,21.035,21.035,31.547,31.548}, xticklabels={11,11,21,21,32,32}, minor xtick={},
+]
+\addplot[hs bpe, mark=*] coordinates {(10.5176,1.1353) (21.0353,1.0343) (31.5483,0.9936)};
+\addlegendentry{BPE}
+\addplot[hs ours, mark=*] coordinates {(10.5174,1.4501) (21.0349,1.2804) (31.5465,1.2129)};
+\addlegendentry{FANTa}
+\end{axis}
+\end{tikzpicture}

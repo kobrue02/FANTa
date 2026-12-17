@@ -1,0 +1,197 @@
+{
+  "label": "bpe_final_lm_xnli",
+  "tasks": [
+    "xnli"
+  ],
+  "checkpoint": "checkpoints/pretrain_mix52b_bpe128k/final.pt",
+  "system": "bpe",
+  "tokenizer_checkpoint": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/tokenizers/bpe_128k.json",
+  "num_fewshot": 8,
+  "results": {
+    "xnli_ar": {
+      "name": "xnli_ar",
+      "alias": "xnli_ar",
+      "sample_len": 1000,
+      "acc,none": 0.337,
+      "acc_stderr,none": 0.014955087918653461
+    },
+    "xnli_bg": {
+      "name": "xnli_bg",
+      "alias": "xnli_bg",
+      "sample_len": 1000,
+      "acc,none": 0.369,
+      "acc_stderr,none": 0.015266698139154782
+    },
+    "xnli_de": {
+      "name": "xnli_de",
+      "alias": "xnli_de",
+      "sample_len": 1000,
+      "acc,none": 0.396,
+      "acc_stderr,none": 0.015473313265859495
+    },
+    "xnli_el": {
+      "name": "xnli_el",
+      "alias": "xnli_el",
+      "sample_len": 1000,
+      "acc,none": 0.334,
+      "acc_stderr,none": 0.014922019523732928
+    },
+    "xnli_en": {
+      "name": "xnli_en",
+      "alias": "xnli_en",
+      "sample_len": 1000,
+      "acc,none": 0.442,
+      "acc_stderr,none": 0.015712507211864152
+    },
+    "xnli_es": {
+      "name": "xnli_es",
+      "alias": "xnli_es",
+      "sample_len": 1000,
+      "acc,none": 0.405,
+      "acc_stderr,none": 0.01553113699045296
+    },
+    "xnli_fr": {
+      "name": "xnli_fr",
+      "alias": "xnli_fr",
+      "sample_len": 1000,
+      "acc,none": 0.39,
+      "acc_stderr,none": 0.01543172505386673
+    },
+    "xnli_hi": {
+      "name": "xnli_hi",
+      "alias": "xnli_hi",
+      "sample_len": 1000,
+      "acc,none": 0.353,
+      "acc_stderr,none": 0.015120172605483696
+    },
+    "xnli_ru": {
+      "name": "xnli_ru",
+      "alias": "xnli_ru",
+      "sample_len": 1000,
+      "acc,none": 0.374,
+      "acc_stderr,none": 0.015308767369006505
+    },
+    "xnli_sw": {
+      "name": "xnli_sw",
+      "alias": "xnli_sw",
+      "sample_len": 1000,
+      "acc,none": 0.361,
+      "acc_stderr,none": 0.015195720118175049
+    },
+    "xnli_th": {
+      "name": "xnli_th",
+      "alias": "xnli_th",
+      "sample_len": 1000,
+      "acc,none": 0.355,
+      "acc_stderr,none": 0.015139491543780598
+    },
+    "xnli_tr": {
+      "name": "xnli_tr",
+      "alias": "xnli_tr",
+      "sample_len": 1000,
+      "acc,none": 0.358,
+      "acc_stderr,none": 0.015167928865407633
+    },
+    "xnli_ur": {
+      "name": "xnli_ur",
+      "alias": "xnli_ur",
+      "sample_len": 1000,
+      "acc,none": 0.352,
+      "acc_stderr,none": 0.015110404505648562
+    },
+    "xnli_vi": {
+      "name": "xnli_vi",
+      "alias": "xnli_vi",
+      "sample_len": 1000,
+      "acc,none": 0.37,
+      "acc_stderr,none": 0.015275252316519466
+    },
+    "xnli_zh": {
+      "name": "xnli_zh",
+      "alias": "xnli_zh",
+      "sample_len": 1000,
+      "acc,none": 0.345,
+      "acc_stderr,none": 0.015039986742055365
+    },
+    "xnli": {
+      "alias": "xnli",
+      "name": "xnli",
+      "sample_len": 15000,
+      "acc,none": 0.3694,
+      "acc_stderr,none": 0.003936197302570124,
+      "sample_count": {
+        "acc,none": 15000
+      }
+    }
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-27T12:45:52+00:00",
+    "git": {
+      "commit": "f3fbb0f112c8a46f53e91383c8aba16ded7e02cd",
+      "branch": "main",
+      "dirty": false,
+      "untracked": 127
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/pretrain_mix52b_bpe128k/final.pt",
+      "sha256": "1cf03e5695b7ab93a917c9d7250453f8b170ed45d5ecb9a932d8202f021905f9",
+      "size_bytes": 38321264363
+    },
+    "vocab_json": null,
+    "lineage": null,
+    "wandb": {
+      "run_id": "iirbj70c",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/iirbj70c",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "8020134",
+      "job_name": "bpe_final_lm_xnli",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n916",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": null,
+      "benchmarks": [
+        "xnli"
+      ],
+      "num_fewshot": 8,
+      "limit": 1000
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7935958/shard_data",
+        "schema_version": 1,
+        "spec_name": null,
+        "spec_hash": null,
+        "spec_role": null,
+        "git_commit": null,
+        "tokenizer_checkpoint_sha256": null,
+        "vocab_json_sha256": null,
+        "vocab_size": 128001,
+        "total_tokens": 51832488404,
+        "num_docs": 88172528,
+        "per_source": null
+      },
+      "spec_hash": null,
+      "git": {
+        "commit": "9699e6a8eb4d062ca64ff15998ba788db09c60e9",
+        "branch": "main",
+        "dirty": false,
+        "untracked": 127
+      },
+      "step": 49432,
+      "vocab_json": null
+    },
+    "lineage_notes": [
+      "model's training shards_meta not available: tokenizer/vocab not verified against the training data"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+% slices as mean [95% CI] over items (accuracy / margin in bits)
+% FANTA step 11000 capital zero: n=90 acc +0.47 [+0.37, +0.57] margin -1.26 [-2.88, +0.35]
+% FANTA step 11000 capital few: n=88 acc +0.70 [+0.61, +0.80] margin +1.45 [-0.61, +3.37]
+% FANTA step 11000 spelling zero: n=90 acc +1.00 [+0.99, +1.00] margin +20.82 [+19.29, +22.43]
+% FANTA step 15000 capital zero: n=90 acc +0.70 [+0.60, +0.79] margin +2.67 [+1.01, +4.31]
+% FANTA step 15000 capital few: n=88 acc +0.75 [+0.66, +0.84] margin +3.54 [+1.54, +5.36]
+% FANTA step 15000 spelling zero: n=90 acc +1.00 [+1.00, +1.00] margin +24.70 [+22.83, +26.66]
+% BPE final capital zero: n=90 acc +1.00 [+1.00, +1.00] margin +12.88 [+12.08, +13.66]
+% BPE final capital few: n=88 acc +1.00 [+1.00, +1.00] margin +14.47 [+13.65, +15.27]
+% BPE final spelling zero: n=90 acc +1.00 [+1.00, +1.00] margin +34.24 [+32.53, +35.83]

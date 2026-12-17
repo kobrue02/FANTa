@@ -1,0 +1,11 @@
+systems:
+  - name: bpe
+    checkpoint: checkpoints/bpe_50k.json
+  - name: fanta
+    checkpoint: checkpoints/fanta_6284655.pt
+  - name: manta
+    checkpoint: checkpoints/manta_6269684.pt
+  - name: parity_bpe
+    checkpoint: checkpoints/parity_bpe_6370066.json
+output_dir: results
+combined_output: output/results/own_tokenizers_indigenous_panel.json

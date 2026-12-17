@@ -1,0 +1,130 @@
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    boxplot/draw direction=y,
+    width=\linewidth, height=3.4cm,
+    ymode=log, ymin=0.1, ymax=100,
+    xmin=0.5, xmax=6.5,
+    title={DeepSeek V4-Pro},
+    title style={font=\small\bfseries},
+    xtick={1,2,3,4,5,6},
+    xticklabels={0,1,2,3,4,5},
+    x tick label style={font=\tiny},
+    ylabel={Cost relative to best-served level},
+    y label style={font=\scriptsize},
+    yticklabel style={font=\tiny},
+    log ticks with fixed point,
+    ytick={0.1,1,10,100},
+    ymajorgrids=true, xmajorgrids=false, grid style={gray!25, line width=0.3pt},
+    axis lines*=left, tick align=outside, major tick length=2pt, tick style={gray!70},
+    boxplot/box extend=0.3,
+]
+\addplot[dashed, gray, no markers] coordinates {(0.5,1) (6.5,1)};
+\addplot+[boxplot prepared={median=1.709917,upper quartile=2.126794,lower quartile=1.546136,upper whisker=2.933770,lower whisker=0.891937},fill=boxcolor0!35,draw=boxcolor0,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor0,draw=boxcolor0}] coordinates {(0,3.341999) (0,3.550155) (0,5.554978) (0,6.772897) (0,8.004473) (0,8.164974)};
+\addplot+[boxplot prepared={median=1.771469,upper quartile=2.270125,lower quartile=1.536086,upper whisker=3.227931,lower whisker=0.835753},fill=boxcolor0!35,draw=boxcolor0,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor0,draw=boxcolor0}] coordinates {(0,3.387686) (0,3.913234) (0,4.112025) (0,4.497709) (0,4.742188) (0,4.927559) (0,4.964807) (0,6.083985) (0,6.519830) (0,8.763823)};
+\addplot+[boxplot prepared={median=1.781623,upper quartile=2.845714,lower quartile=1.617596,upper whisker=4.514678,lower whisker=1.380208},fill=boxcolor0!35,draw=boxcolor0,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor0,draw=boxcolor0}] coordinates {(0,5.625178)};
+\addplot+[boxplot prepared={median=1.490787,upper quartile=1.672506,lower quartile=1.362405,upper whisker=2.115611,lower whisker=1.017069},fill=boxcolor0!35,draw=boxcolor0,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor0,draw=boxcolor0}] coordinates {(0,2.393878) (0,2.804522)};
+\addplot+[boxplot prepared={median=1.379254,upper quartile=1.469628,lower quartile=1.223480,upper whisker=1.620571,lower whisker=1.078621},fill=boxcolor0!35,draw=boxcolor0,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor0,draw=boxcolor0}] coordinates {(0,2.095392)};
+\addplot+[boxplot prepared={median=1.071613,upper quartile=1.141985,lower quartile=0.808630,upper whisker=1.316628,lower whisker=0.656256},fill=boxcolor0!35,draw=boxcolor0,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor0,draw=boxcolor0}] coordinates {};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    boxplot/draw direction=y,
+    width=\linewidth, height=3.4cm,
+    ymode=log, ymin=0.1, ymax=100,
+    xmin=0.5, xmax=6.5,
+    title={GPT-4o},
+    title style={font=\small\bfseries},
+    xtick={1,2,3,4,5,6},
+    xticklabels={0,1,2,3,4,5},
+    x tick label style={font=\tiny},
+    yticklabel style={font=\tiny},
+    log ticks with fixed point,
+    ytick={0.1,1,10,100},
+    ymajorgrids=true, xmajorgrids=false, grid style={gray!25, line width=0.3pt},
+    axis lines*=left, tick align=outside, major tick length=2pt, tick style={gray!70},
+    boxplot/box extend=0.3,
+]
+\addplot[dashed, gray, no markers] coordinates {(0.5,1) (6.5,1)};
+\addplot+[boxplot prepared={median=1.507966,upper quartile=1.872585,lower quartile=1.393273,upper whisker=2.514708,lower whisker=0.858884},fill=boxcolor1!35,draw=boxcolor1,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor1,draw=boxcolor1}] coordinates {(0,2.659368) (0,2.770192) (0,3.149841) (0,5.471923) (0,6.913680) (0,8.173653) (0,8.339327)};
+\addplot+[boxplot prepared={median=1.428525,upper quartile=1.602596,lower quartile=1.324743,upper whisker=1.924617,lower whisker=1.022457},fill=boxcolor1!35,draw=boxcolor1,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor1,draw=boxcolor1}] coordinates {(0,2.094646) (0,2.111365) (0,2.175868) (0,2.186040) (0,2.224170) (0,2.300824) (0,2.314498) (0,3.711152) (0,6.393330) (0,6.666083) (0,6.690690) (0,7.074664) (0,8.877553) (0,10.660860)};
+\addplot+[boxplot prepared={median=1.432210,upper quartile=1.985473,lower quartile=1.292978,upper whisker=2.180284,lower whisker=1.131058},fill=boxcolor1!35,draw=boxcolor1,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor1,draw=boxcolor1}] coordinates {(0,4.344093) (0,4.440939) (0,5.886960)};
+\addplot+[boxplot prepared={median=1.285890,upper quartile=1.353652,lower quartile=1.146331,upper whisker=1.642941,lower whisker=0.934016},fill=boxcolor1!35,draw=boxcolor1,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor1,draw=boxcolor1}] coordinates {(0,1.783855)};
+\addplot+[boxplot prepared={median=1.141961,upper quartile=1.253775,lower quartile=1.064362,upper whisker=1.379538,lower whisker=0.919306},fill=boxcolor1!35,draw=boxcolor1,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor1,draw=boxcolor1}] coordinates {};
+\addplot+[boxplot prepared={median=0.992428,upper quartile=1.057175,lower quartile=0.925816,upper whisker=1.218798,lower whisker=0.823313},fill=boxcolor1!35,draw=boxcolor1,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor1,draw=boxcolor1}] coordinates {};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\\[0.15cm]
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    boxplot/draw direction=y,
+    width=\linewidth, height=3.4cm,
+    ymode=log, ymin=0.1, ymax=100,
+    xmin=0.5, xmax=6.5,
+    title={Claude Opus 5},
+    title style={font=\small\bfseries},
+    xtick={1,2,3,4,5,6},
+    xticklabels={0,1,2,3,4,5},
+    x tick label style={font=\tiny},
+    xlabel={Resource level (Joshi et al. 2020)},
+    ylabel={Cost relative to best-served level},
+    y label style={font=\scriptsize},
+    yticklabel style={font=\tiny},
+    log ticks with fixed point,
+    ytick={0.1,1,10,100},
+    ymajorgrids=true, xmajorgrids=false, grid style={gray!25, line width=0.3pt},
+    axis lines*=left, tick align=outside, major tick length=2pt, tick style={gray!70},
+    boxplot/box extend=0.3,
+]
+\addplot[dashed, gray, no markers] coordinates {(0.5,1) (6.5,1)};
+\addplot+[boxplot prepared={median=1.402970,upper quartile=1.717188,lower quartile=1.279228,upper whisker=2.277972,lower whisker=0.817015},fill=boxcolor2!35,draw=boxcolor2,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor2,draw=boxcolor2}] coordinates {(0,2.389087) (0,2.395246) (0,4.290465) (0,4.633175) (0,5.292790) (0,5.387647)};
+\addplot+[boxplot prepared={median=1.449423,upper quartile=1.751238,lower quartile=1.310854,upper whisker=2.364667,lower whisker=0.879859},fill=boxcolor2!35,draw=boxcolor2,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor2,draw=boxcolor2}] coordinates {(0,2.429397) (0,2.757435) (0,2.825787) (0,2.901583) (0,3.257312) (0,3.286822) (0,3.481362) (0,3.898966) (0,4.061074) (0,4.350889) (0,6.395981)};
+\addplot+[boxplot prepared={median=1.420321,upper quartile=1.836248,lower quartile=1.323832,upper whisker=2.114996,lower whisker=1.179555},fill=boxcolor2!35,draw=boxcolor2,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor2,draw=boxcolor2}] coordinates {(0,2.629595) (0,4.208944)};
+\addplot+[boxplot prepared={median=1.207696,upper quartile=1.360916,lower quartile=1.117771,upper whisker=1.704152,lower whisker=0.973582},fill=boxcolor2!35,draw=boxcolor2,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor2,draw=boxcolor2}] coordinates {(0,1.847181) (0,2.161365)};
+\addplot+[boxplot prepared={median=1.128863,upper quartile=1.248098,lower quartile=1.043502,upper whisker=1.498813,lower whisker=0.954420},fill=boxcolor2!35,draw=boxcolor2,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor2,draw=boxcolor2}] coordinates {};
+\addplot+[boxplot prepared={median=0.985833,upper quartile=1.127986,lower quartile=0.826646,upper whisker=1.286113,lower whisker=0.776956},fill=boxcolor2!35,draw=boxcolor2,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor2,draw=boxcolor2}] coordinates {};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    boxplot/draw direction=y,
+    width=\linewidth, height=3.4cm,
+    ymode=log, ymin=0.1, ymax=100,
+    xmin=0.5, xmax=6.5,
+    title={Kimi K3},
+    title style={font=\small\bfseries},
+    xtick={1,2,3,4,5,6},
+    xticklabels={0,1,2,3,4,5},
+    x tick label style={font=\tiny},
+    xlabel={Resource level (Joshi et al. 2020)},
+    yticklabel style={font=\tiny},
+    log ticks with fixed point,
+    ytick={0.1,1,10,100},
+    ymajorgrids=true, xmajorgrids=false, grid style={gray!25, line width=0.3pt},
+    axis lines*=left, tick align=outside, major tick length=2pt, tick style={gray!70},
+    boxplot/box extend=0.3,
+]
+\addplot[dashed, gray, no markers] coordinates {(0.5,1) (6.5,1)};
+\addplot+[boxplot prepared={median=1.549831,upper quartile=1.907806,lower quartile=1.359788,upper whisker=2.440237,lower whisker=0.772134},fill=boxcolor3!35,draw=boxcolor3,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor3,draw=boxcolor3}] coordinates {(0,2.740895) (0,2.798068) (0,2.837977) (0,3.667102) (0,5.903789) (0,6.978609) (0,7.120332)};
+\addplot+[boxplot prepared={median=1.550585,upper quartile=2.040488,lower quartile=1.369037,upper whisker=2.903938,lower whisker=0.680303},fill=boxcolor3!35,draw=boxcolor3,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor3,draw=boxcolor3}] coordinates {(0,3.276875) (0,3.545372) (0,3.802352) (0,4.108288) (0,4.372807) (0,4.896255) (0,5.222289) (0,5.689423)};
+\addplot+[boxplot prepared={median=1.557319,upper quartile=2.211753,lower quartile=1.417598,upper whisker=2.965141,lower whisker=1.217063},fill=boxcolor3!35,draw=boxcolor3,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor3,draw=boxcolor3}] coordinates {(0,3.795384)};
+\addplot+[boxplot prepared={median=1.368407,upper quartile=1.533738,lower quartile=1.228607,upper whisker=1.709962,lower whisker=1.019207},fill=boxcolor3!35,draw=boxcolor3,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor3,draw=boxcolor3}] coordinates {(0,2.007163) (0,2.037608) (0,2.147560) (0,2.666901) (0,2.893954)};
+\addplot+[boxplot prepared={median=1.335543,upper quartile=1.378767,lower quartile=1.188451,upper whisker=1.526458,lower whisker=1.072324},fill=boxcolor3!35,draw=boxcolor3,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor3,draw=boxcolor3}] coordinates {(0,1.804653) (0,1.860656)};
+\addplot+[boxplot prepared={median=1.088184,upper quartile=1.140462,lower quartile=0.846382,upper whisker=1.406782,lower whisker=0.533562},fill=boxcolor3!35,draw=boxcolor3,line width=0.6pt,mark=*,mark size=1.1pt,mark options={fill=boxcolor3,draw=boxcolor3}] coordinates {};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+\\[0.15cm]

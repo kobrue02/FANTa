@@ -1,0 +1,3120 @@
+{
+ "_meta": {
+  "data_source": "bouquet_test",
+  "definition": "bytes_unk/bytes = share of text bytes covered by an unknown token; tokens_unk/tokens likewise for tokens",
+  "groups": 1052,
+  "languages": 259
+ },
+ "bert-base-multilingual-cased": {
+  "aar_Latn": {
+   "bytes": 118118,
+   "bytes_unk": 332,
+   "tokens": 46510,
+   "tokens_unk": 72
+  },
+  "abl_Latn": {
+   "bytes": 133370,
+   "bytes_unk": 164,
+   "tokens": 47024,
+   "tokens_unk": 30
+  },
+  "afr_Latn": {
+   "bytes": 129756,
+   "bytes_unk": 2490,
+   "tokens": 39644,
+   "tokens_unk": 800
+  },
+  "agr_Latn": {
+   "bytes": 128890,
+   "bytes_unk": 400,
+   "tokens": 48100,
+   "tokens_unk": 90
+  },
+  "aiq_Arab": {
+   "bytes": 183160,
+   "bytes_unk": 170,
+   "tokens": 43550,
+   "tokens_unk": 18
+  },
+  "als_Latn": {
+   "bytes": 144994,
+   "bytes_unk": 510,
+   "tokens": 47380,
+   "tokens_unk": 138
+  },
+  "amh_Ethi": {
+   "bytes": 206780,
+   "bytes_unk": 189988,
+   "tokens": 19618,
+   "tokens_unk": 18054
+  },
+  "ami_Latn": {
+   "bytes": 135070,
+   "bytes_unk": 550,
+   "tokens": 50790,
+   "tokens_unk": 138
+  },
+  "ane_Latn": {
+   "bytes": 176298,
+   "bytes_unk": 300,
+   "tokens": 83946,
+   "tokens_unk": 52
+  },
+  "apc_Arab": {
+   "bytes": 171583,
+   "bytes_unk": 662,
+   "tokens": 40524,
+   "tokens_unk": 178
+  },
+  "arh_Latn": {
+   "bytes": 113334,
+   "bytes_unk": 1948,
+   "tokens": 45100,
+   "tokens_unk": 284
+  },
+  "arn_Latn": {
+   "bytes": 134790,
+   "bytes_unk": 184,
+   "tokens": 52440,
+   "tokens_unk": 36
+  },
+  "arz_Arab": {
+   "bytes": 170811,
+   "bytes_unk": 244,
+   "tokens": 41640,
+   "tokens_unk": 32
+  },
+  "arz_Latn": {
+   "bytes": 117950,
+   "bytes_unk": 342,
+   "tokens": 57046,
+   "tokens_unk": 156
+  },
+  "asm_Beng": {
+   "bytes": 309792,
+   "bytes_unk": 7788,
+   "tokens": 73888,
+   "tokens_unk": 850
+  },
+  "ayr_Latn": {
+   "bytes": 135030,
+   "bytes_unk": 4456,
+   "tokens": 52176,
+   "tokens_unk": 1446
+  },
+  "ayz_Latn": {
+   "bytes": 96646,
+   "bytes_unk": 170,
+   "tokens": 37274,
+   "tokens_unk": 30
+  },
+  "azb_Arab": {
+   "bytes": 209331,
+   "bytes_unk": 236,
+   "tokens": 49112,
+   "tokens_unk": 28
+  },
+  "azj_Latn": {
+   "bytes": 141054,
+   "bytes_unk": 502,
+   "tokens": 44774,
+   "tokens_unk": 128
+  },
+  "azm_Latn": {
+   "bytes": 124862,
+   "bytes_unk": 360,
+   "tokens": 52604,
+   "tokens_unk": 100
+  },
+  "bak_Cyrl": {
+   "bytes": 230606,
+   "bytes_unk": 496,
+   "tokens": 54982,
+   "tokens_unk": 132
+  },
+  "bam_Latn": {
+   "bytes": 143132,
+   "bytes_unk": 2924,
+   "tokens": 63498,
+   "tokens_unk": 908
+  },
+  "bba_Latn": {
+   "bytes": 127104,
+   "bytes_unk": 342,
+   "tokens": 54724,
+   "tokens_unk": 50
+  },
+  "bel_Cyrl": {
+   "bytes": 217718,
+   "bytes_unk": 642,
+   "tokens": 48694,
+   "tokens_unk": 178
+  },
+  "ben_Beng": {
+   "bytes": 321350,
+   "bytes_unk": 3646,
+   "tokens": 55766,
+   "tokens_unk": 272
+  },
+  "ben_Latn": {
+   "bytes": 133464,
+   "bytes_unk": 564,
+   "tokens": 46656,
+   "tokens_unk": 158
+  },
+  "bhb_Deva": {
+   "bytes": 287028,
+   "bytes_unk": 724,
+   "tokens": 58506,
+   "tokens_unk": 164
+  },
+  "bho_Deva": {
+   "bytes": 305924,
+   "bytes_unk": 574,
+   "tokens": 58518,
+   "tokens_unk": 94
+  },
+  "bod_Tibt": {
+   "bytes": 420664,
+   "bytes_unk": 196884,
+   "tokens": 94660,
+   "tokens_unk": 20032
+  },
+  "bos_Latn": {
+   "bytes": 127586,
+   "bytes_unk": 444,
+   "tokens": 39888,
+   "tokens_unk": 114
+  },
+  "bre_Latn": {
+   "bytes": 140888,
+   "bytes_unk": 5462,
+   "tokens": 49600,
+   "tokens_unk": 1790
+  },
+  "brx_Deva": {
+   "bytes": 350380,
+   "bytes_unk": 350,
+   "tokens": 79676,
+   "tokens_unk": 50
+  },
+  "bsk_Arab": {
+   "bytes": 212332,
+   "bytes_unk": 4280,
+   "tokens": 51252,
+   "tokens_unk": 398
+  },
+  "bul_Cyrl": {
+   "bytes": 223708,
+   "bytes_unk": 518,
+   "tokens": 43726,
+   "tokens_unk": 130
+  },
+  "cat_Latn": {
+   "bytes": 132858,
+   "bytes_unk": 802,
+   "tokens": 38534,
+   "tokens_unk": 226
+  },
+  "ceb_Latn": {
+   "bytes": 142160,
+   "bytes_unk": 1104,
+   "tokens": 46156,
+   "tokens_unk": 336
+  },
+  "ces_Latn": {
+   "bytes": 129648,
+   "bytes_unk": 494,
+   "tokens": 42130,
+   "tokens_unk": 116
+  },
+  "che_Cyrl": {
+   "bytes": 253860,
+   "bytes_unk": 37440,
+   "tokens": 55056,
+   "tokens_unk": 2762
+  },
+  "chr_Cher": {
+   "bytes": 220226,
+   "bytes_unk": 200092,
+   "tokens": 20552,
+   "tokens_unk": 16374
+  },
+  "cja_Arab": {
+   "bytes": 233362,
+   "bytes_unk": 74660,
+   "tokens": 54904,
+   "tokens_unk": 8904
+  },
+  "cjk_Latn": {
+   "bytes": 134860,
+   "bytes_unk": 706,
+   "tokens": 50196,
+   "tokens_unk": 210
+  },
+  "ckb_Arab": {
+   "bytes": 232491,
+   "bytes_unk": 163696,
+   "tokens": 29756,
+   "tokens_unk": 13816
+  },
+  "ckl_Latn": {
+   "bytes": 129296,
+   "bytes_unk": 10734,
+   "tokens": 46216,
+   "tokens_unk": 1866
+  },
+  "cmn_Hans": {
+   "bytes": 106924,
+   "bytes_unk": 880,
+   "tokens": 35836,
+   "tokens_unk": 268
+  },
+  "cmn_Hant": {
+   "bytes": 106992,
+   "bytes_unk": 340,
+   "tokens": 35862,
+   "tokens_unk": 88
+  },
+  "crk_Cans": {
+   "bytes": 237860,
+   "bytes_unk": 215916,
+   "tokens": 20870,
+   "tokens_unk": 16822
+  },
+  "crk_Latn": {
+   "bytes": 160660,
+   "bytes_unk": 342,
+   "tokens": 71834,
+   "tokens_unk": 70
+  },
+  "cym_Latn": {
+   "bytes": 131314,
+   "bytes_unk": 2428,
+   "tokens": 50784,
+   "tokens_unk": 776
+  },
+  "dan_Latn": {
+   "bytes": 127018,
+   "bytes_unk": 454,
+   "tokens": 37286,
+   "tokens_unk": 114
+  },
+  "daq_Deva": {
+   "bytes": 285126,
+   "bytes_unk": 382,
+   "tokens": 59206,
+   "tokens_unk": 84
+  },
+  "deu_Latn": {
+   "bytes": 140782,
+   "bytes_unk": 450,
+   "tokens": 35756,
+   "tokens_unk": 120
+  },
+  "dgo_Deva": {
+   "bytes": 330106,
+   "bytes_unk": 16378,
+   "tokens": 67484,
+   "tokens_unk": 1804
+  },
+  "dik_Latn": {
+   "bytes": 148350,
+   "bytes_unk": 17176,
+   "tokens": 58746,
+   "tokens_unk": 2308
+  },
+  "diq_Latn": {
+   "bytes": 134850,
+   "bytes_unk": 326,
+   "tokens": 55842,
+   "tokens_unk": 86
+  },
+  "div_Thaa": {
+   "bytes": 297560,
+   "bytes_unk": 270152,
+   "tokens": 20064,
+   "tokens_unk": 16398
+  },
+  "djc_Latn": {
+   "bytes": 85722,
+   "bytes_unk": 858,
+   "tokens": 36978,
+   "tokens_unk": 108
+  },
+  "dje_Latn": {
+   "bytes": 122414,
+   "bytes_unk": 284,
+   "tokens": 44586,
+   "tokens_unk": 56
+  },
+  "dtm_Latn": {
+   "bytes": 129682,
+   "bytes_unk": 16944,
+   "tokens": 49112,
+   "tokens_unk": 3862
+  },
+  "dts_Latn": {
+   "bytes": 128170,
+   "bytes_unk": 604,
+   "tokens": 59736,
+   "tokens_unk": 118
+  },
+  "dzo_Tibt": {
+   "bytes": 433918,
+   "bytes_unk": 218844,
+   "tokens": 93966,
+   "tokens_unk": 23470
+  },
+  "ekk_Latn": {
+   "bytes": 122736,
+   "bytes_unk": 466,
+   "tokens": 40634,
+   "tokens_unk": 122
+  },
+  "ell_Grek": {
+   "bytes": 238816,
+   "bytes_unk": 206,
+   "tokens": 58480,
+   "tokens_unk": 30
+  },
+  "enb_Latn": {
+   "bytes": 104366,
+   "bytes_unk": 744,
+   "tokens": 38900,
+   "tokens_unk": 214
+  },
+  "eng_Latn": {
+   "bytes": 123983,
+   "bytes_unk": 316,
+   "tokens": 30428,
+   "tokens_unk": 70
+  },
+  "enl_Latn": {
+   "bytes": 131978,
+   "bytes_unk": 6256,
+   "tokens": 54444,
+   "tokens_unk": 2060
+  },
+  "eus_Latn": {
+   "bytes": 131914,
+   "bytes_unk": 208,
+   "tokens": 41870,
+   "tokens_unk": 34
+  },
+  "ewo_Latn": {
+   "bytes": 128764,
+   "bytes_unk": 2378,
+   "tokens": 54356,
+   "tokens_unk": 480
+  },
+  "fao_Latn": {
+   "bytes": 127462,
+   "bytes_unk": 224,
+   "tokens": 45984,
+   "tokens_unk": 34
+  },
+  "fia_Copt": {
+   "bytes": 294244,
+   "bytes_unk": 269474,
+   "tokens": 24494,
+   "tokens_unk": 19714
+  },
+  "fin_Latn": {
+   "bytes": 135470,
+   "bytes_unk": 450,
+   "tokens": 41688,
+   "tokens_unk": 114
+  },
+  "fra_Latn": {
+   "bytes": 148366,
+   "bytes_unk": 3844,
+   "tokens": 37854,
+   "tokens_unk": 1256
+  },
+  "fry_Latn": {
+   "bytes": 135300,
+   "bytes_unk": 504,
+   "tokens": 44210,
+   "tokens_unk": 130
+  },
+  "fuc_Latn": {
+   "bytes": 131936,
+   "bytes_unk": 31322,
+   "tokens": 41348,
+   "tokens_unk": 4620
+  },
+  "fuv_Latn": {
+   "bytes": 126040,
+   "bytes_unk": 29962,
+   "tokens": 39610,
+   "tokens_unk": 4718
+  },
+  "fvr_Latn": {
+   "bytes": 151466,
+   "bytes_unk": 25128,
+   "tokens": 57980,
+   "tokens_unk": 2974
+  },
+  "gax_Latn": {
+   "bytes": 147266,
+   "bytes_unk": 1468,
+   "tokens": 56490,
+   "tokens_unk": 456
+  },
+  "gaz_Latn": {
+   "bytes": 143074,
+   "bytes_unk": 650,
+   "tokens": 55448,
+   "tokens_unk": 164
+  },
+  "gil_Latn": {
+   "bytes": 135104,
+   "bytes_unk": 382,
+   "tokens": 49248,
+   "tokens_unk": 88
+  },
+  "gkp_Latn": {
+   "bytes": 145944,
+   "bytes_unk": 4236,
+   "tokens": 66486,
+   "tokens_unk": 654
+  },
+  "gla_Latn": {
+   "bytes": 152206,
+   "bytes_unk": 3224,
+   "tokens": 57782,
+   "tokens_unk": 1036
+  },
+  "gle_Latn": {
+   "bytes": 152362,
+   "bytes_unk": 766,
+   "tokens": 53000,
+   "tokens_unk": 220
+  },
+  "glg_Latn": {
+   "bytes": 127722,
+   "bytes_unk": 244,
+   "tokens": 34786,
+   "tokens_unk": 48
+  },
+  "gom_Deva": {
+   "bytes": 312636,
+   "bytes_unk": 670,
+   "tokens": 63928,
+   "tokens_unk": 182
+  },
+  "guc_Latn": {
+   "bytes": 154442,
+   "bytes_unk": 156,
+   "tokens": 61796,
+   "tokens_unk": 44
+  },
+  "gug_Latn": {
+   "bytes": 139696,
+   "bytes_unk": 4114,
+   "tokens": 55390,
+   "tokens_unk": 1296
+  },
+  "guj_Gujr": {
+   "bytes": 296628,
+   "bytes_unk": 190,
+   "tokens": 63318,
+   "tokens_unk": 38
+  },
+  "guz_Latn": {
+   "bytes": 121548,
+   "bytes_unk": 2018,
+   "tokens": 44654,
+   "tokens_unk": 638
+  },
+  "gxx_Latn": {
+   "bytes": 136980,
+   "bytes_unk": 1062,
+   "tokens": 49630,
+   "tokens_unk": 242
+  },
+  "hat_Latn": {
+   "bytes": 120424,
+   "bytes_unk": 284,
+   "tokens": 42928,
+   "tokens_unk": 62
+  },
+  "hau_Latn": {
+   "bytes": 122104,
+   "bytes_unk": 2382,
+   "tokens": 44054,
+   "tokens_unk": 474
+  },
+  "heb_Hebr": {
+   "bytes": 169070,
+   "bytes_unk": 906,
+   "tokens": 40238,
+   "tokens_unk": 266
+  },
+  "heh_Latn": {
+   "bytes": 131966,
+   "bytes_unk": 190,
+   "tokens": 48982,
+   "tokens_unk": 38
+  },
+  "hin_Deva": {
+   "bytes": 303378,
+   "bytes_unk": 412,
+   "tokens": 50104,
+   "tokens_unk": 40
+  },
+  "hin_Latn": {
+   "bytes": 138384,
+   "bytes_unk": 412,
+   "tokens": 48812,
+   "tokens_unk": 112
+  },
+  "hne_Deva": {
+   "bytes": 299202,
+   "bytes_unk": 616,
+   "tokens": 59072,
+   "tokens_unk": 86
+  },
+  "hrv_Latn": {
+   "bytes": 123232,
+   "bytes_unk": 506,
+   "tokens": 38908,
+   "tokens_unk": 122
+  },
+  "hun_Latn": {
+   "bytes": 134476,
+   "bytes_unk": 394,
+   "tokens": 42712,
+   "tokens_unk": 80
+  },
+  "hve_Latn": {
+   "bytes": 146826,
+   "bytes_unk": 220,
+   "tokens": 57964,
+   "tokens_unk": 30
+  },
+  "hye_Armn": {
+   "bytes": 234272,
+   "bytes_unk": 248,
+   "tokens": 57114,
+   "tokens_unk": 32
+  },
+  "ibo_Latn": {
+   "bytes": 146712,
+   "bytes_unk": 2690,
+   "tokens": 60244,
+   "tokens_unk": 584
+  },
+  "ijc_Latn": {
+   "bytes": 134652,
+   "bytes_unk": 308,
+   "tokens": 53294,
+   "tokens_unk": 68
+  },
+  "ilo_Latn": {
+   "bytes": 143456,
+   "bytes_unk": 384,
+   "tokens": 49742,
+   "tokens_unk": 98
+  },
+  "ind_Latn": {
+   "bytes": 134654,
+   "bytes_unk": 170,
+   "tokens": 34322,
+   "tokens_unk": 32
+  },
+  "irk_Latn": {
+   "bytes": 124914,
+   "bytes_unk": 196,
+   "tokens": 49448,
+   "tokens_unk": 34
+  },
+  "isl_Latn": {
+   "bytes": 138394,
+   "bytes_unk": 434,
+   "tokens": 46964,
+   "tokens_unk": 108
+  },
+  "ita_Latn": {
+   "bytes": 133446,
+   "bytes_unk": 200,
+   "tokens": 35036,
+   "tokens_unk": 20
+  },
+  "jav_Latn": {
+   "bytes": 132176,
+   "bytes_unk": 390,
+   "tokens": 41084,
+   "tokens_unk": 92
+  },
+  "jmc_Latn": {
+   "bytes": 128550,
+   "bytes_unk": 206,
+   "tokens": 49134,
+   "tokens_unk": 34
+  },
+  "jnj_Latn": {
+   "bytes": 129838,
+   "bytes_unk": 184,
+   "tokens": 48450,
+   "tokens_unk": 32
+  },
+  "jpn_Jpan": {
+   "bytes": 151938,
+   "bytes_unk": 374,
+   "tokens": 41730,
+   "tokens_unk": 24
+  },
+  "kaa_Cyrl": {
+   "bytes": 238866,
+   "bytes_unk": 410,
+   "tokens": 55288,
+   "tokens_unk": 86
+  },
+  "kac_Latn": {
+   "bytes": 156820,
+   "bytes_unk": 216,
+   "tokens": 60258,
+   "tokens_unk": 40
+  },
+  "kai_Latn": {
+   "bytes": 111528,
+   "bytes_unk": 6616,
+   "tokens": 38656,
+   "tokens_unk": 1112
+  },
+  "kal_Latn": {
+   "bytes": 152300,
+   "bytes_unk": 268,
+   "tokens": 55164,
+   "tokens_unk": 52
+  },
+  "kam_Latn": {
+   "bytes": 144880,
+   "bytes_unk": 1968,
+   "tokens": 63584,
+   "tokens_unk": 362
+  },
+  "kan_Knda": {
+   "bytes": 351736,
+   "bytes_unk": 466,
+   "tokens": 61712,
+   "tokens_unk": 66
+  },
+  "kat_Geor": {
+   "bytes": 338670,
+   "bytes_unk": 616,
+   "tokens": 63008,
+   "tokens_unk": 146
+  },
+  "kaz_Cyrl": {
+   "bytes": 232962,
+   "bytes_unk": 702,
+   "tokens": 49212,
+   "tokens_unk": 186
+  },
+  "kea_Latn": {
+   "bytes": 122402,
+   "bytes_unk": 392,
+   "tokens": 41988,
+   "tokens_unk": 90
+  },
+  "kek_Latn": {
+   "bytes": 166402,
+   "bytes_unk": 33756,
+   "tokens": 69448,
+   "tokens_unk": 11220
+  },
+  "khk_Cyrl": {
+   "bytes": 226838,
+   "bytes_unk": 534,
+   "tokens": 54896,
+   "tokens_unk": 142
+  },
+  "khm_Khmr": {
+   "bytes": 353353,
+   "bytes_unk": 345082,
+   "tokens": 8186,
+   "tokens_unk": 5596
+  },
+  "khq_Latn": {
+   "bytes": 137120,
+   "bytes_unk": 2660,
+   "tokens": 50430,
+   "tokens_unk": 836
+  },
+  "khw_Arab": {
+   "bytes": 212312,
+   "bytes_unk": 4518,
+   "tokens": 52090,
+   "tokens_unk": 440
+  },
+  "kin_Latn": {
+   "bytes": 136958,
+   "bytes_unk": 3486,
+   "tokens": 53500,
+   "tokens_unk": 1130
+  },
+  "kir_Cyrl": {
+   "bytes": 235338,
+   "bytes_unk": 386,
+   "tokens": 51918,
+   "tokens_unk": 86
+  },
+  "kmb_Latn": {
+   "bytes": 141262,
+   "bytes_unk": 3378,
+   "tokens": 49756,
+   "tokens_unk": 1094
+  },
+  "kmr_Latn": {
+   "bytes": 141234,
+   "bytes_unk": 360,
+   "tokens": 56238,
+   "tokens_unk": 100
+  },
+  "knc_Arab": {
+   "bytes": 191140,
+   "bytes_unk": 4882,
+   "tokens": 69370,
+   "tokens_unk": 594
+  },
+  "knw_Latn": {
+   "bytes": 114412,
+   "bytes_unk": 10840,
+   "tokens": 48930,
+   "tokens_unk": 2214
+  },
+  "kor_Kore": {
+   "bytes": 151704,
+   "bytes_unk": 2030,
+   "tokens": 40716,
+   "tokens_unk": 208
+  },
+  "krt_Latn": {
+   "bytes": 122676,
+   "bytes_unk": 10086,
+   "tokens": 44412,
+   "tokens_unk": 1344
+  },
+  "kru_Deva": {
+   "bytes": 309744,
+   "bytes_unk": 6086,
+   "tokens": 63932,
+   "tokens_unk": 454
+  },
+  "ktu_Latn": {
+   "bytes": 159738,
+   "bytes_unk": 148,
+   "tokens": 58060,
+   "tokens_unk": 24
+  },
+  "kuj_Latn": {
+   "bytes": 114412,
+   "bytes_unk": 734,
+   "tokens": 44120,
+   "tokens_unk": 202
+  },
+  "kwy_Latn": {
+   "bytes": 125622,
+   "bytes_unk": 186,
+   "tokens": 46514,
+   "tokens_unk": 24
+  },
+  "lao_Laoo": {
+   "bytes": 308660,
+   "bytes_unk": 299690,
+   "tokens": 9142,
+   "tokens_unk": 5102
+  },
+  "led_Latn": {
+   "bytes": 128712,
+   "bytes_unk": 8026,
+   "tokens": 50780,
+   "tokens_unk": 1884
+  },
+  "lgg_Latn": {
+   "bytes": 141150,
+   "bytes_unk": 10960,
+   "tokens": 53130,
+   "tokens_unk": 3628
+  },
+  "lij_Latn": {
+   "bytes": 142318,
+   "bytes_unk": 222,
+   "tokens": 51142,
+   "tokens_unk": 38
+  },
+  "lim_Latn": {
+   "bytes": 132244,
+   "bytes_unk": 172,
+   "tokens": 46828,
+   "tokens_unk": 24
+  },
+  "lin_Latn": {
+   "bytes": 138310,
+   "bytes_unk": 384,
+   "tokens": 50326,
+   "tokens_unk": 82
+  },
+  "lir_Latn": {
+   "bytes": 120676,
+   "bytes_unk": 172,
+   "tokens": 31618,
+   "tokens_unk": 32
+  },
+  "lit_Latn": {
+   "bytes": 130170,
+   "bytes_unk": 754,
+   "tokens": 43578,
+   "tokens_unk": 210
+  },
+  "loa_Latn": {
+   "bytes": 145218,
+   "bytes_unk": 166,
+   "tokens": 47560,
+   "tokens_unk": 28
+  },
+  "loh_Latn": {
+   "bytes": 126442,
+   "bytes_unk": 192,
+   "tokens": 48552,
+   "tokens_unk": 30
+  },
+  "lug_Latn": {
+   "bytes": 123412,
+   "bytes_unk": 2448,
+   "tokens": 47162,
+   "tokens_unk": 774
+  },
+  "luo_Latn": {
+   "bytes": 126372,
+   "bytes_unk": 2620,
+   "tokens": 46620,
+   "tokens_unk": 846
+  },
+  "lvs_Latn": {
+   "bytes": 132058,
+   "bytes_unk": 690,
+   "tokens": 46478,
+   "tokens_unk": 192
+  },
+  "maf_Latn": {
+   "bytes": 117666,
+   "bytes_unk": 12324,
+   "tokens": 43036,
+   "tokens_unk": 2316
+  },
+  "mai_Deva": {
+   "bytes": 305236,
+   "bytes_unk": 1144,
+   "tokens": 63386,
+   "tokens_unk": 294
+  },
+  "mal_Mlym": {
+   "bytes": 396724,
+   "bytes_unk": 778,
+   "tokens": 73908,
+   "tokens_unk": 134
+  },
+  "mam_Latn": {
+   "bytes": 143102,
+   "bytes_unk": 932,
+   "tokens": 73940,
+   "tokens_unk": 162
+  },
+  "mar_Deva": {
+   "bytes": 314906,
+   "bytes_unk": 256,
+   "tokens": 54824,
+   "tokens_unk": 60
+  },
+  "mas_Latn": {
+   "bytes": 121846,
+   "bytes_unk": 240,
+   "tokens": 45126,
+   "tokens_unk": 34
+  },
+  "mey_Latn": {
+   "bytes": 131454,
+   "bytes_unk": 14854,
+   "tokens": 55250,
+   "tokens_unk": 2262
+  },
+  "mie_Latn": {
+   "bytes": 138088,
+   "bytes_unk": 270,
+   "tokens": 50700,
+   "tokens_unk": 42
+  },
+  "min_Arab": {
+   "bytes": 230014,
+   "bytes_unk": 42116,
+   "tokens": 53954,
+   "tokens_unk": 3744
+  },
+  "miq_Latn": {
+   "bytes": 145080,
+   "bytes_unk": 312,
+   "tokens": 53000,
+   "tokens_unk": 72
+  },
+  "mkd_Cyrl": {
+   "bytes": 226378,
+   "bytes_unk": 498,
+   "tokens": 44038,
+   "tokens_unk": 122
+  },
+  "mlt_Latn": {
+   "bytes": 141180,
+   "bytes_unk": 9258,
+   "tokens": 57278,
+   "tokens_unk": 1830
+  },
+  "mos_Latn": {
+   "bytes": 135102,
+   "bytes_unk": 16152,
+   "tokens": 53706,
+   "tokens_unk": 3208
+  },
+  "mri_Latn": {
+   "bytes": 148298,
+   "bytes_unk": 636,
+   "tokens": 59062,
+   "tokens_unk": 182
+  },
+  "mtq_Latn": {
+   "bytes": 145442,
+   "bytes_unk": 744,
+   "tokens": 38192,
+   "tokens_unk": 202
+  },
+  "mya_Mymr": {
+   "bytes": 408363,
+   "bytes_unk": 184,
+   "tokens": 87338,
+   "tokens_unk": 36
+  },
+  "mzl_Latn": {
+   "bytes": 208642,
+   "bytes_unk": 90290,
+   "tokens": 55388,
+   "tokens_unk": 7172
+  },
+  "naq_Latn": {
+   "bytes": 146804,
+   "bytes_unk": 41156,
+   "tokens": 54700,
+   "tokens_unk": 5812
+  },
+  "nhe_Latn": {
+   "bytes": 139084,
+   "bytes_unk": 490,
+   "tokens": 51872,
+   "tokens_unk": 138
+  },
+  "nld_Latn": {
+   "bytes": 132500,
+   "bytes_unk": 212,
+   "tokens": 36490,
+   "tokens_unk": 30
+  },
+  "nlv_Latn": {
+   "bytes": 152706,
+   "bytes_unk": 220,
+   "tokens": 55934,
+   "tokens_unk": 36
+  },
+  "nno_Latn": {
+   "bytes": 125040,
+   "bytes_unk": 260,
+   "tokens": 37528,
+   "tokens_unk": 54
+  },
+  "npi_Deva": {
+   "bytes": 332200,
+   "bytes_unk": 322,
+   "tokens": 58910,
+   "tokens_unk": 48
+  },
+  "nso_Latn": {
+   "bytes": 155462,
+   "bytes_unk": 652,
+   "tokens": 58066,
+   "tokens_unk": 184
+  },
+  "nus_Latn": {
+   "bytes": 178320,
+   "bytes_unk": 48804,
+   "tokens": 61928,
+   "tokens_unk": 7028
+  },
+  "nya_Latn": {
+   "bytes": 132890,
+   "bytes_unk": 1236,
+   "tokens": 49348,
+   "tokens_unk": 368
+  },
+  "ory_Orya": {
+   "bytes": 325791,
+   "bytes_unk": 299964,
+   "tokens": 23570,
+   "tokens_unk": 19076
+  },
+  "pan_Guru": {
+   "bytes": 312094,
+   "bytes_unk": 10570,
+   "tokens": 61080,
+   "tokens_unk": 828
+  },
+  "pbs_Latn": {
+   "bytes": 172436,
+   "bytes_unk": 37150,
+   "tokens": 78922,
+   "tokens_unk": 12298
+  },
+  "pbt_Arab": {
+   "bytes": 215876,
+   "bytes_unk": 67910,
+   "tokens": 46364,
+   "tokens_unk": 8780
+  },
+  "pcm_Latn": {
+   "bytes": 115156,
+   "bytes_unk": 530,
+   "tokens": 32000,
+   "tokens_unk": 144
+  },
+  "pes_Arab": {
+   "bytes": 212728,
+   "bytes_unk": 204,
+   "tokens": 42874,
+   "tokens_unk": 32
+  },
+  "plt_Latn": {
+   "bytes": 149864,
+   "bytes_unk": 1832,
+   "tokens": 51292,
+   "tokens_unk": 572
+  },
+  "pol_Latn": {
+   "bytes": 132248,
+   "bytes_unk": 602,
+   "tokens": 41402,
+   "tokens_unk": 148
+  },
+  "por_Latn_braz1246": {
+   "bytes": 132908,
+   "bytes_unk": 192,
+   "tokens": 34768,
+   "tokens_unk": 30
+  },
+  "quc_Latn": {
+   "bytes": 139572,
+   "bytes_unk": 1522,
+   "tokens": 65784,
+   "tokens_unk": 452
+  },
+  "quh_Latn": {
+   "bytes": 141018,
+   "bytes_unk": 4508,
+   "tokens": 51618,
+   "tokens_unk": 424
+  },
+  "quz_Latn": {
+   "bytes": 128996,
+   "bytes_unk": 3062,
+   "tokens": 49206,
+   "tokens_unk": 986
+  },
+  "rob_Latn": {
+   "bytes": 129810,
+   "bytes_unk": 314,
+   "tokens": 43202,
+   "tokens_unk": 174
+  },
+  "roh_Latn": {
+   "bytes": 139886,
+   "bytes_unk": 1090,
+   "tokens": 46940,
+   "tokens_unk": 324
+  },
+  "ron_Latn": {
+   "bytes": 139380,
+   "bytes_unk": 418,
+   "tokens": 42634,
+   "tokens_unk": 108
+  },
+  "rus_Cyrl": {
+   "bytes": 227868,
+   "bytes_unk": 348,
+   "tokens": 41004,
+   "tokens_unk": 82
+  },
+  "sat_Olck": {
+   "bytes": 351576,
+   "bytes_unk": 324664,
+   "tokens": 28566,
+   "tokens_unk": 25346
+  },
+  "sba_Latn": {
+   "bytes": 126802,
+   "bytes_unk": 174,
+   "tokens": 50132,
+   "tokens_unk": 26
+  },
+  "scn_Latn": {
+   "bytes": 132338,
+   "bytes_unk": 2872,
+   "tokens": 47148,
+   "tokens_unk": 912
+  },
+  "sgc_Latn": {
+   "bytes": 112830,
+   "bytes_unk": 284,
+   "tokens": 40870,
+   "tokens_unk": 84
+  },
+  "shn_Mymr": {
+   "bytes": 436922,
+   "bytes_unk": 420572,
+   "tokens": 12240,
+   "tokens_unk": 8586
+  },
+  "sif_Latn": {
+   "bytes": 139668,
+   "bytes_unk": 518,
+   "tokens": 64456,
+   "tokens_unk": 82
+  },
+  "sin_Sinh": {
+   "bytes": 333448,
+   "bytes_unk": 306928,
+   "tokens": 25494,
+   "tokens_unk": 20410
+  },
+  "slk_Latn": {
+   "bytes": 134726,
+   "bytes_unk": 440,
+   "tokens": 45478,
+   "tokens_unk": 112
+  },
+  "slv_Latn": {
+   "bytes": 123416,
+   "bytes_unk": 260,
+   "tokens": 40934,
+   "tokens_unk": 52
+  },
+  "sme_Latn": {
+   "bytes": 138138,
+   "bytes_unk": 924,
+   "tokens": 52754,
+   "tokens_unk": 234
+  },
+  "sna_Latn": {
+   "bytes": 131144,
+   "bytes_unk": 218,
+   "tokens": 49456,
+   "tokens_unk": 42
+  },
+  "snd_Arab": {
+   "bytes": 206268,
+   "bytes_unk": 60476,
+   "tokens": 47184,
+   "tokens_unk": 8826
+  },
+  "som_Latn": {
+   "bytes": 147512,
+   "bytes_unk": 620,
+   "tokens": 57196,
+   "tokens_unk": 166
+  },
+  "sot_Latn": {
+   "bytes": 144452,
+   "bytes_unk": 368,
+   "tokens": 54736,
+   "tokens_unk": 82
+  },
+  "spa_Latn": {
+   "bytes": 135092,
+   "bytes_unk": 478,
+   "tokens": 34502,
+   "tokens_unk": 118
+  },
+  "sro_Latn": {
+   "bytes": 131338,
+   "bytes_unk": 1540,
+   "tokens": 44476,
+   "tokens_unk": 474
+  },
+  "srp_Cyrl": {
+   "bytes": 213186,
+   "bytes_unk": 532,
+   "tokens": 43312,
+   "tokens_unk": 136
+  },
+  "ssw_Latn": {
+   "bytes": 131054,
+   "bytes_unk": 588,
+   "tokens": 49260,
+   "tokens_unk": 158
+  },
+  "sun_Latn": {
+   "bytes": 139372,
+   "bytes_unk": 502,
+   "tokens": 44354,
+   "tokens_unk": 132
+  },
+  "swe_Latn": {
+   "bytes": 129282,
+   "bytes_unk": 642,
+   "tokens": 36756,
+   "tokens_unk": 166
+  },
+  "swh_Latn": {
+   "bytes": 128528,
+   "bytes_unk": 264,
+   "tokens": 43770,
+   "tokens_unk": 50
+  },
+  "szl_Latn": {
+   "bytes": 131754,
+   "bytes_unk": 524,
+   "tokens": 50668,
+   "tokens_unk": 140
+  },
+  "tam_Latn": {
+   "bytes": 167564,
+   "bytes_unk": 670,
+   "tokens": 59190,
+   "tokens_unk": 172
+  },
+  "tam_Taml": {
+   "bytes": 406194,
+   "bytes_unk": 334,
+   "tokens": 60346,
+   "tokens_unk": 86
+  },
+  "taq_Latn": {
+   "bytes": 126302,
+   "bytes_unk": 952,
+   "tokens": 47166,
+   "tokens_unk": 274
+  },
+  "taq_Tfng": {
+   "bytes": 291728,
+   "bytes_unk": 269778,
+   "tokens": 22564,
+   "tokens_unk": 18174
+  },
+  "tat_Cyrl": {
+   "bytes": 230256,
+   "bytes_unk": 470,
+   "tokens": 52102,
+   "tokens_unk": 98
+  },
+  "tda_Latn": {
+   "bytes": 106596,
+   "bytes_unk": 23874,
+   "tokens": 34668,
+   "tokens_unk": 3384
+  },
+  "tel_Latn": {
+   "bytes": 145306,
+   "bytes_unk": 608,
+   "tokens": 46794,
+   "tokens_unk": 162
+  },
+  "tel_Telu": {
+   "bytes": 344704,
+   "bytes_unk": 226,
+   "tokens": 62614,
+   "tokens_unk": 34
+  },
+  "tgk_Cyrl": {
+   "bytes": 245558,
+   "bytes_unk": 284,
+   "tokens": 60712,
+   "tokens_unk": 42
+  },
+  "tgl_Latn": {
+   "bytes": 150510,
+   "bytes_unk": 360,
+   "tokens": 46130,
+   "tokens_unk": 72
+  },
+  "tha_Thai": {
+   "bytes": 306972,
+   "bytes_unk": 26596,
+   "tokens": 69184,
+   "tokens_unk": 256
+  },
+  "tir_Ethi": {
+   "bytes": 210392,
+   "bytes_unk": 191310,
+   "tokens": 22190,
+   "tokens_unk": 20324
+  },
+  "toc_Latn": {
+   "bytes": 155602,
+   "bytes_unk": 2986,
+   "tokens": 58560,
+   "tokens_unk": 928
+  },
+  "tpi_Latn": {
+   "bytes": 142524,
+   "bytes_unk": 450,
+   "tokens": 49632,
+   "tokens_unk": 118
+  },
+  "tpl_Latn": {
+   "bytes": 223362,
+   "bytes_unk": 135646,
+   "tokens": 47568,
+   "tokens_unk": 12026
+  },
+  "tsg_Latn": {
+   "bytes": 134862,
+   "bytes_unk": 248,
+   "tokens": 44786,
+   "tokens_unk": 38
+  },
+  "tsn_Latn": {
+   "bytes": 150646,
+   "bytes_unk": 414,
+   "tokens": 56528,
+   "tokens_unk": 102
+  },
+  "tso_Latn": {
+   "bytes": 150496,
+   "bytes_unk": 1542,
+   "tokens": 57380,
+   "tokens_unk": 480
+  },
+  "tsz_Latn": {
+   "bytes": 146936,
+   "bytes_unk": 234,
+   "tokens": 55162,
+   "tokens_unk": 32
+  },
+  "tur_Latn": {
+   "bytes": 129164,
+   "bytes_unk": 394,
+   "tokens": 39218,
+   "tokens_unk": 96
+  },
+  "twi_Latn": {
+   "bytes": 132700,
+   "bytes_unk": 1826,
+   "tokens": 56668,
+   "tokens_unk": 376
+  },
+  "tzh_Latn": {
+   "bytes": 150604,
+   "bytes_unk": 15466,
+   "tokens": 58464,
+   "tokens_unk": 5106
+  },
+  "tzm_Tfng": {
+   "bytes": 252262,
+   "bytes_unk": 228464,
+   "tokens": 23406,
+   "tokens_unk": 19028
+  },
+  "uig_Arab": {
+   "bytes": 263775,
+   "bytes_unk": 114650,
+   "tokens": 54598,
+   "tokens_unk": 8350
+  },
+  "ukr_Cyrl": {
+   "bytes": 222100,
+   "bytes_unk": 924,
+   "tokens": 43780,
+   "tokens_unk": 256
+  },
+  "umb_Latn": {
+   "bytes": 131332,
+   "bytes_unk": 1534,
+   "tokens": 49666,
+   "tokens_unk": 480
+  },
+  "urd_Arab": {
+   "bytes": 215818,
+   "bytes_unk": 456,
+   "tokens": 47216,
+   "tokens_unk": 84
+  },
+  "urd_Latn": {
+   "bytes": 144716,
+   "bytes_unk": 314,
+   "tokens": 50844,
+   "tokens_unk": 72
+  },
+  "uzn_Latn": {
+   "bytes": 136898,
+   "bytes_unk": 3638,
+   "tokens": 48462,
+   "tokens_unk": 1164
+  },
+  "ven_Latn": {
+   "bytes": 153402,
+   "bytes_unk": 22230,
+   "tokens": 55374,
+   "tokens_unk": 2942
+  },
+  "vie_Latn": {
+   "bytes": 166650,
+   "bytes_unk": 396,
+   "tokens": 36610,
+   "tokens_unk": 82
+  },
+  "vmw_Latn": {
+   "bytes": 131424,
+   "bytes_unk": 660,
+   "tokens": 49262,
+   "tokens_unk": 178
+  },
+  "war_Latn": {
+   "bytes": 146004,
+   "bytes_unk": 222,
+   "tokens": 47256,
+   "tokens_unk": 44
+  },
+  "wlv_Latn": {
+   "bytes": 115320,
+   "bytes_unk": 3912,
+   "tokens": 47612,
+   "tokens_unk": 1260
+  },
+  "wol_Latn": {
+   "bytes": 122634,
+   "bytes_unk": 282,
+   "tokens": 47294,
+   "tokens_unk": 60
+  },
+  "wuu_Hans": {
+   "bytes": 108626,
+   "bytes_unk": 3364,
+   "tokens": 36456,
+   "tokens_unk": 1096
+  },
+  "xho_Latn": {
+   "bytes": 129678,
+   "bytes_unk": 648,
+   "tokens": 50774,
+   "tokens_unk": 182
+  },
+  "xuu_Latn": {
+   "bytes": 142518,
+   "bytes_unk": 20046,
+   "tokens": 57720,
+   "tokens_unk": 4160
+  },
+  "ydd_Hebr": {
+   "bytes": 259233,
+   "bytes_unk": 16086,
+   "tokens": 78076,
+   "tokens_unk": 1176
+  },
+  "yor_Latn": {
+   "bytes": 185698,
+   "bytes_unk": 744,
+   "tokens": 75902,
+   "tokens_unk": 110
+  },
+  "yua_Latn": {
+   "bytes": 180068,
+   "bytes_unk": 226,
+   "tokens": 82338,
+   "tokens_unk": 42
+  },
+  "yue_Hant": {
+   "bytes": 105146,
+   "bytes_unk": 4474,
+   "tokens": 35300,
+   "tokens_unk": 1466
+  },
+  "zai_Latn": {
+   "bytes": 141224,
+   "bytes_unk": 34650,
+   "tokens": 40644,
+   "tokens_unk": 3478
+  },
+  "zne_Latn": {
+   "bytes": 134492,
+   "bytes_unk": 170,
+   "tokens": 48652,
+   "tokens_unk": 24
+  },
+  "zsm_Latn": {
+   "bytes": 120502,
+   "bytes_unk": 602,
+   "tokens": 31660,
+   "tokens_unk": 168
+  },
+  "zul_Latn": {
+   "bytes": 135352,
+   "bytes_unk": 318,
+   "tokens": 52314,
+   "tokens_unk": 70
+  }
+ },
+ "xlm-roberta-base": {
+  "aar_Latn": {
+   "bytes": 118118,
+   "bytes_unk": 0,
+   "tokens": 43296,
+   "tokens_unk": 0
+  },
+  "abl_Latn": {
+   "bytes": 133370,
+   "bytes_unk": 0,
+   "tokens": 43334,
+   "tokens_unk": 0
+  },
+  "afr_Latn": {
+   "bytes": 129756,
+   "bytes_unk": 0,
+   "tokens": 34938,
+   "tokens_unk": 0
+  },
+  "agr_Latn": {
+   "bytes": 128890,
+   "bytes_unk": 0,
+   "tokens": 47108,
+   "tokens_unk": 0
+  },
+  "aiq_Arab": {
+   "bytes": 183160,
+   "bytes_unk": 0,
+   "tokens": 35680,
+   "tokens_unk": 0
+  },
+  "als_Latn": {
+   "bytes": 144994,
+   "bytes_unk": 0,
+   "tokens": 37930,
+   "tokens_unk": 0
+  },
+  "amh_Ethi": {
+   "bytes": 206780,
+   "bytes_unk": 0,
+   "tokens": 38048,
+   "tokens_unk": 0
+  },
+  "ami_Latn": {
+   "bytes": 135070,
+   "bytes_unk": 0,
+   "tokens": 49364,
+   "tokens_unk": 0
+  },
+  "ane_Latn": {
+   "bytes": 176298,
+   "bytes_unk": 0,
+   "tokens": 69540,
+   "tokens_unk": 0
+  },
+  "apc_Arab": {
+   "bytes": 174744,
+   "bytes_unk": 0,
+   "tokens": 36074,
+   "tokens_unk": 0
+  },
+  "arh_Latn": {
+   "bytes": 113334,
+   "bytes_unk": 0,
+   "tokens": 43892,
+   "tokens_unk": 0
+  },
+  "arn_Latn": {
+   "bytes": 134790,
+   "bytes_unk": 0,
+   "tokens": 50186,
+   "tokens_unk": 0
+  },
+  "arz_Arab": {
+   "bytes": 170814,
+   "bytes_unk": 0,
+   "tokens": 33340,
+   "tokens_unk": 0
+  },
+  "arz_Latn": {
+   "bytes": 117950,
+   "bytes_unk": 0,
+   "tokens": 54508,
+   "tokens_unk": 0
+  },
+  "asm_Beng": {
+   "bytes": 309792,
+   "bytes_unk": 0,
+   "tokens": 52936,
+   "tokens_unk": 0
+  },
+  "ayr_Latn": {
+   "bytes": 135030,
+   "bytes_unk": 0,
+   "tokens": 49132,
+   "tokens_unk": 0
+  },
+  "ayz_Latn": {
+   "bytes": 96646,
+   "bytes_unk": 0,
+   "tokens": 35020,
+   "tokens_unk": 0
+  },
+  "azb_Arab": {
+   "bytes": 212500,
+   "bytes_unk": 0,
+   "tokens": 48192,
+   "tokens_unk": 0
+  },
+  "azj_Latn": {
+   "bytes": 141054,
+   "bytes_unk": 0,
+   "tokens": 32054,
+   "tokens_unk": 0
+  },
+  "azm_Latn": {
+   "bytes": 124862,
+   "bytes_unk": 0,
+   "tokens": 52246,
+   "tokens_unk": 0
+  },
+  "bak_Cyrl": {
+   "bytes": 230606,
+   "bytes_unk": 24,
+   "tokens": 64004,
+   "tokens_unk": 74
+  },
+  "bam_Latn": {
+   "bytes": 143132,
+   "bytes_unk": 16,
+   "tokens": 62888,
+   "tokens_unk": 28
+  },
+  "bba_Latn": {
+   "bytes": 127104,
+   "bytes_unk": 8,
+   "tokens": 53520,
+   "tokens_unk": 66
+  },
+  "bel_Cyrl": {
+   "bytes": 217718,
+   "bytes_unk": 0,
+   "tokens": 37076,
+   "tokens_unk": 0
+  },
+  "ben_Beng": {
+   "bytes": 321350,
+   "bytes_unk": 0,
+   "tokens": 38058,
+   "tokens_unk": 0
+  },
+  "ben_Latn": {
+   "bytes": 133464,
+   "bytes_unk": 0,
+   "tokens": 43632,
+   "tokens_unk": 0
+  },
+  "bhb_Deva": {
+   "bytes": 287028,
+   "bytes_unk": 0,
+   "tokens": 45334,
+   "tokens_unk": 0
+  },
+  "bho_Deva": {
+   "bytes": 305924,
+   "bytes_unk": 0,
+   "tokens": 43706,
+   "tokens_unk": 0
+  },
+  "bod_Tibt": {
+   "bytes": 420664,
+   "bytes_unk": 383184,
+   "tokens": 23898,
+   "tokens_unk": 11422
+  },
+  "bos_Latn": {
+   "bytes": 127586,
+   "bytes_unk": 0,
+   "tokens": 33432,
+   "tokens_unk": 0
+  },
+  "bre_Latn": {
+   "bytes": 140888,
+   "bytes_unk": 0,
+   "tokens": 49498,
+   "tokens_unk": 0
+  },
+  "brx_Deva": {
+   "bytes": 350380,
+   "bytes_unk": 0,
+   "tokens": 64162,
+   "tokens_unk": 0
+  },
+  "bsk_Arab": {
+   "bytes": 215394,
+   "bytes_unk": 910,
+   "tokens": 47004,
+   "tokens_unk": 360
+  },
+  "bul_Cyrl": {
+   "bytes": 223708,
+   "bytes_unk": 0,
+   "tokens": 33002,
+   "tokens_unk": 0
+  },
+  "cat_Latn": {
+   "bytes": 132858,
+   "bytes_unk": 0,
+   "tokens": 35878,
+   "tokens_unk": 0
+  },
+  "ceb_Latn": {
+   "bytes": 142160,
+   "bytes_unk": 0,
+   "tokens": 44190,
+   "tokens_unk": 0
+  },
+  "ces_Latn": {
+   "bytes": 129648,
+   "bytes_unk": 0,
+   "tokens": 33872,
+   "tokens_unk": 0
+  },
+  "che_Cyrl": {
+   "bytes": 253860,
+   "bytes_unk": 5576,
+   "tokens": 67384,
+   "tokens_unk": 2962
+  },
+  "chr_Cher": {
+   "bytes": 220226,
+   "bytes_unk": 151440,
+   "tokens": 36470,
+   "tokens_unk": 16208
+  },
+  "cja_Arab": {
+   "bytes": 236412,
+   "bytes_unk": 25068,
+   "tokens": 72832,
+   "tokens_unk": 12652
+  },
+  "cjk_Latn": {
+   "bytes": 134860,
+   "bytes_unk": 0,
+   "tokens": 46304,
+   "tokens_unk": 0
+  },
+  "ckb_Arab": {
+   "bytes": 235650,
+   "bytes_unk": 0,
+   "tokens": 71980,
+   "tokens_unk": 0
+  },
+  "ckl_Latn": {
+   "bytes": 129296,
+   "bytes_unk": 154,
+   "tokens": 47650,
+   "tokens_unk": 122
+  },
+  "cmn_Hans": {
+   "bytes": 106924,
+   "bytes_unk": 6,
+   "tokens": 25342,
+   "tokens_unk": 2
+  },
+  "cmn_Hant": {
+   "bytes": 106992,
+   "bytes_unk": 12,
+   "tokens": 26072,
+   "tokens_unk": 4
+  },
+  "crk_Cans": {
+   "bytes": 237860,
+   "bytes_unk": 165774,
+   "tokens": 37472,
+   "tokens_unk": 16742
+  },
+  "crk_Latn": {
+   "bytes": 160660,
+   "bytes_unk": 0,
+   "tokens": 63546,
+   "tokens_unk": 0
+  },
+  "cym_Latn": {
+   "bytes": 131314,
+   "bytes_unk": 0,
+   "tokens": 41896,
+   "tokens_unk": 0
+  },
+  "dan_Latn": {
+   "bytes": 127018,
+   "bytes_unk": 0,
+   "tokens": 31756,
+   "tokens_unk": 0
+  },
+  "daq_Deva": {
+   "bytes": 285126,
+   "bytes_unk": 0,
+   "tokens": 44192,
+   "tokens_unk": 0
+  },
+  "deu_Latn": {
+   "bytes": 140782,
+   "bytes_unk": 0,
+   "tokens": 32732,
+   "tokens_unk": 0
+  },
+  "dgo_Deva": {
+   "bytes": 330106,
+   "bytes_unk": 0,
+   "tokens": 54598,
+   "tokens_unk": 0
+  },
+  "dik_Latn": {
+   "bytes": 148350,
+   "bytes_unk": 40,
+   "tokens": 64884,
+   "tokens_unk": 218
+  },
+  "diq_Latn": {
+   "bytes": 134850,
+   "bytes_unk": 0,
+   "tokens": 46054,
+   "tokens_unk": 0
+  },
+  "div_Thaa": {
+   "bytes": 300712,
+   "bytes_unk": 240800,
+   "tokens": 37860,
+   "tokens_unk": 16270
+  },
+  "djc_Latn": {
+   "bytes": 85722,
+   "bytes_unk": 100,
+   "tokens": 38558,
+   "tokens_unk": 82
+  },
+  "dje_Latn": {
+   "bytes": 122414,
+   "bytes_unk": 8,
+   "tokens": 42736,
+   "tokens_unk": 8
+  },
+  "dtm_Latn": {
+   "bytes": 129682,
+   "bytes_unk": 4,
+   "tokens": 52446,
+   "tokens_unk": 22
+  },
+  "dts_Latn": {
+   "bytes": 128170,
+   "bytes_unk": 28,
+   "tokens": 58462,
+   "tokens_unk": 44
+  },
+  "dzo_Tibt": {
+   "bytes": 433918,
+   "bytes_unk": 384990,
+   "tokens": 29268,
+   "tokens_unk": 14130
+  },
+  "ekk_Latn": {
+   "bytes": 122736,
+   "bytes_unk": 0,
+   "tokens": 32404,
+   "tokens_unk": 0
+  },
+  "ell_Grek": {
+   "bytes": 238816,
+   "bytes_unk": 0,
+   "tokens": 38350,
+   "tokens_unk": 0
+  },
+  "enb_Latn": {
+   "bytes": 104366,
+   "bytes_unk": 0,
+   "tokens": 37634,
+   "tokens_unk": 0
+  },
+  "eng_Latn": {
+   "bytes": 123983,
+   "bytes_unk": 0,
+   "tokens": 30342,
+   "tokens_unk": 0
+  },
+  "enl_Latn": {
+   "bytes": 131978,
+   "bytes_unk": 0,
+   "tokens": 51560,
+   "tokens_unk": 0
+  },
+  "eus_Latn": {
+   "bytes": 131914,
+   "bytes_unk": 0,
+   "tokens": 35314,
+   "tokens_unk": 0
+  },
+  "ewo_Latn": {
+   "bytes": 128764,
+   "bytes_unk": 16,
+   "tokens": 50484,
+   "tokens_unk": 74
+  },
+  "fao_Latn": {
+   "bytes": 127462,
+   "bytes_unk": 0,
+   "tokens": 40846,
+   "tokens_unk": 0
+  },
+  "fia_Copt": {
+   "bytes": 294244,
+   "bytes_unk": 210594,
+   "tokens": 44134,
+   "tokens_unk": 19744
+  },
+  "fin_Latn": {
+   "bytes": 135470,
+   "bytes_unk": 0,
+   "tokens": 32832,
+   "tokens_unk": 0
+  },
+  "fra_Latn": {
+   "bytes": 148366,
+   "bytes_unk": 0,
+   "tokens": 36276,
+   "tokens_unk": 0
+  },
+  "fry_Latn": {
+   "bytes": 135300,
+   "bytes_unk": 0,
+   "tokens": 41450,
+   "tokens_unk": 0
+  },
+  "fuc_Latn": {
+   "bytes": 131936,
+   "bytes_unk": 14,
+   "tokens": 53504,
+   "tokens_unk": 44
+  },
+  "fuv_Latn": {
+   "bytes": 126040,
+   "bytes_unk": 16,
+   "tokens": 50636,
+   "tokens_unk": 46
+  },
+  "fvr_Latn": {
+   "bytes": 151444,
+   "bytes_unk": 94,
+   "tokens": 62078,
+   "tokens_unk": 88
+  },
+  "gax_Latn": {
+   "bytes": 147266,
+   "bytes_unk": 0,
+   "tokens": 52200,
+   "tokens_unk": 0
+  },
+  "gaz_Latn": {
+   "bytes": 143074,
+   "bytes_unk": 0,
+   "tokens": 51276,
+   "tokens_unk": 0
+  },
+  "gil_Latn": {
+   "bytes": 135104,
+   "bytes_unk": 0,
+   "tokens": 48564,
+   "tokens_unk": 0
+  },
+  "gkp_Latn": {
+   "bytes": 145944,
+   "bytes_unk": 62,
+   "tokens": 67820,
+   "tokens_unk": 70
+  },
+  "gla_Latn": {
+   "bytes": 152206,
+   "bytes_unk": 0,
+   "tokens": 48968,
+   "tokens_unk": 0
+  },
+  "gle_Latn": {
+   "bytes": 152362,
+   "bytes_unk": 0,
+   "tokens": 42984,
+   "tokens_unk": 0
+  },
+  "glg_Latn": {
+   "bytes": 127722,
+   "bytes_unk": 0,
+   "tokens": 31620,
+   "tokens_unk": 0
+  },
+  "gom_Deva": {
+   "bytes": 312636,
+   "bytes_unk": 0,
+   "tokens": 47842,
+   "tokens_unk": 0
+  },
+  "guc_Latn": {
+   "bytes": 154442,
+   "bytes_unk": 0,
+   "tokens": 58878,
+   "tokens_unk": 0
+  },
+  "gug_Latn": {
+   "bytes": 139696,
+   "bytes_unk": 0,
+   "tokens": 53872,
+   "tokens_unk": 0
+  },
+  "guj_Gujr": {
+   "bytes": 296628,
+   "bytes_unk": 0,
+   "tokens": 37574,
+   "tokens_unk": 0
+  },
+  "guz_Latn": {
+   "bytes": 121548,
+   "bytes_unk": 0,
+   "tokens": 43074,
+   "tokens_unk": 0
+  },
+  "gxx_Latn": {
+   "bytes": 136980,
+   "bytes_unk": 0,
+   "tokens": 49414,
+   "tokens_unk": 52
+  },
+  "hat_Latn": {
+   "bytes": 120424,
+   "bytes_unk": 0,
+   "tokens": 43038,
+   "tokens_unk": 0
+  },
+  "hau_Latn": {
+   "bytes": 122104,
+   "bytes_unk": 0,
+   "tokens": 38062,
+   "tokens_unk": 0
+  },
+  "heb_Hebr": {
+   "bytes": 169070,
+   "bytes_unk": 0,
+   "tokens": 31750,
+   "tokens_unk": 0
+  },
+  "heh_Latn": {
+   "bytes": 131966,
+   "bytes_unk": 0,
+   "tokens": 42894,
+   "tokens_unk": 0
+  },
+  "hin_Deva": {
+   "bytes": 303378,
+   "bytes_unk": 0,
+   "tokens": 34866,
+   "tokens_unk": 0
+  },
+  "hin_Latn": {
+   "bytes": 138384,
+   "bytes_unk": 0,
+   "tokens": 43276,
+   "tokens_unk": 0
+  },
+  "hne_Deva": {
+   "bytes": 299202,
+   "bytes_unk": 0,
+   "tokens": 43158,
+   "tokens_unk": 0
+  },
+  "hrv_Latn": {
+   "bytes": 123232,
+   "bytes_unk": 0,
+   "tokens": 32236,
+   "tokens_unk": 0
+  },
+  "hun_Latn": {
+   "bytes": 134476,
+   "bytes_unk": 0,
+   "tokens": 33454,
+   "tokens_unk": 0
+  },
+  "hve_Latn": {
+   "bytes": 146826,
+   "bytes_unk": 0,
+   "tokens": 55552,
+   "tokens_unk": 0
+  },
+  "hye_Armn": {
+   "bytes": 234272,
+   "bytes_unk": 0,
+   "tokens": 38782,
+   "tokens_unk": 0
+  },
+  "ibo_Latn": {
+   "bytes": 146712,
+   "bytes_unk": 0,
+   "tokens": 61756,
+   "tokens_unk": 2
+  },
+  "ijc_Latn": {
+   "bytes": 134652,
+   "bytes_unk": 0,
+   "tokens": 49626,
+   "tokens_unk": 0
+  },
+  "ilo_Latn": {
+   "bytes": 143456,
+   "bytes_unk": 0,
+   "tokens": 46126,
+   "tokens_unk": 0
+  },
+  "ind_Latn": {
+   "bytes": 134654,
+   "bytes_unk": 0,
+   "tokens": 28204,
+   "tokens_unk": 0
+  },
+  "irk_Latn": {
+   "bytes": 124914,
+   "bytes_unk": 0,
+   "tokens": 46304,
+   "tokens_unk": 0
+  },
+  "isl_Latn": {
+   "bytes": 138394,
+   "bytes_unk": 0,
+   "tokens": 36164,
+   "tokens_unk": 0
+  },
+  "ita_Latn": {
+   "bytes": 133446,
+   "bytes_unk": 0,
+   "tokens": 32180,
+   "tokens_unk": 0
+  },
+  "jav_Latn": {
+   "bytes": 132176,
+   "bytes_unk": 0,
+   "tokens": 34866,
+   "tokens_unk": 0
+  },
+  "jmc_Latn": {
+   "bytes": 128550,
+   "bytes_unk": 0,
+   "tokens": 45312,
+   "tokens_unk": 0
+  },
+  "jnj_Latn": {
+   "bytes": 129838,
+   "bytes_unk": 0,
+   "tokens": 47310,
+   "tokens_unk": 0
+  },
+  "jpn_Jpan": {
+   "bytes": 151938,
+   "bytes_unk": 0,
+   "tokens": 30164,
+   "tokens_unk": 0
+  },
+  "kaa_Cyrl": {
+   "bytes": 238866,
+   "bytes_unk": 0,
+   "tokens": 47342,
+   "tokens_unk": 2
+  },
+  "kac_Latn": {
+   "bytes": 156820,
+   "bytes_unk": 0,
+   "tokens": 57538,
+   "tokens_unk": 0
+  },
+  "kai_Latn": {
+   "bytes": 111528,
+   "bytes_unk": 20,
+   "tokens": 39634,
+   "tokens_unk": 10
+  },
+  "kal_Latn": {
+   "bytes": 152300,
+   "bytes_unk": 0,
+   "tokens": 53706,
+   "tokens_unk": 0
+  },
+  "kam_Latn": {
+   "bytes": 144880,
+   "bytes_unk": 0,
+   "tokens": 63534,
+   "tokens_unk": 0
+  },
+  "kan_Knda": {
+   "bytes": 351736,
+   "bytes_unk": 0,
+   "tokens": 37128,
+   "tokens_unk": 0
+  },
+  "kat_Geor": {
+   "bytes": 338670,
+   "bytes_unk": 0,
+   "tokens": 37578,
+   "tokens_unk": 0
+  },
+  "kaz_Cyrl": {
+   "bytes": 232962,
+   "bytes_unk": 0,
+   "tokens": 35342,
+   "tokens_unk": 0
+  },
+  "kea_Latn": {
+   "bytes": 122402,
+   "bytes_unk": 0,
+   "tokens": 39246,
+   "tokens_unk": 0
+  },
+  "kek_Latn": {
+   "bytes": 166402,
+   "bytes_unk": 0,
+   "tokens": 66666,
+   "tokens_unk": 0
+  },
+  "khk_Cyrl": {
+   "bytes": 226838,
+   "bytes_unk": 0,
+   "tokens": 34772,
+   "tokens_unk": 0
+  },
+  "khm_Khmr": {
+   "bytes": 353353,
+   "bytes_unk": 0,
+   "tokens": 37790,
+   "tokens_unk": 0
+  },
+  "khq_Latn": {
+   "bytes": 137120,
+   "bytes_unk": 0,
+   "tokens": 48922,
+   "tokens_unk": 12
+  },
+  "khw_Arab": {
+   "bytes": 215358,
+   "bytes_unk": 544,
+   "tokens": 47966,
+   "tokens_unk": 388
+  },
+  "kin_Latn": {
+   "bytes": 136958,
+   "bytes_unk": 0,
+   "tokens": 49376,
+   "tokens_unk": 0
+  },
+  "kir_Cyrl": {
+   "bytes": 235338,
+   "bytes_unk": 0,
+   "tokens": 36384,
+   "tokens_unk": 0
+  },
+  "kmb_Latn": {
+   "bytes": 141262,
+   "bytes_unk": 0,
+   "tokens": 47168,
+   "tokens_unk": 0
+  },
+  "kmr_Latn": {
+   "bytes": 141234,
+   "bytes_unk": 0,
+   "tokens": 42432,
+   "tokens_unk": 0
+  },
+  "knc_Arab": {
+   "bytes": 191138,
+   "bytes_unk": 0,
+   "tokens": 67068,
+   "tokens_unk": 0
+  },
+  "knw_Latn": {
+   "bytes": 114412,
+   "bytes_unk": 440,
+   "tokens": 53466,
+   "tokens_unk": 870
+  },
+  "kor_Kore": {
+   "bytes": 151704,
+   "bytes_unk": 12,
+   "tokens": 33246,
+   "tokens_unk": 6
+  },
+  "krt_Latn": {
+   "bytes": 122676,
+   "bytes_unk": 0,
+   "tokens": 45950,
+   "tokens_unk": 0
+  },
+  "kru_Deva": {
+   "bytes": 309744,
+   "bytes_unk": 0,
+   "tokens": 51044,
+   "tokens_unk": 0
+  },
+  "ktu_Latn": {
+   "bytes": 159738,
+   "bytes_unk": 0,
+   "tokens": 52820,
+   "tokens_unk": 0
+  },
+  "kuj_Latn": {
+   "bytes": 114412,
+   "bytes_unk": 0,
+   "tokens": 41328,
+   "tokens_unk": 0
+  },
+  "kwy_Latn": {
+   "bytes": 125622,
+   "bytes_unk": 0,
+   "tokens": 43394,
+   "tokens_unk": 0
+  },
+  "lao_Laoo": {
+   "bytes": 308660,
+   "bytes_unk": 0,
+   "tokens": 38098,
+   "tokens_unk": 0
+  },
+  "led_Latn": {
+   "bytes": 128712,
+   "bytes_unk": 12,
+   "tokens": 48478,
+   "tokens_unk": 28
+  },
+  "lgg_Latn": {
+   "bytes": 141150,
+   "bytes_unk": 0,
+   "tokens": 50558,
+   "tokens_unk": 0
+  },
+  "lij_Latn": {
+   "bytes": 142318,
+   "bytes_unk": 0,
+   "tokens": 49000,
+   "tokens_unk": 0
+  },
+  "lim_Latn": {
+   "bytes": 132244,
+   "bytes_unk": 0,
+   "tokens": 45076,
+   "tokens_unk": 0
+  },
+  "lin_Latn": {
+   "bytes": 138310,
+   "bytes_unk": 8,
+   "tokens": 48334,
+   "tokens_unk": 16
+  },
+  "lir_Latn": {
+   "bytes": 120676,
+   "bytes_unk": 0,
+   "tokens": 30892,
+   "tokens_unk": 0
+  },
+  "lit_Latn": {
+   "bytes": 130170,
+   "bytes_unk": 0,
+   "tokens": 34512,
+   "tokens_unk": 0
+  },
+  "loa_Latn": {
+   "bytes": 145218,
+   "bytes_unk": 0,
+   "tokens": 44166,
+   "tokens_unk": 0
+  },
+  "loh_Latn": {
+   "bytes": 126442,
+   "bytes_unk": 0,
+   "tokens": 46858,
+   "tokens_unk": 0
+  },
+  "lug_Latn": {
+   "bytes": 123412,
+   "bytes_unk": 0,
+   "tokens": 44344,
+   "tokens_unk": 0
+  },
+  "luo_Latn": {
+   "bytes": 126372,
+   "bytes_unk": 0,
+   "tokens": 44104,
+   "tokens_unk": 0
+  },
+  "lvs_Latn": {
+   "bytes": 132058,
+   "bytes_unk": 0,
+   "tokens": 35030,
+   "tokens_unk": 0
+  },
+  "maf_Latn": {
+   "bytes": 117666,
+   "bytes_unk": 0,
+   "tokens": 45540,
+   "tokens_unk": 2
+  },
+  "mai_Deva": {
+   "bytes": 305236,
+   "bytes_unk": 0,
+   "tokens": 47728,
+   "tokens_unk": 0
+  },
+  "mal_Mlym": {
+   "bytes": 396724,
+   "bytes_unk": 0,
+   "tokens": 38608,
+   "tokens_unk": 0
+  },
+  "mam_Latn": {
+   "bytes": 143102,
+   "bytes_unk": 0,
+   "tokens": 70788,
+   "tokens_unk": 0
+  },
+  "mar_Deva": {
+   "bytes": 314906,
+   "bytes_unk": 0,
+   "tokens": 33908,
+   "tokens_unk": 0
+  },
+  "mas_Latn": {
+   "bytes": 121846,
+   "bytes_unk": 0,
+   "tokens": 43620,
+   "tokens_unk": 0
+  },
+  "mey_Latn": {
+   "bytes": 131454,
+   "bytes_unk": 1440,
+   "tokens": 59152,
+   "tokens_unk": 956
+  },
+  "mie_Latn": {
+   "bytes": 138088,
+   "bytes_unk": 0,
+   "tokens": 50594,
+   "tokens_unk": 0
+  },
+  "min_Arab": {
+   "bytes": 233064,
+   "bytes_unk": 7492,
+   "tokens": 63030,
+   "tokens_unk": 3906
+  },
+  "miq_Latn": {
+   "bytes": 145080,
+   "bytes_unk": 0,
+   "tokens": 48696,
+   "tokens_unk": 0
+  },
+  "mkd_Cyrl": {
+   "bytes": 226378,
+   "bytes_unk": 0,
+   "tokens": 34064,
+   "tokens_unk": 0
+  },
+  "mlt_Latn": {
+   "bytes": 141180,
+   "bytes_unk": 0,
+   "tokens": 57700,
+   "tokens_unk": 0
+  },
+  "mos_Latn": {
+   "bytes": 135102,
+   "bytes_unk": 0,
+   "tokens": 58342,
+   "tokens_unk": 6
+  },
+  "mri_Latn": {
+   "bytes": 148298,
+   "bytes_unk": 0,
+   "tokens": 57020,
+   "tokens_unk": 0
+  },
+  "mtq_Latn": {
+   "bytes": 145442,
+   "bytes_unk": 0,
+   "tokens": 35282,
+   "tokens_unk": 0
+  },
+  "mya_Mymr": {
+   "bytes": 408363,
+   "bytes_unk": 0,
+   "tokens": 47410,
+   "tokens_unk": 0
+  },
+  "mzl_Latn": {
+   "bytes": 208642,
+   "bytes_unk": 0,
+   "tokens": 89128,
+   "tokens_unk": 0
+  },
+  "naq_Latn": {
+   "bytes": 146804,
+   "bytes_unk": 1216,
+   "tokens": 70220,
+   "tokens_unk": 2136
+  },
+  "nhe_Latn": {
+   "bytes": 139084,
+   "bytes_unk": 0,
+   "tokens": 49360,
+   "tokens_unk": 0
+  },
+  "nld_Latn": {
+   "bytes": 132500,
+   "bytes_unk": 0,
+   "tokens": 32576,
+   "tokens_unk": 0
+  },
+  "nlv_Latn": {
+   "bytes": 152706,
+   "bytes_unk": 0,
+   "tokens": 53612,
+   "tokens_unk": 0
+  },
+  "nno_Latn": {
+   "bytes": 125040,
+   "bytes_unk": 0,
+   "tokens": 34256,
+   "tokens_unk": 0
+  },
+  "npi_Deva": {
+   "bytes": 332200,
+   "bytes_unk": 0,
+   "tokens": 34692,
+   "tokens_unk": 0
+  },
+  "nso_Latn": {
+   "bytes": 155462,
+   "bytes_unk": 0,
+   "tokens": 55118,
+   "tokens_unk": 0
+  },
+  "nus_Latn": {
+   "bytes": 178320,
+   "bytes_unk": 46,
+   "tokens": 82550,
+   "tokens_unk": 288
+  },
+  "nya_Latn": {
+   "bytes": 132890,
+   "bytes_unk": 0,
+   "tokens": 45002,
+   "tokens_unk": 0
+  },
+  "ory_Orya": {
+   "bytes": 325791,
+   "bytes_unk": 0,
+   "tokens": 40260,
+   "tokens_unk": 0
+  },
+  "pan_Guru": {
+   "bytes": 312094,
+   "bytes_unk": 0,
+   "tokens": 43150,
+   "tokens_unk": 0
+  },
+  "pbs_Latn": {
+   "bytes": 172434,
+   "bytes_unk": 30,
+   "tokens": 78242,
+   "tokens_unk": 18
+  },
+  "pbt_Arab": {
+   "bytes": 218942,
+   "bytes_unk": 0,
+   "tokens": 45374,
+   "tokens_unk": 0
+  },
+  "pcm_Latn": {
+   "bytes": 115156,
+   "bytes_unk": 0,
+   "tokens": 31222,
+   "tokens_unk": 0
+  },
+  "pes_Arab": {
+   "bytes": 212728,
+   "bytes_unk": 0,
+   "tokens": 34300,
+   "tokens_unk": 0
+  },
+  "plt_Latn": {
+   "bytes": 149864,
+   "bytes_unk": 0,
+   "tokens": 45552,
+   "tokens_unk": 0
+  },
+  "pol_Latn": {
+   "bytes": 132248,
+   "bytes_unk": 0,
+   "tokens": 32638,
+   "tokens_unk": 0
+  },
+  "por_Latn_braz1246": {
+   "bytes": 132908,
+   "bytes_unk": 0,
+   "tokens": 31438,
+   "tokens_unk": 0
+  },
+  "quc_Latn": {
+   "bytes": 139572,
+   "bytes_unk": 0,
+   "tokens": 61466,
+   "tokens_unk": 0
+  },
+  "quh_Latn": {
+   "bytes": 141018,
+   "bytes_unk": 0,
+   "tokens": 51394,
+   "tokens_unk": 0
+  },
+  "quz_Latn": {
+   "bytes": 128996,
+   "bytes_unk": 0,
+   "tokens": 47038,
+   "tokens_unk": 0
+  },
+  "rob_Latn": {
+   "bytes": 129810,
+   "bytes_unk": 0,
+   "tokens": 40222,
+   "tokens_unk": 0
+  },
+  "roh_Latn": {
+   "bytes": 139886,
+   "bytes_unk": 0,
+   "tokens": 44998,
+   "tokens_unk": 0
+  },
+  "ron_Latn": {
+   "bytes": 139380,
+   "bytes_unk": 0,
+   "tokens": 35144,
+   "tokens_unk": 0
+  },
+  "rus_Cyrl": {
+   "bytes": 227868,
+   "bytes_unk": 0,
+   "tokens": 32762,
+   "tokens_unk": 0
+  },
+  "sat_Olck": {
+   "bytes": 351576,
+   "bytes_unk": 253062,
+   "tokens": 51090,
+   "tokens_unk": 24122
+  },
+  "sba_Latn": {
+   "bytes": 126802,
+   "bytes_unk": 0,
+   "tokens": 46442,
+   "tokens_unk": 0
+  },
+  "scn_Latn": {
+   "bytes": 132338,
+   "bytes_unk": 0,
+   "tokens": 45774,
+   "tokens_unk": 0
+  },
+  "sgc_Latn": {
+   "bytes": 112830,
+   "bytes_unk": 0,
+   "tokens": 39310,
+   "tokens_unk": 0
+  },
+  "shn_Mymr": {
+   "bytes": 436922,
+   "bytes_unk": 0,
+   "tokens": 115982,
+   "tokens_unk": 0
+  },
+  "sif_Latn": {
+   "bytes": 139668,
+   "bytes_unk": 4,
+   "tokens": 64750,
+   "tokens_unk": 56
+  },
+  "sin_Sinh": {
+   "bytes": 333448,
+   "bytes_unk": 0,
+   "tokens": 38638,
+   "tokens_unk": 0
+  },
+  "slk_Latn": {
+   "bytes": 134726,
+   "bytes_unk": 0,
+   "tokens": 34958,
+   "tokens_unk": 0
+  },
+  "slv_Latn": {
+   "bytes": 123416,
+   "bytes_unk": 0,
+   "tokens": 33004,
+   "tokens_unk": 0
+  },
+  "sme_Latn": {
+   "bytes": 138138,
+   "bytes_unk": 0,
+   "tokens": 51026,
+   "tokens_unk": 0
+  },
+  "sna_Latn": {
+   "bytes": 131144,
+   "bytes_unk": 0,
+   "tokens": 45746,
+   "tokens_unk": 0
+  },
+  "snd_Arab": {
+   "bytes": 206268,
+   "bytes_unk": 0,
+   "tokens": 37340,
+   "tokens_unk": 0
+  },
+  "som_Latn": {
+   "bytes": 147512,
+   "bytes_unk": 0,
+   "tokens": 42868,
+   "tokens_unk": 0
+  },
+  "sot_Latn": {
+   "bytes": 144452,
+   "bytes_unk": 0,
+   "tokens": 51920,
+   "tokens_unk": 0
+  },
+  "spa_Latn": {
+   "bytes": 135092,
+   "bytes_unk": 0,
+   "tokens": 32304,
+   "tokens_unk": 0
+  },
+  "sro_Latn": {
+   "bytes": 131338,
+   "bytes_unk": 0,
+   "tokens": 42882,
+   "tokens_unk": 0
+  },
+  "srp_Cyrl": {
+   "bytes": 213186,
+   "bytes_unk": 0,
+   "tokens": 34046,
+   "tokens_unk": 0
+  },
+  "ssw_Latn": {
+   "bytes": 131054,
+   "bytes_unk": 0,
+   "tokens": 44204,
+   "tokens_unk": 0
+  },
+  "sun_Latn": {
+   "bytes": 139372,
+   "bytes_unk": 0,
+   "tokens": 40056,
+   "tokens_unk": 0
+  },
+  "swe_Latn": {
+   "bytes": 129282,
+   "bytes_unk": 0,
+   "tokens": 30992,
+   "tokens_unk": 0
+  },
+  "swh_Latn": {
+   "bytes": 128528,
+   "bytes_unk": 0,
+   "tokens": 34344,
+   "tokens_unk": 0
+  },
+  "szl_Latn": {
+   "bytes": 131754,
+   "bytes_unk": 0,
+   "tokens": 47098,
+   "tokens_unk": 0
+  },
+  "tam_Latn": {
+   "bytes": 167564,
+   "bytes_unk": 0,
+   "tokens": 54964,
+   "tokens_unk": 0
+  },
+  "tam_Taml": {
+   "bytes": 406194,
+   "bytes_unk": 0,
+   "tokens": 37738,
+   "tokens_unk": 0
+  },
+  "taq_Latn": {
+   "bytes": 126302,
+   "bytes_unk": 0,
+   "tokens": 46012,
+   "tokens_unk": 0
+  },
+  "taq_Tfng": {
+   "bytes": 291728,
+   "bytes_unk": 216216,
+   "tokens": 40212,
+   "tokens_unk": 18128
+  },
+  "tat_Cyrl": {
+   "bytes": 230256,
+   "bytes_unk": 0,
+   "tokens": 54914,
+   "tokens_unk": 12
+  },
+  "tda_Latn": {
+   "bytes": 106596,
+   "bytes_unk": 50,
+   "tokens": 45058,
+   "tokens_unk": 260
+  },
+  "tel_Latn": {
+   "bytes": 145306,
+   "bytes_unk": 0,
+   "tokens": 45118,
+   "tokens_unk": 0
+  },
+  "tel_Telu": {
+   "bytes": 344704,
+   "bytes_unk": 0,
+   "tokens": 37178,
+   "tokens_unk": 0
+  },
+  "tgk_Cyrl": {
+   "bytes": 245558,
+   "bytes_unk": 1044,
+   "tokens": 61576,
+   "tokens_unk": 844
+  },
+  "tgl_Latn": {
+   "bytes": 150510,
+   "bytes_unk": 0,
+   "tokens": 39380,
+   "tokens_unk": 0
+  },
+  "tha_Thai": {
+   "bytes": 306972,
+   "bytes_unk": 0,
+   "tokens": 27630,
+   "tokens_unk": 0
+  },
+  "tir_Ethi": {
+   "bytes": 210392,
+   "bytes_unk": 0,
+   "tokens": 55414,
+   "tokens_unk": 6
+  },
+  "toc_Latn": {
+   "bytes": 155602,
+   "bytes_unk": 0,
+   "tokens": 55720,
+   "tokens_unk": 0
+  },
+  "tpi_Latn": {
+   "bytes": 142524,
+   "bytes_unk": 0,
+   "tokens": 46092,
+   "tokens_unk": 0
+  },
+  "tpl_Latn": {
+   "bytes": 223358,
+   "bytes_unk": 42,
+   "tokens": 84498,
+   "tokens_unk": 24
+  },
+  "tsg_Latn": {
+   "bytes": 134862,
+   "bytes_unk": 0,
+   "tokens": 42460,
+   "tokens_unk": 0
+  },
+  "tsn_Latn": {
+   "bytes": 150646,
+   "bytes_unk": 0,
+   "tokens": 53994,
+   "tokens_unk": 0
+  },
+  "tso_Latn": {
+   "bytes": 150496,
+   "bytes_unk": 0,
+   "tokens": 53872,
+   "tokens_unk": 0
+  },
+  "tsz_Latn": {
+   "bytes": 146936,
+   "bytes_unk": 0,
+   "tokens": 53632,
+   "tokens_unk": 0
+  },
+  "tur_Latn": {
+   "bytes": 129164,
+   "bytes_unk": 0,
+   "tokens": 28958,
+   "tokens_unk": 0
+  },
+  "twi_Latn": {
+   "bytes": 132700,
+   "bytes_unk": 28,
+   "tokens": 57936,
+   "tokens_unk": 140
+  },
+  "tzh_Latn": {
+   "bytes": 150604,
+   "bytes_unk": 0,
+   "tokens": 55834,
+   "tokens_unk": 0
+  },
+  "tzm_Tfng": {
+   "bytes": 252262,
+   "bytes_unk": 172128,
+   "tokens": 41956,
+   "tokens_unk": 18896
+  },
+  "uig_Arab": {
+   "bytes": 266938,
+   "bytes_unk": 0,
+   "tokens": 48862,
+   "tokens_unk": 0
+  },
+  "ukr_Cyrl": {
+   "bytes": 222100,
+   "bytes_unk": 0,
+   "tokens": 34830,
+   "tokens_unk": 0
+  },
+  "umb_Latn": {
+   "bytes": 131332,
+   "bytes_unk": 0,
+   "tokens": 45020,
+   "tokens_unk": 0
+  },
+  "urd_Arab": {
+   "bytes": 215818,
+   "bytes_unk": 0,
+   "tokens": 34942,
+   "tokens_unk": 0
+  },
+  "urd_Latn": {
+   "bytes": 144716,
+   "bytes_unk": 0,
+   "tokens": 44830,
+   "tokens_unk": 0
+  },
+  "uzn_Latn": {
+   "bytes": 136898,
+   "bytes_unk": 0,
+   "tokens": 38906,
+   "tokens_unk": 0
+  },
+  "ven_Latn": {
+   "bytes": 153402,
+   "bytes_unk": 3996,
+   "tokens": 59136,
+   "tokens_unk": 2662
+  },
+  "vie_Latn": {
+   "bytes": 166650,
+   "bytes_unk": 0,
+   "tokens": 33958,
+   "tokens_unk": 0
+  },
+  "vmw_Latn": {
+   "bytes": 131424,
+   "bytes_unk": 0,
+   "tokens": 47094,
+   "tokens_unk": 0
+  },
+  "war_Latn": {
+   "bytes": 146004,
+   "bytes_unk": 0,
+   "tokens": 44666,
+   "tokens_unk": 0
+  },
+  "wlv_Latn": {
+   "bytes": 115320,
+   "bytes_unk": 0,
+   "tokens": 45660,
+   "tokens_unk": 0
+  },
+  "wol_Latn": {
+   "bytes": 122634,
+   "bytes_unk": 0,
+   "tokens": 47472,
+   "tokens_unk": 0
+  },
+  "wuu_Hans": {
+   "bytes": 108626,
+   "bytes_unk": 1176,
+   "tokens": 30162,
+   "tokens_unk": 492
+  },
+  "xho_Latn": {
+   "bytes": 129678,
+   "bytes_unk": 0,
+   "tokens": 42836,
+   "tokens_unk": 0
+  },
+  "xuu_Latn": {
+   "bytes": 142518,
+   "bytes_unk": 940,
+   "tokens": 65512,
+   "tokens_unk": 1236
+  },
+  "ydd_Hebr": {
+   "bytes": 262310,
+   "bytes_unk": 0,
+   "tokens": 50742,
+   "tokens_unk": 0
+  },
+  "yor_Latn": {
+   "bytes": 185608,
+   "bytes_unk": 110,
+   "tokens": 73432,
+   "tokens_unk": 116
+  },
+  "yua_Latn": {
+   "bytes": 180068,
+   "bytes_unk": 0,
+   "tokens": 79398,
+   "tokens_unk": 0
+  },
+  "yue_Hant": {
+   "bytes": 105146,
+   "bytes_unk": 30,
+   "tokens": 28782,
+   "tokens_unk": 10
+  },
+  "zai_Latn": {
+   "bytes": 141224,
+   "bytes_unk": 0,
+   "tokens": 49810,
+   "tokens_unk": 0
+  },
+  "zne_Latn": {
+   "bytes": 134492,
+   "bytes_unk": 0,
+   "tokens": 46460,
+   "tokens_unk": 0
+  },
+  "zsm_Latn": {
+   "bytes": 120502,
+   "bytes_unk": 0,
+   "tokens": 25962,
+   "tokens_unk": 0
+  },
+  "zul_Latn": {
+   "bytes": 135352,
+   "bytes_unk": 0,
+   "tokens": 43910,
+   "tokens_unk": 0
+  }
+ }
+}

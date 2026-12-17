@@ -1,0 +1,1547 @@
+{
+  "label": "aligned_v3.2.lmeval.tkfanta-lm5-af0.2-evsib_in_language-ondec.s1",
+  "tasks": [
+    "sib200"
+  ],
+  "checkpoint": "checkpoints/exp/aligned_v3/models/m5_a0.2.decoder.s1/final.pt",
+  "system": "fanta",
+  "tokenizer_checkpoint": "checkpoints/exp/aligned_v3/seg/m5_a0.2_s0.pt",
+  "shard_dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/aligned_v3/pretrain_data/m5_a0.2/final",
+  "num_fewshot": 8,
+  "results": {
+    "sib200_ace_Arab": {
+      "name": "sib200_ace_Arab",
+      "alias": "sib200_ace_Arab",
+      "sample_len": 200,
+      "acc,none": 0.175,
+      "acc_stderr,none": 0.026935153843310675
+    },
+    "sib200_ace_Latn": {
+      "name": "sib200_ace_Latn",
+      "alias": "sib200_ace_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_acm_Arab": {
+      "name": "sib200_acm_Arab",
+      "alias": "sib200_acm_Arab",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_acq_Arab": {
+      "name": "sib200_acq_Arab",
+      "alias": "sib200_acq_Arab",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_aeb_Arab": {
+      "name": "sib200_aeb_Arab",
+      "alias": "sib200_aeb_Arab",
+      "sample_len": 99,
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": 0.0419960525565808
+    },
+    "sib200_afr_Latn": {
+      "name": "sib200_afr_Latn",
+      "alias": "sib200_afr_Latn",
+      "sample_len": 99,
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": 0.0419960525565808
+    },
+    "sib200_ajp_Arab": {
+      "name": "sib200_ajp_Arab",
+      "alias": "sib200_ajp_Arab",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_aka_Latn": {
+      "name": "sib200_aka_Latn",
+      "alias": "sib200_aka_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_als_Latn": {
+      "name": "sib200_als_Latn",
+      "alias": "sib200_als_Latn",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_amh_Ethi": {
+      "name": "sib200_amh_Ethi",
+      "alias": "sib200_amh_Ethi",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_apc_Arab": {
+      "name": "sib200_apc_Arab",
+      "alias": "sib200_apc_Arab",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_arb_Arab": {
+      "name": "sib200_arb_Arab",
+      "alias": "sib200_arb_Arab",
+      "sample_len": 200,
+      "acc,none": 0.165,
+      "acc_stderr,none": 0.02631229148928473
+    },
+    "sib200_arb_Latn": {
+      "name": "sib200_arb_Latn",
+      "alias": "sib200_arb_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_ars_Arab": {
+      "name": "sib200_ars_Arab",
+      "alias": "sib200_ars_Arab",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_ary_Arab": {
+      "name": "sib200_ary_Arab",
+      "alias": "sib200_ary_Arab",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_arz_Arab": {
+      "name": "sib200_arz_Arab",
+      "alias": "sib200_arz_Arab",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_asm_Beng": {
+      "name": "sib200_asm_Beng",
+      "alias": "sib200_asm_Beng",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_ast_Latn": {
+      "name": "sib200_ast_Latn",
+      "alias": "sib200_ast_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_awa_Deva": {
+      "name": "sib200_awa_Deva",
+      "alias": "sib200_awa_Deva",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_ayr_Latn": {
+      "name": "sib200_ayr_Latn",
+      "alias": "sib200_ayr_Latn",
+      "sample_len": 99,
+      "acc,none": 0.10101010101010101,
+      "acc_stderr,none": 0.030440148787487714
+    },
+    "sib200_azb_Arab": {
+      "name": "sib200_azb_Arab",
+      "alias": "sib200_azb_Arab",
+      "sample_len": 88,
+      "acc,none": 0.11363636363636363,
+      "acc_stderr,none": 0.03402553816001945
+    },
+    "sib200_azj_Latn": {
+      "name": "sib200_azj_Latn",
+      "alias": "sib200_azj_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_bak_Cyrl": {
+      "name": "sib200_bak_Cyrl",
+      "alias": "sib200_bak_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_bam_Latn": {
+      "name": "sib200_bam_Latn",
+      "alias": "sib200_bam_Latn",
+      "sample_len": 98,
+      "acc,none": 0.14285714285714285,
+      "acc_stderr,none": 0.0355297145267005
+    },
+    "sib200_ban_Latn": {
+      "name": "sib200_ban_Latn",
+      "alias": "sib200_ban_Latn",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_bel_Cyrl": {
+      "name": "sib200_bel_Cyrl",
+      "alias": "sib200_bel_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_bem_Latn": {
+      "name": "sib200_bem_Latn",
+      "alias": "sib200_bem_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_ben_Beng": {
+      "name": "sib200_ben_Beng",
+      "alias": "sib200_ben_Beng",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_bho_Deva": {
+      "name": "sib200_bho_Deva",
+      "alias": "sib200_bho_Deva",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_bjn_Arab": {
+      "name": "sib200_bjn_Arab",
+      "alias": "sib200_bjn_Arab",
+      "sample_len": 200,
+      "acc,none": 0.21,
+      "acc_stderr,none": 0.028873315391699354
+    },
+    "sib200_bjn_Latn": {
+      "name": "sib200_bjn_Latn",
+      "alias": "sib200_bjn_Latn",
+      "sample_len": 99,
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": 0.0419960525565808
+    },
+    "sib200_bod_Tibt": {
+      "name": "sib200_bod_Tibt",
+      "alias": "sib200_bod_Tibt",
+      "sample_len": 17,
+      "acc,none": 0.0,
+      "acc_stderr,none": 0.0
+    },
+    "sib200_bos_Latn": {
+      "name": "sib200_bos_Latn",
+      "alias": "sib200_bos_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_bug_Latn": {
+      "name": "sib200_bug_Latn",
+      "alias": "sib200_bug_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_bul_Cyrl": {
+      "name": "sib200_bul_Cyrl",
+      "alias": "sib200_bul_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_cat_Latn": {
+      "name": "sib200_cat_Latn",
+      "alias": "sib200_cat_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_ceb_Latn": {
+      "name": "sib200_ceb_Latn",
+      "alias": "sib200_ceb_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_ces_Latn": {
+      "name": "sib200_ces_Latn",
+      "alias": "sib200_ces_Latn",
+      "sample_len": 99,
+      "acc,none": 0.23232323232323232,
+      "acc_stderr,none": 0.04266016017054685
+    },
+    "sib200_cjk_Latn": {
+      "name": "sib200_cjk_Latn",
+      "alias": "sib200_cjk_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_ckb_Arab": {
+      "name": "sib200_ckb_Arab",
+      "alias": "sib200_ckb_Arab",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_crh_Latn": {
+      "name": "sib200_crh_Latn",
+      "alias": "sib200_crh_Latn",
+      "sample_len": 99,
+      "acc,none": 0.23232323232323232,
+      "acc_stderr,none": 0.04266016017054685
+    },
+    "sib200_cym_Latn": {
+      "name": "sib200_cym_Latn",
+      "alias": "sib200_cym_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_dan_Latn": {
+      "name": "sib200_dan_Latn",
+      "alias": "sib200_dan_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_deu_Latn": {
+      "name": "sib200_deu_Latn",
+      "alias": "sib200_deu_Latn",
+      "sample_len": 99,
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": 0.0419960525565808
+    },
+    "sib200_dik_Latn": {
+      "name": "sib200_dik_Latn",
+      "alias": "sib200_dik_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_dyu_Latn": {
+      "name": "sib200_dyu_Latn",
+      "alias": "sib200_dyu_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_dzo_Tibt": {
+      "name": "sib200_dzo_Tibt",
+      "alias": "sib200_dzo_Tibt",
+      "sample_len": 98,
+      "acc,none": 0.14285714285714285,
+      "acc_stderr,none": 0.0355297145267005
+    },
+    "sib200_ell_Grek": {
+      "name": "sib200_ell_Grek",
+      "alias": "sib200_ell_Grek",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_eng_Latn": {
+      "name": "sib200_eng_Latn",
+      "alias": "sib200_eng_Latn",
+      "sample_len": 99,
+      "acc,none": 0.23232323232323232,
+      "acc_stderr,none": 0.04266016017054685
+    },
+    "sib200_epo_Latn": {
+      "name": "sib200_epo_Latn",
+      "alias": "sib200_epo_Latn",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_est_Latn": {
+      "name": "sib200_est_Latn",
+      "alias": "sib200_est_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_eus_Latn": {
+      "name": "sib200_eus_Latn",
+      "alias": "sib200_eus_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_ewe_Latn": {
+      "name": "sib200_ewe_Latn",
+      "alias": "sib200_ewe_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_fao_Latn": {
+      "name": "sib200_fao_Latn",
+      "alias": "sib200_fao_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_fij_Latn": {
+      "name": "sib200_fij_Latn",
+      "alias": "sib200_fij_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_fin_Latn": {
+      "name": "sib200_fin_Latn",
+      "alias": "sib200_fin_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_fon_Latn": {
+      "name": "sib200_fon_Latn",
+      "alias": "sib200_fon_Latn",
+      "sample_len": 99,
+      "acc,none": 0.12121212121212122,
+      "acc_stderr,none": 0.0329687147439996
+    },
+    "sib200_fra_Latn": {
+      "name": "sib200_fra_Latn",
+      "alias": "sib200_fra_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_fur_Latn": {
+      "name": "sib200_fur_Latn",
+      "alias": "sib200_fur_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_fuv_Latn": {
+      "name": "sib200_fuv_Latn",
+      "alias": "sib200_fuv_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_gaz_Latn": {
+      "name": "sib200_gaz_Latn",
+      "alias": "sib200_gaz_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_gla_Latn": {
+      "name": "sib200_gla_Latn",
+      "alias": "sib200_gla_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_gle_Latn": {
+      "name": "sib200_gle_Latn",
+      "alias": "sib200_gle_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_glg_Latn": {
+      "name": "sib200_glg_Latn",
+      "alias": "sib200_glg_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_grn_Latn": {
+      "name": "sib200_grn_Latn",
+      "alias": "sib200_grn_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_guj_Gujr": {
+      "name": "sib200_guj_Gujr",
+      "alias": "sib200_guj_Gujr",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_hat_Latn": {
+      "name": "sib200_hat_Latn",
+      "alias": "sib200_hat_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_hau_Latn": {
+      "name": "sib200_hau_Latn",
+      "alias": "sib200_hau_Latn",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_heb_Hebr": {
+      "name": "sib200_heb_Hebr",
+      "alias": "sib200_heb_Hebr",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_hin_Deva": {
+      "name": "sib200_hin_Deva",
+      "alias": "sib200_hin_Deva",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_hne_Deva": {
+      "name": "sib200_hne_Deva",
+      "alias": "sib200_hne_Deva",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_hrv_Latn": {
+      "name": "sib200_hrv_Latn",
+      "alias": "sib200_hrv_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_hun_Latn": {
+      "name": "sib200_hun_Latn",
+      "alias": "sib200_hun_Latn",
+      "sample_len": 99,
+      "acc,none": 0.12121212121212122,
+      "acc_stderr,none": 0.0329687147439996
+    },
+    "sib200_hye_Armn": {
+      "name": "sib200_hye_Armn",
+      "alias": "sib200_hye_Armn",
+      "sample_len": 99,
+      "acc,none": 0.1414141414141414,
+      "acc_stderr,none": 0.03519858850692775
+    },
+    "sib200_ibo_Latn": {
+      "name": "sib200_ibo_Latn",
+      "alias": "sib200_ibo_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_ilo_Latn": {
+      "name": "sib200_ilo_Latn",
+      "alias": "sib200_ilo_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_ind_Latn": {
+      "name": "sib200_ind_Latn",
+      "alias": "sib200_ind_Latn",
+      "sample_len": 99,
+      "acc,none": 0.2727272727272727,
+      "acc_stderr,none": 0.04498833266412668
+    },
+    "sib200_isl_Latn": {
+      "name": "sib200_isl_Latn",
+      "alias": "sib200_isl_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_ita_Latn": {
+      "name": "sib200_ita_Latn",
+      "alias": "sib200_ita_Latn",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_jav_Latn": {
+      "name": "sib200_jav_Latn",
+      "alias": "sib200_jav_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_kab_Latn": {
+      "name": "sib200_kab_Latn",
+      "alias": "sib200_kab_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_kac_Latn": {
+      "name": "sib200_kac_Latn",
+      "alias": "sib200_kac_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_kam_Latn": {
+      "name": "sib200_kam_Latn",
+      "alias": "sib200_kam_Latn",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_kan_Knda": {
+      "name": "sib200_kan_Knda",
+      "alias": "sib200_kan_Knda",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_kas_Arab": {
+      "name": "sib200_kas_Arab",
+      "alias": "sib200_kas_Arab",
+      "sample_len": 200,
+      "acc,none": 0.175,
+      "acc_stderr,none": 0.026935153843310675
+    },
+    "sib200_kas_Deva": {
+      "name": "sib200_kas_Deva",
+      "alias": "sib200_kas_Deva",
+      "sample_len": 96,
+      "acc,none": 0.1875,
+      "acc_stderr,none": 0.040045204719824215
+    },
+    "sib200_kat_Geor": {
+      "name": "sib200_kat_Geor",
+      "alias": "sib200_kat_Geor",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_kaz_Cyrl": {
+      "name": "sib200_kaz_Cyrl",
+      "alias": "sib200_kaz_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_kbp_Latn": {
+      "name": "sib200_kbp_Latn",
+      "alias": "sib200_kbp_Latn",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_kea_Latn": {
+      "name": "sib200_kea_Latn",
+      "alias": "sib200_kea_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_khk_Cyrl": {
+      "name": "sib200_khk_Cyrl",
+      "alias": "sib200_khk_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_khm_Khmr": {
+      "name": "sib200_khm_Khmr",
+      "alias": "sib200_khm_Khmr",
+      "sample_len": 84,
+      "acc,none": 0.25,
+      "acc_stderr,none": 0.04752931878933585
+    },
+    "sib200_kik_Latn": {
+      "name": "sib200_kik_Latn",
+      "alias": "sib200_kik_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_kin_Latn": {
+      "name": "sib200_kin_Latn",
+      "alias": "sib200_kin_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_kir_Cyrl": {
+      "name": "sib200_kir_Cyrl",
+      "alias": "sib200_kir_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_kmb_Latn": {
+      "name": "sib200_kmb_Latn",
+      "alias": "sib200_kmb_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_kmr_Latn": {
+      "name": "sib200_kmr_Latn",
+      "alias": "sib200_kmr_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_knc_Arab": {
+      "name": "sib200_knc_Arab",
+      "alias": "sib200_knc_Arab",
+      "sample_len": 200,
+      "acc,none": 0.16,
+      "acc_stderr,none": 0.02598801424545766
+    },
+    "sib200_knc_Latn": {
+      "name": "sib200_knc_Latn",
+      "alias": "sib200_knc_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_kon_Latn": {
+      "name": "sib200_kon_Latn",
+      "alias": "sib200_kon_Latn",
+      "sample_len": 99,
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": 0.0419960525565808
+    },
+    "sib200_kor_Hang": {
+      "name": "sib200_kor_Hang",
+      "alias": "sib200_kor_Hang",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_lao_Laoo": {
+      "name": "sib200_lao_Laoo",
+      "alias": "sib200_lao_Laoo",
+      "sample_len": 83,
+      "acc,none": 0.1566265060240964,
+      "acc_stderr,none": 0.04013614690312244
+    },
+    "sib200_lij_Latn": {
+      "name": "sib200_lij_Latn",
+      "alias": "sib200_lij_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_lim_Latn": {
+      "name": "sib200_lim_Latn",
+      "alias": "sib200_lim_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_lin_Latn": {
+      "name": "sib200_lin_Latn",
+      "alias": "sib200_lin_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_lit_Latn": {
+      "name": "sib200_lit_Latn",
+      "alias": "sib200_lit_Latn",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_lmo_Latn": {
+      "name": "sib200_lmo_Latn",
+      "alias": "sib200_lmo_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_ltg_Latn": {
+      "name": "sib200_ltg_Latn",
+      "alias": "sib200_ltg_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_ltz_Latn": {
+      "name": "sib200_ltz_Latn",
+      "alias": "sib200_ltz_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_lua_Latn": {
+      "name": "sib200_lua_Latn",
+      "alias": "sib200_lua_Latn",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_lug_Latn": {
+      "name": "sib200_lug_Latn",
+      "alias": "sib200_lug_Latn",
+      "sample_len": 99,
+      "acc,none": 0.2727272727272727,
+      "acc_stderr,none": 0.04498833266412668
+    },
+    "sib200_luo_Latn": {
+      "name": "sib200_luo_Latn",
+      "alias": "sib200_luo_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_lus_Latn": {
+      "name": "sib200_lus_Latn",
+      "alias": "sib200_lus_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_lvs_Latn": {
+      "name": "sib200_lvs_Latn",
+      "alias": "sib200_lvs_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_mag_Deva": {
+      "name": "sib200_mag_Deva",
+      "alias": "sib200_mag_Deva",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_mai_Deva": {
+      "name": "sib200_mai_Deva",
+      "alias": "sib200_mai_Deva",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_mal_Mlym": {
+      "name": "sib200_mal_Mlym",
+      "alias": "sib200_mal_Mlym",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_mar_Deva": {
+      "name": "sib200_mar_Deva",
+      "alias": "sib200_mar_Deva",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_min_Arab": {
+      "name": "sib200_min_Arab",
+      "alias": "sib200_min_Arab",
+      "sample_len": 200,
+      "acc,none": 0.205,
+      "acc_stderr,none": 0.02861764926136022
+    },
+    "sib200_min_Latn": {
+      "name": "sib200_min_Latn",
+      "alias": "sib200_min_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_mkd_Cyrl": {
+      "name": "sib200_mkd_Cyrl",
+      "alias": "sib200_mkd_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.24242424242424243,
+      "acc_stderr,none": 0.04329004329004329
+    },
+    "sib200_mlt_Latn": {
+      "name": "sib200_mlt_Latn",
+      "alias": "sib200_mlt_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_mni_Beng": {
+      "name": "sib200_mni_Beng",
+      "alias": "sib200_mni_Beng",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_mos_Latn": {
+      "name": "sib200_mos_Latn",
+      "alias": "sib200_mos_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_mri_Latn": {
+      "name": "sib200_mri_Latn",
+      "alias": "sib200_mri_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_mya_Mymr": {
+      "name": "sib200_mya_Mymr",
+      "alias": "sib200_mya_Mymr",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_nld_Latn": {
+      "name": "sib200_nld_Latn",
+      "alias": "sib200_nld_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_nno_Latn": {
+      "name": "sib200_nno_Latn",
+      "alias": "sib200_nno_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1111111111111111,
+      "acc_stderr,none": 0.031746031746031744
+    },
+    "sib200_nob_Latn": {
+      "name": "sib200_nob_Latn",
+      "alias": "sib200_nob_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_npi_Deva": {
+      "name": "sib200_npi_Deva",
+      "alias": "sib200_npi_Deva",
+      "sample_len": 99,
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": 0.0419960525565808
+    },
+    "sib200_nqo_Nkoo": {
+      "name": "sib200_nqo_Nkoo",
+      "alias": "sib200_nqo_Nkoo",
+      "sample_len": 99,
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": 0.0419960525565808
+    },
+    "sib200_nso_Latn": {
+      "name": "sib200_nso_Latn",
+      "alias": "sib200_nso_Latn",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_nus_Latn": {
+      "name": "sib200_nus_Latn",
+      "alias": "sib200_nus_Latn",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_nya_Latn": {
+      "name": "sib200_nya_Latn",
+      "alias": "sib200_nya_Latn",
+      "sample_len": 99,
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": 0.0419960525565808
+    },
+    "sib200_oci_Latn": {
+      "name": "sib200_oci_Latn",
+      "alias": "sib200_oci_Latn",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_ory_Orya": {
+      "name": "sib200_ory_Orya",
+      "alias": "sib200_ory_Orya",
+      "sample_len": 99,
+      "acc,none": 0.23232323232323232,
+      "acc_stderr,none": 0.04266016017054685
+    },
+    "sib200_pag_Latn": {
+      "name": "sib200_pag_Latn",
+      "alias": "sib200_pag_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_pan_Guru": {
+      "name": "sib200_pan_Guru",
+      "alias": "sib200_pan_Guru",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_pap_Latn": {
+      "name": "sib200_pap_Latn",
+      "alias": "sib200_pap_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_pbt_Arab": {
+      "name": "sib200_pbt_Arab",
+      "alias": "sib200_pbt_Arab",
+      "sample_len": 99,
+      "acc,none": 0.1414141414141414,
+      "acc_stderr,none": 0.03519858850692775
+    },
+    "sib200_pes_Arab": {
+      "name": "sib200_pes_Arab",
+      "alias": "sib200_pes_Arab",
+      "sample_len": 99,
+      "acc,none": 0.1414141414141414,
+      "acc_stderr,none": 0.03519858850692775
+    },
+    "sib200_plt_Latn": {
+      "name": "sib200_plt_Latn",
+      "alias": "sib200_plt_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_pol_Latn": {
+      "name": "sib200_pol_Latn",
+      "alias": "sib200_pol_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_por_Latn": {
+      "name": "sib200_por_Latn",
+      "alias": "sib200_por_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_prs_Arab": {
+      "name": "sib200_prs_Arab",
+      "alias": "sib200_prs_Arab",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_quy_Latn": {
+      "name": "sib200_quy_Latn",
+      "alias": "sib200_quy_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_ron_Latn": {
+      "name": "sib200_ron_Latn",
+      "alias": "sib200_ron_Latn",
+      "sample_len": 99,
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": 0.0419960525565808
+    },
+    "sib200_run_Latn": {
+      "name": "sib200_run_Latn",
+      "alias": "sib200_run_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1414141414141414,
+      "acc_stderr,none": 0.03519858850692775
+    },
+    "sib200_rus_Cyrl": {
+      "name": "sib200_rus_Cyrl",
+      "alias": "sib200_rus_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.23232323232323232,
+      "acc_stderr,none": 0.04266016017054685
+    },
+    "sib200_sag_Latn": {
+      "name": "sib200_sag_Latn",
+      "alias": "sib200_sag_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1414141414141414,
+      "acc_stderr,none": 0.03519858850692775
+    },
+    "sib200_san_Deva": {
+      "name": "sib200_san_Deva",
+      "alias": "sib200_san_Deva",
+      "sample_len": 99,
+      "acc,none": 0.23232323232323232,
+      "acc_stderr,none": 0.04266016017054685
+    },
+    "sib200_sat_Olck": {
+      "name": "sib200_sat_Olck",
+      "alias": "sib200_sat_Olck",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_scn_Latn": {
+      "name": "sib200_scn_Latn",
+      "alias": "sib200_scn_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1414141414141414,
+      "acc_stderr,none": 0.03519858850692775
+    },
+    "sib200_shn_Mymr": {
+      "name": "sib200_shn_Mymr",
+      "alias": "sib200_shn_Mymr",
+      "sample_len": 95,
+      "acc,none": 0.1368421052631579,
+      "acc_stderr,none": 0.03544794557716342
+    },
+    "sib200_sin_Sinh": {
+      "name": "sib200_sin_Sinh",
+      "alias": "sib200_sin_Sinh",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_slk_Latn": {
+      "name": "sib200_slk_Latn",
+      "alias": "sib200_slk_Latn",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_slv_Latn": {
+      "name": "sib200_slv_Latn",
+      "alias": "sib200_slv_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_smo_Latn": {
+      "name": "sib200_smo_Latn",
+      "alias": "sib200_smo_Latn",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_sna_Latn": {
+      "name": "sib200_sna_Latn",
+      "alias": "sib200_sna_Latn",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_snd_Arab": {
+      "name": "sib200_snd_Arab",
+      "alias": "sib200_snd_Arab",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_som_Latn": {
+      "name": "sib200_som_Latn",
+      "alias": "sib200_som_Latn",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_sot_Latn": {
+      "name": "sib200_sot_Latn",
+      "alias": "sib200_sot_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_spa_Latn": {
+      "name": "sib200_spa_Latn",
+      "alias": "sib200_spa_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_srd_Latn": {
+      "name": "sib200_srd_Latn",
+      "alias": "sib200_srd_Latn",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_srp_Cyrl": {
+      "name": "sib200_srp_Cyrl",
+      "alias": "sib200_srp_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_ssw_Latn": {
+      "name": "sib200_ssw_Latn",
+      "alias": "sib200_ssw_Latn",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_sun_Latn": {
+      "name": "sib200_sun_Latn",
+      "alias": "sib200_sun_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_swe_Latn": {
+      "name": "sib200_swe_Latn",
+      "alias": "sib200_swe_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_swh_Latn": {
+      "name": "sib200_swh_Latn",
+      "alias": "sib200_swh_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_szl_Latn": {
+      "name": "sib200_szl_Latn",
+      "alias": "sib200_szl_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_tam_Taml": {
+      "name": "sib200_tam_Taml",
+      "alias": "sib200_tam_Taml",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_taq_Latn": {
+      "name": "sib200_taq_Latn",
+      "alias": "sib200_taq_Latn",
+      "sample_len": 200,
+      "acc,none": 0.175,
+      "acc_stderr,none": 0.026935153843310675
+    },
+    "sib200_taq_Tfng": {
+      "name": "sib200_taq_Tfng",
+      "alias": "sib200_taq_Tfng",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_tat_Cyrl": {
+      "name": "sib200_tat_Cyrl",
+      "alias": "sib200_tat_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_tel_Telu": {
+      "name": "sib200_tel_Telu",
+      "alias": "sib200_tel_Telu",
+      "sample_len": 99,
+      "acc,none": 0.1414141414141414,
+      "acc_stderr,none": 0.03519858850692775
+    },
+    "sib200_tgk_Cyrl": {
+      "name": "sib200_tgk_Cyrl",
+      "alias": "sib200_tgk_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_tgl_Latn": {
+      "name": "sib200_tgl_Latn",
+      "alias": "sib200_tgl_Latn",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_tha_Thai": {
+      "name": "sib200_tha_Thai",
+      "alias": "sib200_tha_Thai",
+      "sample_len": 58,
+      "acc,none": 0.06896551724137931,
+      "acc_stderr,none": 0.033563052647743966
+    },
+    "sib200_tir_Ethi": {
+      "name": "sib200_tir_Ethi",
+      "alias": "sib200_tir_Ethi",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_tpi_Latn": {
+      "name": "sib200_tpi_Latn",
+      "alias": "sib200_tpi_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_tsn_Latn": {
+      "name": "sib200_tsn_Latn",
+      "alias": "sib200_tsn_Latn",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_tso_Latn": {
+      "name": "sib200_tso_Latn",
+      "alias": "sib200_tso_Latn",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_tuk_Latn": {
+      "name": "sib200_tuk_Latn",
+      "alias": "sib200_tuk_Latn",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_tum_Latn": {
+      "name": "sib200_tum_Latn",
+      "alias": "sib200_tum_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_tur_Latn": {
+      "name": "sib200_tur_Latn",
+      "alias": "sib200_tur_Latn",
+      "sample_len": 99,
+      "acc,none": 0.18181818181818182,
+      "acc_stderr,none": 0.03896103896103896
+    },
+    "sib200_twi_Latn": {
+      "name": "sib200_twi_Latn",
+      "alias": "sib200_twi_Latn",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_tzm_Tfng": {
+      "name": "sib200_tzm_Tfng",
+      "alias": "sib200_tzm_Tfng",
+      "sample_len": 99,
+      "acc,none": 0.2222222222222222,
+      "acc_stderr,none": 0.0419960525565808
+    },
+    "sib200_uig_Arab": {
+      "name": "sib200_uig_Arab",
+      "alias": "sib200_uig_Arab",
+      "sample_len": 99,
+      "acc,none": 0.16161616161616163,
+      "acc_stderr,none": 0.037183546108874824
+    },
+    "sib200_ukr_Cyrl": {
+      "name": "sib200_ukr_Cyrl",
+      "alias": "sib200_ukr_Cyrl",
+      "sample_len": 99,
+      "acc,none": 0.23232323232323232,
+      "acc_stderr,none": 0.04266016017054685
+    },
+    "sib200_umb_Latn": {
+      "name": "sib200_umb_Latn",
+      "alias": "sib200_umb_Latn",
+      "sample_len": 99,
+      "acc,none": 0.13131313131313133,
+      "acc_stderr,none": 0.034117144062155526
+    },
+    "sib200_urd_Arab": {
+      "name": "sib200_urd_Arab",
+      "alias": "sib200_urd_Arab",
+      "sample_len": 99,
+      "acc,none": 0.15151515151515152,
+      "acc_stderr,none": 0.0362190487677089
+    },
+    "sib200_uzn_Latn": {
+      "name": "sib200_uzn_Latn",
+      "alias": "sib200_uzn_Latn",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_vec_Latn": {
+      "name": "sib200_vec_Latn",
+      "alias": "sib200_vec_Latn",
+      "sample_len": 99,
+      "acc,none": 0.21212121212121213,
+      "acc_stderr,none": 0.041296069325408906
+    },
+    "sib200_vie_Latn": {
+      "name": "sib200_vie_Latn",
+      "alias": "sib200_vie_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_war_Latn": {
+      "name": "sib200_war_Latn",
+      "alias": "sib200_war_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_wol_Latn": {
+      "name": "sib200_wol_Latn",
+      "alias": "sib200_wol_Latn",
+      "sample_len": 99,
+      "acc,none": 0.20202020202020202,
+      "acc_stderr,none": 0.04055835302324732
+    },
+    "sib200_xho_Latn": {
+      "name": "sib200_xho_Latn",
+      "alias": "sib200_xho_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_ydd_Hebr": {
+      "name": "sib200_ydd_Hebr",
+      "alias": "sib200_ydd_Hebr",
+      "sample_len": 99,
+      "acc,none": 0.1717171717171717,
+      "acc_stderr,none": 0.038096331262464894
+    },
+    "sib200_yor_Latn": {
+      "name": "sib200_yor_Latn",
+      "alias": "sib200_yor_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200_yue_Hant": {
+      "name": "sib200_yue_Hant",
+      "alias": "sib200_yue_Hant",
+      "sample_len": 12,
+      "acc,none": 0.08333333333333333,
+      "acc_stderr,none": 0.08333333333333333
+    },
+    "sib200_zho_Hans": {
+      "name": "sib200_zho_Hans",
+      "alias": "sib200_zho_Hans",
+      "sample_len": 200,
+      "acc,none": 0.225,
+      "acc_stderr,none": 0.029601626330440618
+    },
+    "sib200_zho_Hant": {
+      "name": "sib200_zho_Hant",
+      "alias": "sib200_zho_Hant",
+      "sample_len": 24,
+      "acc,none": 0.16666666666666666,
+      "acc_stderr,none": 0.07770873402002616
+    },
+    "sib200_zsm_Latn": {
+      "name": "sib200_zsm_Latn",
+      "alias": "sib200_zsm_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1414141414141414,
+      "acc_stderr,none": 0.03519858850692775
+    },
+    "sib200_zul_Latn": {
+      "name": "sib200_zul_Latn",
+      "alias": "sib200_zul_Latn",
+      "sample_len": 99,
+      "acc,none": 0.1919191919191919,
+      "acc_stderr,none": 0.03978080447933686
+    },
+    "sib200": {
+      "alias": "sib200",
+      "name": "sib200"
+    }
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-24T04:45:33+00:00",
+    "git": {
+      "commit": "c93443424a7e556eab53795d191e1e0e8dc4174d",
+      "branch": "main",
+      "dirty": false,
+      "untracked": 269
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/exp/aligned_v3/models/m5_a0.2.decoder.s1/final.pt",
+      "sha256": "132cc58f88276e3181f6fd607a0d289aff4469627ee476758f53ca8a86dad61b",
+      "size_bytes": 5823047055
+    },
+    "vocab_json": {
+      "path": "vocab_out/exp/aligned_v3/final/m5_a0.2_128k.json",
+      "sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+      "size_bytes": 3155643,
+      "num_entries": 128000
+    },
+    "lineage": null,
+    "wandb": {
+      "run_id": "2aa0adae",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/2aa0adae",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "7905327",
+      "job_name": "aligned_v3.2.m5_a0.2.decoder.s1.eval_lm_sib_in_language",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n908",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": null,
+      "benchmarks": [
+        "sib200"
+      ],
+      "num_fewshot": 8,
+      "limit": 200
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7884254/shard_data",
+        "schema_version": 2,
+        "spec_name": "mix_mid",
+        "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+        "spec_role": "pretrain",
+        "git_commit": "14a46d99514af267eddae1962e71c7f083331bfd",
+        "tokenizer_checkpoint_sha256": "20869bc70fdfffb43a6ae212cf7d831be159296f1d913957de200a31acee82a3",
+        "vocab_json_sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+        "vocab_size": 128071,
+        "total_tokens": 4743309449,
+        "num_docs": 10438140,
+        "per_source": {
+          "fineweb_edu_en": {
+            "docs": 442612,
+            "tokens": 287783387,
+            "bytes": 2149845394,
+            "languages": 1
+          },
+          "wikipedia": {
+            "docs": 918850,
+            "tokens": 234209320,
+            "bytes": 3112168533,
+            "languages": 107
+          },
+          "fineweb2": {
+            "docs": 8258832,
+            "tokens": 3921597874,
+            "bytes": 37771272944,
+            "languages": 106
+          },
+          "opus100_docs": {
+            "docs": 817846,
+            "tokens": 299718868,
+            "bytes": 1461797110,
+            "languages": 79
+          }
+        }
+      },
+      "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+      "git": {
+        "commit": "c93443424a7e556eab53795d191e1e0e8dc4174d",
+        "branch": "main",
+        "dirty": false,
+        "untracked": 269
+      },
+      "step": 19301,
+      "vocab_json": {
+        "path": "vocab_out/exp/aligned_v3/final/m5_a0.2_128k.json",
+        "sha256": "9ee2d78c45a0a48ff3664586489421ffee0f8da38f8d559f139fe546e624a93e",
+        "size_bytes": 3155643
+      }
+    },
+    "lineage_notes": []
+  }
+}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+\begin{axis}[
+    xmode=log, log basis x=2, xlabel={Vocabulary size (entries)}, ylabel={Out-of-vocabulary bytes (\%)},
+    xmin=28000, xmax=580000, ymin=0, ymax=80, ytick={0,20,40,60,80},
+    xtick={32000,64000,128000,256000,512000}, xticklabels={32k,64k,128k,256k,512k}, minor x tick num=0,
+    legend columns=2,
+]
+\addplot[hs ours] coordinates {(32000,59.4) (64000,52.9) (128000,46.0) (192000,41.9) (256000,39.0) (384000,35.0) (512000,32.2)};
+\addlegendentry{Held-out documents}
+\addplot[hs ours, densely dashed] coordinates {(32000,73.6) (64000,69.4) (128000,65.0) (192000,62.4) (256000,60.5) (384000,57.8) (512000,55.9)};
+\addlegendentry{BOUQuET sentences}
+\node[font=\scriptsize, anchor=north east, inner sep=3pt] at (axis cs:128000,43.0) {46.0\%};
+\end{axis}
+\end{tikzpicture}

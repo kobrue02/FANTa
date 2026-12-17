@@ -1,0 +1,817 @@
+{
+  "languages": {
+    "af": {
+      "nats": 1005396.0805778503,
+      "bytes": 1425701,
+      "targets": 387342,
+      "bits_per_byte": 1.0173801797002775
+    },
+    "als": {
+      "nats": 1040040.9051868916,
+      "bytes": 1227799,
+      "targets": 350075,
+      "bits_per_byte": 1.2220745058717242
+    },
+    "am": {
+      "nats": 511428.4914319515,
+      "bytes": 760497,
+      "targets": 173489,
+      "bits_per_byte": 0.9702015239484182
+    },
+    "ar": {
+      "nats": 1212852.5710172653,
+      "bytes": 1850680,
+      "targets": 387418,
+      "bits_per_byte": 0.945477548542178
+    },
+    "as": {
+      "nats": 715451.7040395737,
+      "bytes": 1700819,
+      "targets": 457406,
+      "bits_per_byte": 0.6068715280188258
+    },
+    "az": {
+      "nats": 1007902.6573066711,
+      "bytes": 1409318,
+      "targets": 377108,
+      "bits_per_byte": 1.0317729322943032
+    },
+    "azb": {
+      "nats": 198786.83359718323,
+      "bytes": 453105,
+      "targets": 99572,
+      "bits_per_byte": 0.6329411042135396
+    },
+    "ba": {
+      "nats": 714638.8729615211,
+      "bytes": 1383301,
+      "targets": 267981,
+      "bits_per_byte": 0.7453229326430506
+    },
+    "be": {
+      "nats": 406929.8081791401,
+      "bytes": 827360,
+      "targets": 177223,
+      "bits_per_byte": 0.7095769873452217
+    },
+    "bg": {
+      "nats": 940851.4703512192,
+      "bytes": 1979359,
+      "targets": 374309,
+      "bits_per_byte": 0.6857582431932729
+    },
+    "bn": {
+      "nats": 747320.3280687332,
+      "bytes": 1840951,
+      "targets": 508060,
+      "bits_per_byte": 0.5856512917835807
+    },
+    "bo": {
+      "nats": 244880.70590543747,
+      "bytes": 707214,
+      "targets": 186815,
+      "bits_per_byte": 0.4995491888157804
+    },
+    "br": {
+      "nats": 962560.63301754,
+      "bytes": 979841,
+      "targets": 338996,
+      "bits_per_byte": 1.417251831480155
+    },
+    "bs": {
+      "nats": 1042656.8110780716,
+      "bytes": 1235996,
+      "targets": 350700,
+      "bits_per_byte": 1.2170232028998755
+    },
+    "ca": {
+      "nats": 1256305.7112324238,
+      "bytes": 1523871,
+      "targets": 438327,
+      "bits_per_byte": 1.1893828410905516
+    },
+    "ce": {
+      "nats": 413509.45237493515,
+      "bytes": 576574,
+      "targets": 141605,
+      "bits_per_byte": 1.0346773116755699
+    },
+    "ceb": {
+      "nats": 167402.0925629139,
+      "bytes": 327714,
+      "targets": 92986,
+      "bits_per_byte": 0.7369540781747228
+    },
+    "ckb": {
+      "nats": 621230.6382758617,
+      "bytes": 1080838,
+      "targets": 216299,
+      "bits_per_byte": 0.8292143328499473
+    },
+    "cs": {
+      "nats": 1186012.3124194145,
+      "bytes": 1326349,
+      "targets": 384710,
+      "bits_per_byte": 1.2900481559233214
+    },
+    "cy": {
+      "nats": 1063701.7049381733,
+      "bytes": 1250570,
+      "targets": 413361,
+      "bits_per_byte": 1.2271181738722647
+    },
+    "da": {
+      "nats": 979940.1553182602,
+      "bytes": 1084310,
+      "targets": 307380,
+      "bits_per_byte": 1.3038289810530332
+    },
+    "de": {
+      "nats": 1620741.8593051434,
+      "bytes": 1839473,
+      "targets": 519803,
+      "bits_per_byte": 1.271144639242157
+    },
+    "dv": {
+      "nats": 554914.4075055122,
+      "bytes": 1114239,
+      "targets": 521682,
+      "bits_per_byte": 0.7184924094615607
+    },
+    "el": {
+      "nats": 870390.6101956367,
+      "bytes": 1790070,
+      "targets": 386510,
+      "bits_per_byte": 0.7014855379764836
+    },
+    "en": {
+      "nats": 1465758.9966163635,
+      "bytes": 1897381,
+      "targets": 457004,
+      "bits_per_byte": 1.114506383038942
+    },
+    "es": {
+      "nats": 1298266.5725393295,
+      "bytes": 1597203,
+      "targets": 432558,
+      "bits_per_byte": 1.172676701680627
+    },
+    "et": {
+      "nats": 1364457.4307956696,
+      "bytes": 1386700,
+      "targets": 425398,
+      "bits_per_byte": 1.4195543152181498
+    },
+    "eu": {
+      "nats": 962257.1883544922,
+      "bytes": 1330657,
+      "targets": 403310,
+      "bits_per_byte": 1.043276872776969
+    },
+    "fa": {
+      "nats": 1035110.2926225662,
+      "bytes": 1688769,
+      "targets": 336665,
+      "bits_per_byte": 0.8842822706596937
+    },
+    "fi": {
+      "nats": 1471316.1491441727,
+      "bytes": 1658266,
+      "targets": 469437,
+      "bits_per_byte": 1.2800482624320493
+    },
+    "fr": {
+      "nats": 1396333.7691595554,
+      "bytes": 1748201,
+      "targets": 490895,
+      "bits_per_byte": 1.1523181854902755
+    },
+    "fy": {
+      "nats": 977936.8394899368,
+      "bytes": 1251353,
+      "targets": 370114,
+      "bits_per_byte": 1.1274713279424415
+    },
+    "ga": {
+      "nats": 912071.4903078079,
+      "bytes": 1120034,
+      "targets": 329207,
+      "bits_per_byte": 1.1748223857519333
+    },
+    "gd": {
+      "nats": 331013.4624490738,
+      "bytes": 439516,
+      "targets": 139753,
+      "bits_per_byte": 1.0865394678299856
+    },
+    "gl": {
+      "nats": 997869.6589000225,
+      "bytes": 1281928,
+      "targets": 330579,
+      "bits_per_byte": 1.1230128434269506
+    },
+    "gom": {
+      "nats": 944383.647613287,
+      "bytes": 1691440,
+      "targets": 462702,
+      "bits_per_byte": 0.8055015874688547
+    },
+    "gu": {
+      "nats": 659146.2229331732,
+      "bytes": 1452312,
+      "targets": 399691,
+      "bits_per_byte": 0.6547814705424042
+    },
+    "he": {
+      "nats": 1363449.5552062988,
+      "bytes": 1909757,
+      "targets": 432736,
+      "bits_per_byte": 1.0299959166524277
+    },
+    "hi": {
+      "nats": 707233.9727332592,
+      "bytes": 1688416,
+      "targets": 446486,
+      "bits_per_byte": 0.604307792161691
+    },
+    "hr": {
+      "nats": 850916.4867048264,
+      "bytes": 968700,
+      "targets": 277565,
+      "bits_per_byte": 1.267278822731199
+    },
+    "ht": {
+      "nats": 220490.43768429756,
+      "bytes": 226006,
+      "targets": 75045,
+      "bits_per_byte": 1.4074867968574867
+    },
+    "hu": {
+      "nats": 1548096.3044781685,
+      "bytes": 1674682,
+      "targets": 485385,
+      "bits_per_byte": 1.3336447524301238
+    },
+    "hy": {
+      "nats": 877763.9904952049,
+      "bytes": 1684717,
+      "targets": 336021,
+      "bits_per_byte": 0.7516667524328058
+    },
+    "id": {
+      "nats": 1193553.1326260567,
+      "bytes": 1550236,
+      "targets": 365794,
+      "bits_per_byte": 1.1107555143069179
+    },
+    "ilo": {
+      "nats": 356636.3903579712,
+      "bytes": 445210,
+      "targets": 139744,
+      "bits_per_byte": 1.155673843287405
+    },
+    "is": {
+      "nats": 1070172.0723876953,
+      "bytes": 1237497,
+      "targets": 367104,
+      "bits_per_byte": 1.2476247956411959
+    },
+    "it": {
+      "nats": 1128566.9146485329,
+      "bytes": 1325542,
+      "targets": 368917,
+      "bits_per_byte": 1.2283110539498534
+    },
+    "ja": {
+      "nats": 1567690.1088466644,
+      "bytes": 1829083,
+      "targets": 500750,
+      "bits_per_byte": 1.2365205655969478
+    },
+    "jv": {
+      "nats": 553593.6796290874,
+      "bytes": 571576,
+      "targets": 171715,
+      "bits_per_byte": 1.3973064933943309
+    },
+    "ka": {
+      "nats": 599459.8516743183,
+      "bytes": 1602692,
+      "targets": 247697,
+      "bits_per_byte": 0.5396156936096097
+    },
+    "kk": {
+      "nats": 850513.2070074081,
+      "bytes": 1655537,
+      "targets": 298154,
+      "bits_per_byte": 0.7411680838061343
+    },
+    "km": {
+      "nats": 477227.6782989502,
+      "bytes": 1129425,
+      "targets": 320994,
+      "bits_per_byte": 0.6095969230863927
+    },
+    "kn": {
+      "nats": 689058.7932412624,
+      "bytes": 1588520,
+      "targets": 447013,
+      "bits_per_byte": 0.6258037065256358
+    },
+    "ko": {
+      "nats": 1446563.2574939728,
+      "bytes": 1704035,
+      "targets": 476088,
+      "bits_per_byte": 1.2247105475643043
+    },
+    "ky": {
+      "nats": 615326.1120944023,
+      "bytes": 1197206,
+      "targets": 219817,
+      "bits_per_byte": 0.7414997339205456
+    },
+    "li": {
+      "nats": 1122111.4977517128,
+      "bytes": 1101300,
+      "targets": 365842,
+      "bits_per_byte": 1.4699579525387119
+    },
+    "lo": {
+      "nats": 419657.82174372673,
+      "bytes": 899950,
+      "targets": 193965,
+      "bits_per_byte": 0.6727465506971935
+    },
+    "lt": {
+      "nats": 1257869.0368888378,
+      "bytes": 1492556,
+      "targets": 432381,
+      "bits_per_byte": 1.2158481300583046
+    },
+    "lv": {
+      "nats": 1174603.906247139,
+      "bytes": 1466013,
+      "targets": 410796,
+      "bits_per_byte": 1.1559210119907206
+    },
+    "mai": {
+      "nats": 197085.93316936493,
+      "bytes": 424181,
+      "targets": 117615,
+      "bits_per_byte": 0.6703150268692291
+    },
+    "mg": {
+      "nats": 529129.5326690674,
+      "bytes": 711865,
+      "targets": 209494,
+      "bits_per_byte": 1.0723557876416994
+    },
+    "min": {
+      "nats": 450890.11710071564,
+      "bytes": 417721,
+      "targets": 120739,
+      "bits_per_byte": 1.5572521753204807
+    },
+    "mk": {
+      "nats": 757079.4349050522,
+      "bytes": 1600864,
+      "targets": 274747,
+      "bits_per_byte": 0.6822782861608091
+    },
+    "ml": {
+      "nats": 696092.4671058655,
+      "bytes": 1736522,
+      "targets": 497544,
+      "bits_per_byte": 0.5783106406332866
+    },
+    "mn": {
+      "nats": 815633.1586124897,
+      "bytes": 1487652,
+      "targets": 269247,
+      "bits_per_byte": 0.7909846611404012
+    },
+    "mr": {
+      "nats": 619198.3570688963,
+      "bytes": 1439828,
+      "targets": 406727,
+      "bits_per_byte": 0.6204313286516795
+    },
+    "ms": {
+      "nats": 837274.9191157818,
+      "bytes": 1029704,
+      "targets": 253973,
+      "bits_per_byte": 1.1730869974954419
+    },
+    "mt": {
+      "nats": 903613.9594507217,
+      "bytes": 1048859,
+      "targets": 344300,
+      "bits_per_byte": 1.242911943528727
+    },
+    "my": {
+      "nats": 512480.457818985,
+      "bytes": 1367761,
+      "targets": 335115,
+      "bits_per_byte": 0.5405571697452664
+    },
+    "ne": {
+      "nats": 491808.1212875843,
+      "bytes": 1194905,
+      "targets": 327482,
+      "bits_per_byte": 0.5937954378385861
+    },
+    "nl": {
+      "nats": 1372313.726512432,
+      "bytes": 1632160,
+      "targets": 439086,
+      "bits_per_byte": 1.2130123319915567
+    },
+    "no": {
+      "nats": 1356565.240174532,
+      "bytes": 1553639,
+      "targets": 428329,
+      "bits_per_byte": 1.2596941404291104
+    },
+    "or": {
+      "nats": 154371.23469281197,
+      "bytes": 603512,
+      "targets": 186538,
+      "bits_per_byte": 0.36902433546843494
+    },
+    "pa": {
+      "nats": 662698.0510191917,
+      "bytes": 1418901,
+      "targets": 376278,
+      "bits_per_byte": 0.6738110635006735
+    },
+    "pl": {
+      "nats": 1240202.4131405354,
+      "bytes": 1373566,
+      "targets": 411987,
+      "bits_per_byte": 1.3026195109200254
+    },
+    "pt": {
+      "nats": 1372302.7428443432,
+      "bytes": 1741178,
+      "targets": 459793,
+      "bits_per_byte": 1.1370545468067346
+    },
+    "qu": {
+      "nats": 454047.99855709076,
+      "bytes": 436342,
+      "targets": 165206,
+      "bits_per_byte": 1.5012370934814299
+    },
+    "rm": {
+      "nats": 381534.9054198265,
+      "bytes": 462382,
+      "targets": 144703,
+      "bits_per_byte": 1.190441055177804
+    },
+    "ro": {
+      "nats": 1072354.174396515,
+      "bytes": 1336949,
+      "targets": 388112,
+      "bits_per_byte": 1.1571720757324555
+    },
+    "ru": {
+      "nats": 1007134.6239037514,
+      "bytes": 1889041,
+      "targets": 353646,
+      "bits_per_byte": 0.7691670680591439
+    },
+    "scn": {
+      "nats": 481209.3221526146,
+      "bytes": 466293,
+      "targets": 162666,
+      "bits_per_byte": 1.4888456457616064
+    },
+    "sd": {
+      "nats": 805138.5064868927,
+      "bytes": 1185216,
+      "targets": 257724,
+      "bits_per_byte": 0.9800486413762443
+    },
+    "si": {
+      "nats": 764789.0672609806,
+      "bytes": 1605132,
+      "targets": 428070,
+      "bits_per_byte": 0.6873935568311595
+    },
+    "sk": {
+      "nats": 819699.2847037315,
+      "bytes": 927890,
+      "targets": 268454,
+      "bits_per_byte": 1.274478756169701
+    },
+    "sl": {
+      "nats": 1129224.7768259048,
+      "bytes": 1226733,
+      "targets": 365519,
+      "bits_per_byte": 1.3280208371142534
+    },
+    "so": {
+      "nats": 822822.327170372,
+      "bytes": 832718,
+      "targets": 245018,
+      "bits_per_byte": 1.4255506557338884
+    },
+    "sr": {
+      "nats": 998999.4163742065,
+      "bytes": 1886548,
+      "targets": 356860,
+      "bits_per_byte": 0.7639622759951173
+    },
+    "su": {
+      "nats": 960863.6425626278,
+      "bytes": 1072433,
+      "targets": 282287,
+      "bits_per_byte": 1.2926058896878487
+    },
+    "sv": {
+      "nats": 1283782.920107603,
+      "bytes": 1411587,
+      "targets": 391609,
+      "bits_per_byte": 1.3120744611683102
+    },
+    "sw": {
+      "nats": 938119.2753489017,
+      "bytes": 1113109,
+      "targets": 312989,
+      "bits_per_byte": 1.2158917287599045
+    },
+    "ta": {
+      "nats": 682877.2011671066,
+      "bytes": 1754844,
+      "targets": 492334,
+      "bits_per_byte": 0.5614080520319298
+    },
+    "te": {
+      "nats": 823474.6119134426,
+      "bytes": 1917006,
+      "targets": 554182,
+      "bits_per_byte": 0.6197282318915472
+    },
+    "tg": {
+      "nats": 626530.9648194313,
+      "bytes": 1078613,
+      "targets": 215222,
+      "bits_per_byte": 0.8380142979070075
+    },
+    "th": {
+      "nats": 693051.1858768463,
+      "bytes": 1587346,
+      "targets": 327140,
+      "bits_per_byte": 0.6298951261708168
+    },
+    "tl": {
+      "nats": 641908.2955665588,
+      "bytes": 838281,
+      "targets": 234064,
+      "bits_per_byte": 1.1047344681787628
+    },
+    "tr": {
+      "nats": 1382476.3840379715,
+      "bytes": 1685159,
+      "targets": 455634,
+      "bits_per_byte": 1.1835629892477135
+    },
+    "tt": {
+      "nats": 367983.841899395,
+      "bytes": 327682,
+      "targets": 97926,
+      "bits_per_byte": 1.620133128568324
+    },
+    "ug": {
+      "nats": 446768.2342596054,
+      "bytes": 816663,
+      "targets": 190003,
+      "bits_per_byte": 0.7892488284556193
+    },
+    "uk": {
+      "nats": 782104.9635423422,
+      "bytes": 1928354,
+      "targets": 377934,
+      "bits_per_byte": 0.5851306100213864
+    },
+    "ur": {
+      "nats": 771825.4094238281,
+      "bytes": 1320112,
+      "targets": 259222,
+      "bits_per_byte": 0.8434956205290541
+    },
+    "uz": {
+      "nats": 1229108.2596943378,
+      "bytes": 1460071,
+      "targets": 421853,
+      "bits_per_byte": 1.214480933445487
+    },
+    "vi": {
+      "nats": 1115546.7321891785,
+      "bytes": 1615597,
+      "targets": 366617,
+      "bits_per_byte": 0.9961603904991259
+    },
+    "war": {
+      "nats": 276417.75838804245,
+      "bytes": 413662,
+      "targets": 119784,
+      "bits_per_byte": 0.9640395521949624
+    },
+    "wuu": {
+      "nats": 661719.7328462601,
+      "bytes": 552680,
+      "targets": 189479,
+      "bits_per_byte": 1.7273282496845719
+    },
+    "yi": {
+      "nats": 617000.2642087936,
+      "bytes": 1075051,
+      "targets": 234708,
+      "bits_per_byte": 0.8280009240503072
+    },
+    "yo": {
+      "nats": 716317.1949188709,
+      "bytes": 664066,
+      "targets": 240701,
+      "bits_per_byte": 1.5562116789791196
+    },
+    "zh": {
+      "nats": 1969887.4999694824,
+      "bytes": 1723029,
+      "targets": 548992,
+      "bits_per_byte": 1.649390072549638
+    }
+  },
+  "pooled_bits_per_byte": 0.9871448277992153,
+  "mean_bits_per_byte": 1.0184185163473403,
+  "max_over_min": 4.680797670137181,
+  "gini": 0.17389808374710705,
+  "lossy": false,
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-25T11:04:27+00:00",
+    "git": {
+      "commit": "9699e6a8eb4d062ca64ff15998ba788db09c60e9",
+      "branch": "main",
+      "dirty": true,
+      "untracked": 128
+    },
+    "spec": {
+      "name": "mix_mid",
+      "version": 1,
+      "hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+      "role": "heldout",
+      "parts": [
+        {
+          "role": "heldout",
+          "part": "web",
+          "corpus": "fineweb2",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "wikipedia",
+          "corpus": "wikipedia",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "opus100_docs",
+          "corpus": "opus100_docs",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        },
+        {
+          "role": "heldout",
+          "part": "english_edu",
+          "corpus": "fineweb_edu_en",
+          "hf_split": "train",
+          "range": [
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    "checkpoint": {
+      "path": "checkpoints/exp/aligned_v3/models/bpe.decoder_abl_lr_x2.s0/final.pt",
+      "sha256": "b274b8eb35da5d68c058121337ef0d43c26a36e19bc7af21073dfce2f4613222",
+      "size_bytes": 5273870979
+    },
+    "vocab_json": null,
+    "lineage": {
+      "schema_version": 2,
+      "spec_name": "mix_mid",
+      "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+      "spec_role": "heldout",
+      "git_commit": "14a46d99514af267eddae1962e71c7f083331bfd",
+      "tokenizer_checkpoint_sha256": "0dafa5c32b7526522ae11e1133e45fc6495b5b06eb7adb730d0b5c266cea3d93",
+      "vocab_json_sha256": null,
+      "vocab_size": 128001,
+      "total_tokens": 35194238,
+      "num_docs": 53500,
+      "per_source": {
+        "wikipedia": {
+          "docs": 53500,
+          "tokens": 35194238,
+          "bytes": 550233450,
+          "languages": 107
+        }
+      }
+    },
+    "wandb": {
+      "run_id": "ed8753a7",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/ed8753a7",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "7938652",
+      "job_name": "aligned_v3.2.bpe.decoder_abl_lr_x2.s0.eval_bpb",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n907",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": "heldout",
+      "shard_dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/aligned_v3/heldout/bpe_wikipedia",
+      "metric": "bits_per_byte",
+      "split": "heldout prefix layout (positions [0, 500) per source) when --spec is given"
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7916605/shard_data",
+        "schema_version": 2,
+        "spec_name": "mix_mid",
+        "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+        "spec_role": "pretrain",
+        "git_commit": "14a46d99514af267eddae1962e71c7f083331bfd",
+        "tokenizer_checkpoint_sha256": "0dafa5c32b7526522ae11e1133e45fc6495b5b06eb7adb730d0b5c266cea3d93",
+        "vocab_json_sha256": null,
+        "vocab_size": 128001,
+        "total_tokens": 6000290897,
+        "num_docs": 10438140,
+        "per_source": {
+          "fineweb_edu_en": {
+            "docs": 442612,
+            "tokens": 273833199,
+            "bytes": 2149845394,
+            "languages": 1
+          },
+          "wikipedia": {
+            "docs": 918850,
+            "tokens": 320662728,
+            "bytes": 3112168533,
+            "languages": 107
+          },
+          "fineweb2": {
+            "docs": 8258832,
+            "tokens": 5016562607,
+            "bytes": 37771272944,
+            "languages": 106
+          },
+          "opus100_docs": {
+            "docs": 817846,
+            "tokens": 389232363,
+            "bytes": 1461797110,
+            "languages": 79
+          }
+        }
+      },
+      "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+      "git": {
+        "commit": "3b2b9d36919d29989a8830e1d96b873874ab7bb8",
+        "branch": "main",
+        "dirty": true,
+        "untracked": 141
+      },
+      "step": 24416,
+      "vocab_json": null
+    },
+    "language_keys": {
+      "n": 107,
+      "status": {
+        "exact": 107
+      },
+      "mapped": {},
+      "no_canonical_key": []
+    },
+    "lineage_notes": [
+      "model's training shards_meta not available: tokenizer identity vs the model's training data unverified"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+\begin{tikzpicture}
+\begin{axis}[
+    ybar=1pt, bar width=2.5pt,
+    symbolic x coords={arn,aym,bzd,cni,gn,hch,nah,oto,quy,shp,tar},
+    xtick=data,
+    xticklabels={{Mapuche}, {Aymara}, {Bribri}, {Asháninka}, {Guarani}, {Huichol}, {Nahuatl languages}, {Otomian languages}, {Ayacucho Quechua}, {Shipibo-Conibo}, {Central Tarahumara}},
+    x tick label style={rotate=40, anchor=east},
+    ylabel={mean token parity vs es},
+    ymin=0.90,
+    enlarge x limits=0.045,
+    extra y ticks={1},
+    extra y tick labels={},
+    extra y tick style={grid=major, major grid style={dashed, colRef, line width=0.55pt}}, % style-ok: the dashed reference line at parity 1
+]
+\addplot+[solid, mark=none, fill=openaiCol, draw=white, line width=0.3pt] table [x=lang, y=parity] {figures/tikz_token_tax/indigenous_panel/parity_vs_es/bar_indigenous_panel_parity_vs_es_OpenAI_tiktoken.dat};
+\addlegendentry{OpenAI/tiktoken}
+\addplot+[solid, mark=none, fill=chinaCol, draw=white, line width=0.3pt] table [x=lang, y=parity] {figures/tikz_token_tax/indigenous_panel/parity_vs_es/bar_indigenous_panel_parity_vs_es_Chinese_labs.dat};
+\addlegendentry{Chinese labs}
+\addplot+[solid, mark=none, fill=metaCol, draw=white, line width=0.3pt] table [x=lang, y=parity] {figures/tikz_token_tax/indigenous_panel/parity_vs_es/bar_indigenous_panel_parity_vs_es_Meta_Llama.dat};
+\addlegendentry{Meta/Llama}
+\addplot+[solid, mark=none, fill=encCol, draw=white, line width=0.3pt] table [x=lang, y=parity] {figures/tikz_token_tax/indigenous_panel/parity_vs_es/bar_indigenous_panel_parity_vs_es_Encoder-only.dat};
+\addlegendentry{Encoder-only}
+\addplot+[solid, mark=none, fill=anthropicCol, draw=white, line width=0.3pt] table [x=lang, y=parity] {figures/tikz_token_tax/indigenous_panel/parity_vs_es/bar_indigenous_panel_parity_vs_es_Anthropic.dat};
+\addlegendentry{Anthropic}
+\addplot+[solid, mark=none, fill=otherCol, draw=white, line width=0.3pt] table [x=lang, y=parity] {figures/tikz_token_tax/indigenous_panel/parity_vs_es/bar_indigenous_panel_parity_vs_es_Other.dat};
+\addlegendentry{Other}
+\end{axis}
+\end{tikzpicture}

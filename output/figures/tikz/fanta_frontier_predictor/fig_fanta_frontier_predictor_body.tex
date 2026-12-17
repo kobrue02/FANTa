@@ -1,0 +1,66 @@
+% Hand-authored (NOT generated): unfolds the "frontier predictor" of the FANTa architecture into its 2 pre-norm sublayers
+% (manta/model.py: FrontierLayer, SlidingWindowAttention, FrontierPredictor). Self-contained: no data files, no pgfplots.
+\begin{tikzpicture}[
+  node distance=4mm and 4mm,
+  box/.style={draw, rounded corners, align=center, minimum height=9mm,
+    minimum width=76mm, font=\footnotesize, inner sep=3pt, fill=gray!5},
+  wide/.style={box, minimum width=120mm, inner sep=2pt},
+  small/.style={draw, rounded corners, align=center, minimum height=9mm,
+    minimum width=46mm, font=\scriptsize, inner sep=2pt, fill=white},
+  hl/.style={draw=oursCol, line width=0.8pt},
+  plus/.style={draw, circle, minimum size=4.5mm, inner sep=0pt, font=\small},
+  arr/.style={-{Latex[length=1.6mm]}, thick},
+  skip/.style={-{Latex[length=1.4mm]}, thin, gray!70},
+  skiplbl/.style={font=\scriptsize, gray!80},
+]
+
+% -- input: byte embedding + positional encoding --
+\node[box] (embed) {byte embedding $e_i$, dim 64};
+\node[plus, below=8mm of embed] (plus0) {$+$};
+\node[small, right=20mm of plus0] (posenc) {sinusoidal positional encoding};
+\draw[arr] (embed) -- (plus0);
+\draw[arr] (posenc) -- (plus0);
+
+% -- pre-norm sublayer 1: LayerNorm + sliding-window attention --
+\node[wide, below=10mm of plus0] (attn)
+  {LayerNorm $\to$ sliding-window attention (bidirectional, window 8, 4 heads, dim 64)};
+\node[plus, below=7mm of attn] (plus1) {$+$};
+\draw[arr] (plus0) -- (attn);
+\draw[arr] (attn) -- (plus1);
+
+% -- pre-norm sublayer 2: LayerNorm + feed-forward --
+\node[wide, below=10mm of plus1] (ffn)
+  {LayerNorm $\to$ feed-forward (Linear(64$\to$256), GELU, Linear(256$\to$64))};
+\node[plus, below=7mm of ffn] (plus2) {$+$};
+\draw[arr] (plus1) -- (ffn);
+\draw[arr] (ffn) -- (plus2);
+
+% -- residual connections: each branches off the main line before its sublayer and runs around it, outside the box, into the following "+"
+% (x' = x + Sublayer(LayerNorm(x)), the pre-norm rule of the main text) --
+\coordinate (b1) at ([yshift=3mm]attn.north);
+\coordinate (b2) at ([yshift=3mm]ffn.north);
+\fill (b1) circle (0.7pt);
+\fill (b2) circle (0.7pt);
+\draw[skip] (b1) -| ([xshift=5mm]attn.east) |- (plus1.east);
+\draw[skip] (b2) -| ([xshift=5mm]ffn.east) |- (plus2.east);
+\node[skiplbl, anchor=west] at ([xshift=6mm]attn.east) {$x$};
+\node[skiplbl, anchor=west] at ([xshift=6mm]ffn.east) {$x'$};
+
+% -- "x2" annotation around the repeated pre-norm block (symmetric: the left margin mirrors the residual lane on the right) --
+\coordinate (padr) at ([xshift=9mm]attn.east);
+\coordinate (padl) at ([xshift=-9mm]attn.west);
+\begin{pgfonlayer}{background}
+\node[draw, dashed, rounded corners, inner xsep=3mm, inner ysep=5mm,
+  fit=(attn)(plus1)(ffn)(plus2)(padr)(padl)] (loopbox) {};
+\end{pgfonlayer}
+\node[font=\footnotesize, anchor=south west] at (loopbox.north west) {$\times 2$};
+
+% -- output: linear head + sigmoid --
+\node[box, below=10mm of plus2] (headsig)
+  {linear head (dim $64\to1$) + sigmoid};
+\node[box, hl, below=8mm of headsig] (out)
+  {frontier probability $p_i=\sigma(\text{logit}_i)$};
+\draw[arr] (plus2) -- (headsig);
+\draw[arr] (headsig) -- (out);
+\label{fanta:arc}
+\end{tikzpicture}

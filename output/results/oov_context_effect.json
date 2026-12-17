@@ -1,0 +1,2739 @@
+{
+ "chunk_bytes": 4096,
+ "macro": {
+  "alone": {
+   "oov_share": 0.44032178381625003,
+   "bytes_per_span": 6.561776910171691
+  },
+  "chunked": {
+   "oov_share": 0.30836586202022637,
+   "bytes_per_span": 5.091404306787574
+  }
+ },
+ "per_language": {
+  "ace_Arab": {
+   "alone": {
+    "spans": 33969,
+    "oov_share": 0.559098001118667,
+    "bytes_per_span": 5.884306279254615
+   },
+   "chunked": {
+    "spans": 41838,
+    "oov_share": 0.42846216358334527,
+    "bytes_per_span": 4.8005401787848365
+   }
+  },
+  "ace_Latn": {
+   "alone": {
+    "spans": 26914,
+    "oov_share": 0.5007802630601174,
+    "bytes_per_span": 5.36735527978004
+   },
+   "chunked": {
+    "spans": 35826,
+    "oov_share": 0.32886730307597833,
+    "bytes_per_span": 4.0593982024228215
+   }
+  },
+  "acm_Arab": {
+   "alone": {
+    "spans": 31608,
+    "oov_share": 0.3880663123259934,
+    "bytes_per_span": 6.530372057706909
+   },
+   "chunked": {
+    "spans": 39427,
+    "oov_share": 0.2734420574733051,
+    "bytes_per_span": 5.2596190427879375
+   }
+  },
+  "acq_Arab": {
+   "alone": {
+    "spans": 31768,
+    "oov_share": 0.38592294132460336,
+    "bytes_per_span": 6.587918660287081
+   },
+   "chunked": {
+    "spans": 40054,
+    "oov_share": 0.26586608079093227,
+    "bytes_per_span": 5.249013831327708
+   }
+  },
+  "aeb_Arab": {
+   "alone": {
+    "spans": 30891,
+    "oov_share": 0.3917969635168819,
+    "bytes_per_span": 6.588423812760999
+   },
+   "chunked": {
+    "spans": 38429,
+    "oov_share": 0.2776028520128028,
+    "bytes_per_span": 5.321059616435504
+   }
+  },
+  "afr_Latn": {
+   "alone": {
+    "spans": 28905,
+    "oov_share": 0.25722193392146686,
+    "bytes_per_span": 4.888150838955198
+   },
+   "chunked": {
+    "spans": 39030,
+    "oov_share": 0.14962849090443248,
+    "bytes_per_span": 3.6450935178068153
+   }
+  },
+  "als_Latn": {
+   "alone": {
+    "spans": 28913,
+    "oov_share": 0.34662608515200777,
+    "bytes_per_span": 5.482170649880676
+   },
+   "chunked": {
+    "spans": 36634,
+    "oov_share": 0.234590817273571,
+    "bytes_per_span": 4.353278375279794
+   }
+  },
+  "amh_Ethi": {
+   "alone": {
+    "spans": 27117,
+    "oov_share": 0.455470737913486,
+    "bytes_per_span": 8.313972784600066
+   },
+   "chunked": {
+    "spans": 31087,
+    "oov_share": 0.40122880947019657,
+    "bytes_per_span": 7.2829156882298065
+   }
+  },
+  "apc_Arab_nort3139": {
+   "alone": {
+    "spans": 30444,
+    "oov_share": 0.3953816844041519,
+    "bytes_per_span": 6.43509394297727
+   },
+   "chunked": {
+    "spans": 37803,
+    "oov_share": 0.2816707668703542,
+    "bytes_per_span": 5.207840647567654
+   }
+  },
+  "apc_Arab_sout3123": {
+   "alone": {
+    "spans": 30994,
+    "oov_share": 0.37758921081499647,
+    "bytes_per_span": 6.3513260631089885
+   },
+   "chunked": {
+    "spans": 38287,
+    "oov_share": 0.2678193642750803,
+    "bytes_per_span": 5.166636195053151
+   }
+  },
+  "apd_Arab": {
+   "alone": {
+    "spans": 32278,
+    "oov_share": 0.3748683313712126,
+    "bytes_per_span": 6.353987235888221
+   },
+   "chunked": {
+    "spans": 39630,
+    "oov_share": 0.2700984102952309,
+    "bytes_per_span": 5.1994448650012615
+   }
+  },
+  "arb_Arab": {
+   "alone": {
+    "spans": 31924,
+    "oov_share": 0.3692519734369127,
+    "bytes_per_span": 6.617685753664954
+   },
+   "chunked": {
+    "spans": 40125,
+    "oov_share": 0.2549532710280374,
+    "bytes_per_span": 5.2889968847352025
+   }
+  },
+  "arb_Latn": {
+   "alone": {
+    "spans": 27551,
+    "oov_share": 0.5773293165402344,
+    "bytes_per_span": 5.583245617218975
+   },
+   "chunked": {
+    "spans": 39426,
+    "oov_share": 0.37234312382691626,
+    "bytes_per_span": 3.926266930451986
+   }
+  },
+  "arg_Latn": {
+   "alone": {
+    "spans": 31247,
+    "oov_share": 0.32393509776938584,
+    "bytes_per_span": 4.964924632764745
+   },
+   "chunked": {
+    "spans": 38574,
+    "oov_share": 0.22097786073521025,
+    "bytes_per_span": 4.047078342925286
+   }
+  },
+  "ars_Arab": {
+   "alone": {
+    "spans": 31960,
+    "oov_share": 0.3721526908635795,
+    "bytes_per_span": 6.618961201501877
+   },
+   "chunked": {
+    "spans": 40069,
+    "oov_share": 0.2572562329980783,
+    "bytes_per_span": 5.303351718285957
+   }
+  },
+  "ary_Arab": {
+   "alone": {
+    "spans": 30847,
+    "oov_share": 0.426135442668655,
+    "bytes_per_span": 6.674976496904075
+   },
+   "chunked": {
+    "spans": 38366,
+    "oov_share": 0.309466715320857,
+    "bytes_per_span": 5.391805244226659
+   }
+  },
+  "arz_Arab": {
+   "alone": {
+    "spans": 32064,
+    "oov_share": 0.3879740518962076,
+    "bytes_per_span": 6.440244510978044
+   },
+   "chunked": {
+    "spans": 40079,
+    "oov_share": 0.27128920382245064,
+    "bytes_per_span": 5.176251902492577
+   }
+  },
+  "asm_Beng": {
+   "alone": {
+    "spans": 30869,
+    "oov_share": 0.41391039554245357,
+    "bytes_per_span": 10.854319867828567
+   },
+   "chunked": {
+    "spans": 35166,
+    "oov_share": 0.3686515384177899,
+    "bytes_per_span": 9.554313825854518
+   }
+  },
+  "ast_Latn": {
+   "alone": {
+    "spans": 27705,
+    "oov_share": 0.33972207182818986,
+    "bytes_per_span": 5.048294531672983
+   },
+   "chunked": {
+    "spans": 34281,
+    "oov_share": 0.23590327003296285,
+    "bytes_per_span": 4.108369067413436
+   }
+  },
+  "awa_Deva": {
+   "alone": {
+    "spans": 34265,
+    "oov_share": 0.3790456734276959,
+    "bytes_per_span": 9.646811615350941
+   },
+   "chunked": {
+    "spans": 40416,
+    "oov_share": 0.2900336500395883,
+    "bytes_per_span": 8.20157858273951
+   }
+  },
+  "ayr_Latn": {
+   "alone": {
+    "spans": 23401,
+    "oov_share": 0.5962993034485706,
+    "bytes_per_span": 6.062903294730995
+   },
+   "chunked": {
+    "spans": 37423,
+    "oov_share": 0.33965742992277476,
+    "bytes_per_span": 3.8172781444566177
+   }
+  },
+  "azb_Arab": {
+   "alone": {
+    "spans": 29603,
+    "oov_share": 0.4353612809512549,
+    "bytes_per_span": 7.264432658852144
+   },
+   "chunked": {
+    "spans": 39637,
+    "oov_share": 0.2871559401569241,
+    "bytes_per_span": 5.449605166889523
+   }
+  },
+  "azj_Latn": {
+   "alone": {
+    "spans": 25662,
+    "oov_share": 0.4459512119086587,
+    "bytes_per_span": 6.489907255864702
+   },
+   "chunked": {
+    "spans": 47586,
+    "oov_share": 0.1841718152397764,
+    "bytes_per_span": 3.520216029924768
+   }
+  },
+  "bak_Cyrl": {
+   "alone": {
+    "spans": 32871,
+    "oov_share": 0.34081713364363725,
+    "bytes_per_span": 7.459554014176629
+   },
+   "chunked": {
+    "spans": 39094,
+    "oov_share": 0.25850514145393155,
+    "bytes_per_span": 6.296413771934312
+   }
+  },
+  "bam_Latn": {
+   "alone": {
+    "spans": 28371,
+    "oov_share": 0.47611998167142505,
+    "bytes_per_span": 4.847449860773325
+   },
+   "chunked": {
+    "spans": 40733,
+    "oov_share": 0.336827633614023,
+    "bytes_per_span": 3.4002896914050034
+   }
+  },
+  "ban_Latn": {
+   "alone": {
+    "spans": 25871,
+    "oov_share": 0.4903946503807352,
+    "bytes_per_span": 5.641606431912179
+   },
+   "chunked": {
+    "spans": 36532,
+    "oov_share": 0.27589510566079056,
+    "bytes_per_span": 4.021925982700099
+   }
+  },
+  "bel_Cyrl": {
+   "alone": {
+    "spans": 34232,
+    "oov_share": 0.40310236036457114,
+    "bytes_per_span": 7.913501986445431
+   },
+   "chunked": {
+    "spans": 42379,
+    "oov_share": 0.30295665305929825,
+    "bytes_per_span": 6.4144269567474455
+   }
+  },
+  "bem_Latn": {
+   "alone": {
+    "spans": 29735,
+    "oov_share": 0.513401715150496,
+    "bytes_per_span": 5.419236589877249
+   },
+   "chunked": {
+    "spans": 44748,
+    "oov_share": 0.2867390721373022,
+    "bytes_per_span": 3.622776436935729
+   }
+  },
+  "ben_Beng": {
+   "alone": {
+    "spans": 31563,
+    "oov_share": 0.38985521021449165,
+    "bytes_per_span": 10.92044482463644
+   },
+   "chunked": {
+    "spans": 35469,
+    "oov_share": 0.3520539062279737,
+    "bytes_per_span": 9.743860836223181
+   }
+  },
+  "bho_Deva": {
+   "alone": {
+    "spans": 34571,
+    "oov_share": 0.42350525006508344,
+    "bytes_per_span": 9.503745914205547
+   },
+   "chunked": {
+    "spans": 41213,
+    "oov_share": 0.324654841918812,
+    "bytes_per_span": 7.99458908596802
+   }
+  },
+  "bjn_Arab": {
+   "alone": {
+    "spans": 35197,
+    "oov_share": 0.5450180413103389,
+    "bytes_per_span": 6.3502003011620305
+   },
+   "chunked": {
+    "spans": 45015,
+    "oov_share": 0.4115739198045096,
+    "bytes_per_span": 4.986404531822726
+   }
+  },
+  "bjn_Latn": {
+   "alone": {
+    "spans": 24925,
+    "oov_share": 0.4091073219658977,
+    "bytes_per_span": 5.553099297893681
+   },
+   "chunked": {
+    "spans": 34549,
+    "oov_share": 0.2282844655416944,
+    "bytes_per_span": 4.03450172219167
+   }
+  },
+  "bod_Tibt": {
+   "alone": {
+    "spans": 32880,
+    "oov_share": 0.37539537712895377,
+    "bytes_per_span": 13.35279805352798
+   },
+   "chunked": {
+    "spans": 42526,
+    "oov_share": 0.26205145087711046,
+    "bytes_per_span": 10.345153553120443
+   }
+  },
+  "bos_Latn": {
+   "alone": {
+    "spans": 25916,
+    "oov_share": 0.36591294952924835,
+    "bytes_per_span": 5.242745794104028
+   },
+   "chunked": {
+    "spans": 38035,
+    "oov_share": 0.17420796634678584,
+    "bytes_per_span": 3.597975548836598
+   }
+  },
+  "bug_Latn": {
+   "alone": {
+    "spans": 24995,
+    "oov_share": 0.5396279255851171,
+    "bytes_per_span": 5.745389077815563
+   },
+   "chunked": {
+    "spans": 35337,
+    "oov_share": 0.33593683674335684,
+    "bytes_per_span": 4.091518804652347
+   }
+  },
+  "bul_Cyrl": {
+   "alone": {
+    "spans": 32865,
+    "oov_share": 0.29058268674882093,
+    "bytes_per_span": 7.624463715198539
+   },
+   "chunked": {
+    "spans": 35773,
+    "oov_share": 0.25463338271881025,
+    "bytes_per_span": 7.031168758560926
+   }
+  },
+  "cat_Latn": {
+   "alone": {
+    "spans": 29920,
+    "oov_share": 0.2617312834224599,
+    "bytes_per_span": 4.973729946524064
+   },
+   "chunked": {
+    "spans": 37243,
+    "oov_share": 0.17675804849233412,
+    "bytes_per_span": 4.021910157613512
+   }
+  },
+  "cat_Latn_vale1252": {
+   "alone": {
+    "spans": 29866,
+    "oov_share": 0.26407955534721755,
+    "bytes_per_span": 4.979876782963905
+   },
+   "chunked": {
+    "spans": 37047,
+    "oov_share": 0.17966367047264287,
+    "bytes_per_span": 4.040893999514131
+   }
+  },
+  "ccp_Cakm": {
+   "alone": {
+    "spans": 40730,
+    "oov_share": 0.8852442916768967,
+    "bytes_per_span": 11.577657746133072
+   },
+   "chunked": {
+    "spans": 68842,
+    "oov_share": 0.8499172017082595,
+    "bytes_per_span": 6.862772725952181
+   }
+  },
+  "ceb_Latn": {
+   "alone": {
+    "spans": 31945,
+    "oov_share": 0.24870871810925027,
+    "bytes_per_span": 4.969134449835655
+   },
+   "chunked": {
+    "spans": 40538,
+    "oov_share": 0.16197148354630223,
+    "bytes_per_span": 3.9397848931866397
+   }
+  },
+  "ces_Latn": {
+   "alone": {
+    "spans": 24415,
+    "oov_share": 0.4370673766127381,
+    "bytes_per_span": 5.833094409174688
+   },
+   "chunked": {
+    "spans": 35283,
+    "oov_share": 0.2417311453107729,
+    "bytes_per_span": 4.064025167927897
+   }
+  },
+  "chv_Cyrl": {
+   "alone": {
+    "spans": 29815,
+    "oov_share": 0.6212980043602213,
+    "bytes_per_span": 8.00872044273017
+   },
+   "chunked": {
+    "spans": 36001,
+    "oov_share": 0.5497902836032332,
+    "bytes_per_span": 6.659009471959112
+   }
+  },
+  "cjk_Latn": {
+   "alone": {
+    "spans": 26879,
+    "oov_share": 0.5114401577439637,
+    "bytes_per_span": 5.200193459578109
+   },
+   "chunked": {
+    "spans": 39716,
+    "oov_share": 0.2983935945210998,
+    "bytes_per_span": 3.543987309900292
+   }
+  },
+  "ckb_Arab": {
+   "alone": {
+    "spans": 29565,
+    "oov_share": 0.4541180449856249,
+    "bytes_per_span": 8.247420936918655
+   },
+   "chunked": {
+    "spans": 38588,
+    "oov_share": 0.3086451746656992,
+    "bytes_per_span": 6.343552399709754
+   }
+  },
+  "cmn_Hans": {
+   "alone": {
+    "spans": 32635,
+    "oov_share": 0.40812011643940554,
+    "bytes_per_span": 3.7016393442622952
+   },
+   "chunked": {
+    "spans": 46108,
+    "oov_share": 0.2499783117897111,
+    "bytes_per_span": 2.6412770018218095
+   }
+  },
+  "cmn_Hant": {
+   "alone": {
+    "spans": 30393,
+    "oov_share": 0.4384891257855427,
+    "bytes_per_span": 3.823215872075807
+   },
+   "chunked": {
+    "spans": 43954,
+    "oov_share": 0.2587932838877008,
+    "bytes_per_span": 2.6659917186149156
+   }
+  },
+  "crh_Latn": {
+   "alone": {
+    "spans": 24020,
+    "oov_share": 0.5156952539550375,
+    "bytes_per_span": 6.135095753538717
+   },
+   "chunked": {
+    "spans": 38477,
+    "oov_share": 0.28892585180757335,
+    "bytes_per_span": 3.8552901733503133
+   }
+  },
+  "cym_Latn": {
+   "alone": {
+    "spans": 30206,
+    "oov_share": 0.2598159306098126,
+    "bytes_per_span": 4.694332251870489
+   },
+   "chunked": {
+    "spans": 37199,
+    "oov_share": 0.2016183230732009,
+    "bytes_per_span": 3.8380870453506817
+   }
+  },
+  "dan_Latn": {
+   "alone": {
+    "spans": 27870,
+    "oov_share": 0.26185862935055615,
+    "bytes_per_span": 4.951130247578041
+   },
+   "chunked": {
+    "spans": 38054,
+    "oov_share": 0.1567246544384296,
+    "bytes_per_span": 3.651784306511799
+   }
+  },
+  "deu_Latn": {
+   "alone": {
+    "spans": 28330,
+    "oov_share": 0.3165195905400635,
+    "bytes_per_span": 5.51916696081892
+   },
+   "chunked": {
+    "spans": 37562,
+    "oov_share": 0.2219530376444279,
+    "bytes_per_span": 4.188541611202812
+   }
+  },
+  "dik_Latn": {
+   "alone": {
+    "spans": 27772,
+    "oov_share": 0.5319386432377935,
+    "bytes_per_span": 4.550014402995823
+   },
+   "chunked": {
+    "spans": 36849,
+    "oov_share": 0.3639718852614725,
+    "bytes_per_span": 3.4558061277103858
+   }
+  },
+  "dyu_Latn": {
+   "alone": {
+    "spans": 30648,
+    "oov_share": 0.4404855129209084,
+    "bytes_per_span": 4.621117201774993
+   },
+   "chunked": {
+    "spans": 39556,
+    "oov_share": 0.30617352614015575,
+    "bytes_per_span": 3.6051167964404893
+   }
+  },
+  "dzo_Tibt": {
+   "alone": {
+    "spans": 38291,
+    "oov_share": 0.5666083413857043,
+    "bytes_per_span": 12.48648507482176
+   },
+   "chunked": {
+    "spans": 50189,
+    "oov_share": 0.39739783617924246,
+    "bytes_per_span": 9.544043515511367
+   }
+  },
+  "ekk_Latn": {
+   "alone": {
+    "spans": 23946,
+    "oov_share": 0.4191514240374175,
+    "bytes_per_span": 5.574166875469807
+   },
+   "chunked": {
+    "spans": 37461,
+    "oov_share": 0.21136648781399323,
+    "bytes_per_span": 3.5892528229358533
+   }
+  },
+  "ell_Grek": {
+   "alone": {
+    "spans": 32698,
+    "oov_share": 0.4034191693681571,
+    "bytes_per_span": 8.784054070585357
+   },
+   "chunked": {
+    "spans": 37854,
+    "oov_share": 0.3410207639879537,
+    "bytes_per_span": 7.612379140909812
+   }
+  },
+  "epo_Latn": {
+   "alone": {
+    "spans": 26791,
+    "oov_share": 0.47822029786122205,
+    "bytes_per_span": 4.992049568885073
+   },
+   "chunked": {
+    "spans": 36677,
+    "oov_share": 0.28508329470785504,
+    "bytes_per_span": 3.6731466586689208
+   }
+  },
+  "eus_Latn": {
+   "alone": {
+    "spans": 24459,
+    "oov_share": 0.40529048611962876,
+    "bytes_per_span": 5.734862422830042
+   },
+   "chunked": {
+    "spans": 38172,
+    "oov_share": 0.19053232736036885,
+    "bytes_per_span": 3.7002252960285027
+   }
+  },
+  "ewe_Latn": {
+   "alone": {
+    "spans": 29753,
+    "oov_share": 0.5304002957684939,
+    "bytes_per_span": 4.7056431284240245
+   },
+   "chunked": {
+    "spans": 39485,
+    "oov_share": 0.3950614157274914,
+    "bytes_per_span": 3.570545776877295
+   }
+  },
+  "fao_Latn": {
+   "alone": {
+    "spans": 27888,
+    "oov_share": 0.40734366035570857,
+    "bytes_per_span": 5.1868904188181295
+   },
+   "chunked": {
+    "spans": 39712,
+    "oov_share": 0.24456083803384368,
+    "bytes_per_span": 3.6670779613215148
+   }
+  },
+  "fij_Latn": {
+   "alone": {
+    "spans": 35418,
+    "oov_share": 0.34699870122536564,
+    "bytes_per_span": 4.385453724095093
+   },
+   "chunked": {
+    "spans": 51117,
+    "oov_share": 0.16605043331963926,
+    "bytes_per_span": 3.057632490169611
+   }
+  },
+  "fil_Latn": {
+   "alone": {
+    "spans": 32386,
+    "oov_share": 0.26607175940221084,
+    "bytes_per_span": 5.134193787439017
+   },
+   "chunked": {
+    "spans": 41846,
+    "oov_share": 0.16959804999283085,
+    "bytes_per_span": 3.996702193758065
+   }
+  },
+  "fin_Latn": {
+   "alone": {
+    "spans": 22702,
+    "oov_share": 0.4797815170469562,
+    "bytes_per_span": 6.42309047660999
+   },
+   "chunked": {
+    "spans": 39242,
+    "oov_share": 0.21451506039447532,
+    "bytes_per_span": 3.7406859996942052
+   }
+  },
+  "fon_Latn": {
+   "alone": {
+    "spans": 37978,
+    "oov_share": 0.6416346305755964,
+    "bytes_per_span": 4.396045078729791
+   },
+   "chunked": {
+    "spans": 47767,
+    "oov_share": 0.5182238784097808,
+    "bytes_per_span": 3.515460464337304
+   }
+  },
+  "fra_Latn": {
+   "alone": {
+    "spans": 30863,
+    "oov_share": 0.278521206622817,
+    "bytes_per_span": 5.311440883906296
+   },
+   "chunked": {
+    "spans": 38406,
+    "oov_share": 0.1868718429412071,
+    "bytes_per_span": 4.293521845544967
+   }
+  },
+  "frp_Latn_savo1253": {
+   "alone": {
+    "spans": 32574,
+    "oov_share": 0.4224227911831522,
+    "bytes_per_span": 4.9654325535703325
+   },
+   "chunked": {
+    "spans": 38896,
+    "oov_share": 0.3220639654463184,
+    "bytes_per_span": 4.183335047305635
+   }
+  },
+  "fur_Latn": {
+   "alone": {
+    "spans": 31710,
+    "oov_share": 0.3770419426048565,
+    "bytes_per_span": 4.713875748975087
+   },
+   "chunked": {
+    "spans": 39912,
+    "oov_share": 0.25563740228502707,
+    "bytes_per_span": 3.7695680497093607
+   }
+  },
+  "fuv_Latn": {
+   "alone": {
+    "spans": 28533,
+    "oov_share": 0.47439806539796026,
+    "bytes_per_span": 4.385904040935058
+   },
+   "chunked": {
+    "spans": 35183,
+    "oov_share": 0.332802774067021,
+    "bytes_per_span": 3.5847710542023137
+   }
+  },
+  "gaz_Latn": {
+   "alone": {
+    "spans": 26201,
+    "oov_share": 0.6278004656310828,
+    "bytes_per_span": 6.061715201709858
+   },
+   "chunked": {
+    "spans": 40745,
+    "oov_share": 0.3607559209718984,
+    "bytes_per_span": 3.9218308994968707
+   }
+  },
+  "gla_Latn": {
+   "alone": {
+    "spans": 31894,
+    "oov_share": 0.28061704395811127,
+    "bytes_per_span": 5.304790869756067
+   },
+   "chunked": {
+    "spans": 40310,
+    "oov_share": 0.2087075167452245,
+    "bytes_per_span": 4.221285040932771
+   }
+  },
+  "gle_Latn": {
+   "alone": {
+    "spans": 31065,
+    "oov_share": 0.28981168517624334,
+    "bytes_per_span": 5.222629969418961
+   },
+   "chunked": {
+    "spans": 38587,
+    "oov_share": 0.21629046051779097,
+    "bytes_per_span": 4.229714670744033
+   }
+  },
+  "glg_Latn": {
+   "alone": {
+    "spans": 29367,
+    "oov_share": 0.2560356863145708,
+    "bytes_per_span": 5.098818401607247
+   },
+   "chunked": {
+    "spans": 36141,
+    "oov_share": 0.17467695968567554,
+    "bytes_per_span": 4.170083838299992
+   }
+  },
+  "gug_Latn": {
+   "alone": {
+    "spans": 23878,
+    "oov_share": 0.5932657676522322,
+    "bytes_per_span": 5.977929474830388
+   },
+   "chunked": {
+    "spans": 35624,
+    "oov_share": 0.3746070065124635,
+    "bytes_per_span": 4.034274646305861
+   }
+  },
+  "guj_Gujr": {
+   "alone": {
+    "spans": 27332,
+    "oov_share": 0.4245938826284209,
+    "bytes_per_span": 12.112834772427924
+   },
+   "chunked": {
+    "spans": 31799,
+    "oov_share": 0.35290417937671,
+    "bytes_per_span": 10.440422654800466
+   }
+  },
+  "hat_Latn": {
+   "alone": {
+    "spans": 29715,
+    "oov_share": 0.23934040047114252,
+    "bytes_per_span": 4.193202086488306
+   },
+   "chunked": {
+    "spans": 36835,
+    "oov_share": 0.14632822044251392,
+    "bytes_per_span": 3.4092846477534953
+   }
+  },
+  "hau_Latn": {
+   "alone": {
+    "spans": 30688,
+    "oov_share": 0.43668534932221065,
+    "bytes_per_span": 4.614214025026069
+   },
+   "chunked": {
+    "spans": 40485,
+    "oov_share": 0.2576509818451278,
+    "bytes_per_span": 3.5217240953439544
+   }
+  },
+  "heb_Hebr": {
+   "alone": {
+    "spans": 30120,
+    "oov_share": 0.3453519256308101,
+    "bytes_per_span": 6.078386454183267
+   },
+   "chunked": {
+    "spans": 34229,
+    "oov_share": 0.30176166408600896,
+    "bytes_per_span": 5.376931841421017
+   }
+  },
+  "hin_Deva": {
+   "alone": {
+    "spans": 35118,
+    "oov_share": 0.29241414659149156,
+    "bytes_per_span": 9.598297169542684
+   },
+   "chunked": {
+    "spans": 42122,
+    "oov_share": 0.21112482788091733,
+    "bytes_per_span": 8.02428659607806
+   }
+  },
+  "hne_Deva": {
+   "alone": {
+    "spans": 34109,
+    "oov_share": 0.4161951391128441,
+    "bytes_per_span": 9.560643818347064
+   },
+   "chunked": {
+    "spans": 40016,
+    "oov_share": 0.3223460615753698,
+    "bytes_per_span": 8.172530987604958
+   }
+  },
+  "hrv_Latn": {
+   "alone": {
+    "spans": 24805,
+    "oov_share": 0.384357992340254,
+    "bytes_per_span": 5.328199959685548
+   },
+   "chunked": {
+    "spans": 36795,
+    "oov_share": 0.1818725370294877,
+    "bytes_per_span": 3.6185351270553063
+   }
+  },
+  "hun_Latn": {
+   "alone": {
+    "spans": 25600,
+    "oov_share": 0.431484375,
+    "bytes_per_span": 5.960234375
+   },
+   "chunked": {
+    "spans": 36597,
+    "oov_share": 0.2712244173019646,
+    "bytes_per_span": 4.195835724239692
+   }
+  },
+  "hye_Armn": {
+   "alone": {
+    "spans": 28265,
+    "oov_share": 0.4817265168936848,
+    "bytes_per_span": 9.540244118167346
+   },
+   "chunked": {
+    "spans": 39184,
+    "oov_share": 0.3458554512045733,
+    "bytes_per_span": 6.9058289097590855
+   }
+  },
+  "ibo_Latn": {
+   "alone": {
+    "spans": 30362,
+    "oov_share": 0.5803636124102497,
+    "bytes_per_span": 5.303339700941967
+   },
+   "chunked": {
+    "spans": 42847,
+    "oov_share": 0.39080915816743295,
+    "bytes_per_span": 3.7806847620603543
+   }
+  },
+  "ilo_Latn": {
+   "alone": {
+    "spans": 31847,
+    "oov_share": 0.2659905171601721,
+    "bytes_per_span": 5.025716708010173
+   },
+   "chunked": {
+    "spans": 44864,
+    "oov_share": 0.158813302425107,
+    "bytes_per_span": 3.589180634807418
+   }
+  },
+  "ind_Latn": {
+   "alone": {
+    "spans": 25647,
+    "oov_share": 0.25012672047412954,
+    "bytes_per_span": 5.554138885639646
+   },
+   "chunked": {
+    "spans": 36500,
+    "oov_share": 0.12734246575342464,
+    "bytes_per_span": 3.9293972602739724
+   }
+  },
+  "isl_Latn": {
+   "alone": {
+    "spans": 25976,
+    "oov_share": 0.3606020942408377,
+    "bytes_per_span": 5.522366800123191
+   },
+   "chunked": {
+    "spans": 36643,
+    "oov_share": 0.22293480337308627,
+    "bytes_per_span": 3.941407635837677
+   }
+  },
+  "ita_Latn": {
+   "alone": {
+    "spans": 30006,
+    "oov_share": 0.2929747383856562,
+    "bytes_per_span": 5.240918482970073
+   },
+   "chunked": {
+    "spans": 40173,
+    "oov_share": 0.17424638438752396,
+    "bytes_per_span": 3.9387399497174718
+   }
+  },
+  "jav_Latn": {
+   "alone": {
+    "spans": 25699,
+    "oov_share": 0.2984162807891358,
+    "bytes_per_span": 5.338223277170318
+   },
+   "chunked": {
+    "spans": 36061,
+    "oov_share": 0.1664124677629572,
+    "bytes_per_span": 3.831396799866892
+   }
+  },
+  "jpn_Jpan": {
+   "alone": {
+    "spans": 32624,
+    "oov_share": 0.37493869543894065,
+    "bytes_per_span": 5.122271947032859
+   },
+   "chunked": {
+    "spans": 46105,
+    "oov_share": 0.2576510139898059,
+    "bytes_per_span": 3.6455698948053357
+   }
+  },
+  "kaa_Latn": {
+   "alone": {
+    "spans": 24174,
+    "oov_share": 0.6311326218251013,
+    "bytes_per_span": 6.457019938777199
+   },
+   "chunked": {
+    "spans": 38351,
+    "oov_share": 0.3820760866730985,
+    "bytes_per_span": 4.095434278115303
+   }
+  },
+  "kab_Latn": {
+   "alone": {
+    "spans": 27850,
+    "oov_share": 0.5333213644524237,
+    "bytes_per_span": 5.014578096947935
+   },
+   "chunked": {
+    "spans": 36475,
+    "oov_share": 0.39363947909527075,
+    "bytes_per_span": 3.8555723098012336
+   }
+  },
+  "kac_Latn": {
+   "alone": {
+    "spans": 40631,
+    "oov_share": 0.3780856981122788,
+    "bytes_per_span": 4.169648790332505
+   },
+   "chunked": {
+    "spans": 48532,
+    "oov_share": 0.2571705266628204,
+    "bytes_per_span": 3.5107969999175803
+   }
+  },
+  "kam_Latn": {
+   "alone": {
+    "spans": 26970,
+    "oov_share": 0.4851687059695958,
+    "bytes_per_span": 4.9583240637745645
+   },
+   "chunked": {
+    "spans": 37816,
+    "oov_share": 0.2999524011000635,
+    "bytes_per_span": 3.5620901205838797
+   }
+  },
+  "kan_Knda": {
+   "alone": {
+    "spans": 39847,
+    "oov_share": 0.3484076592968103,
+    "bytes_per_span": 9.420533540793535
+   },
+   "chunked": {
+    "spans": 53024,
+    "oov_share": 0.2732159022329511,
+    "bytes_per_span": 7.096692063971032
+   }
+  },
+  "kas_Arab": {
+   "alone": {
+    "spans": 30865,
+    "oov_share": 0.6543981856471732,
+    "bytes_per_span": 7.392807387007938
+   },
+   "chunked": {
+    "spans": 41695,
+    "oov_share": 0.45595395131310706,
+    "bytes_per_span": 5.495455090538434
+   }
+  },
+  "kas_Deva": {
+   "alone": {
+    "spans": 33181,
+    "oov_share": 0.6387691751303457,
+    "bytes_per_span": 9.566076971760948
+   },
+   "chunked": {
+    "spans": 41356,
+    "oov_share": 0.48621723570944964,
+    "bytes_per_span": 7.697601315407679
+   }
+  },
+  "kat_Geor": {
+   "alone": {
+    "spans": 31033,
+    "oov_share": 0.4308316952921084,
+    "bytes_per_span": 12.553765346566559
+   },
+   "chunked": {
+    "spans": 35639,
+    "oov_share": 0.3831476752995314,
+    "bytes_per_span": 10.956873088470497
+   }
+  },
+  "kaz_Cyrl": {
+   "alone": {
+    "spans": 29901,
+    "oov_share": 0.37273000902979836,
+    "bytes_per_span": 8.364235309855857
+   },
+   "chunked": {
+    "spans": 37505,
+    "oov_share": 0.27636315157978936,
+    "bytes_per_span": 6.693694174110119
+   }
+  },
+  "kbp_Latn": {
+   "alone": {
+    "spans": 31395,
+    "oov_share": 0.7233954451345755,
+    "bytes_per_span": 5.756171364867017
+   },
+   "chunked": {
+    "spans": 50606,
+    "oov_share": 0.5220527210212228,
+    "bytes_per_span": 3.5901078923447813
+   }
+  },
+  "kea_Latn": {
+   "alone": {
+    "spans": 28313,
+    "oov_share": 0.37360929608307136,
+    "bytes_per_span": 4.731678027761099
+   },
+   "chunked": {
+    "spans": 38416,
+    "oov_share": 0.2227457309454394,
+    "bytes_per_span": 3.5127551020408165
+   }
+  },
+  "khk_Cyrl": {
+   "alone": {
+    "spans": 32800,
+    "oov_share": 0.33695121951219514,
+    "bytes_per_span": 7.683780487804878
+   },
+   "chunked": {
+    "spans": 39263,
+    "oov_share": 0.24259480936250413,
+    "bytes_per_span": 6.443114382497517
+   }
+  },
+  "khk_Mong": {
+   "alone": {
+    "spans": 35173,
+    "oov_share": 0.9110112870667841,
+    "bytes_per_span": 12.954425269382766
+   },
+   "chunked": {
+    "spans": 50792,
+    "oov_share": 0.8360962356276579,
+    "bytes_per_span": 8.988403685619783
+   }
+  },
+  "khm_Khmr": {
+   "alone": {
+    "spans": 30607,
+    "oov_share": 0.5288332734341817,
+    "bytes_per_span": 14.217662626196622
+   },
+   "chunked": {
+    "spans": 36376,
+    "oov_share": 0.4918352760061579,
+    "bytes_per_span": 11.987519243457225
+   }
+  },
+  "kik_Latn": {
+   "alone": {
+    "spans": 28460,
+    "oov_share": 0.6143359100491919,
+    "bytes_per_span": 5.980674631061138
+   },
+   "chunked": {
+    "spans": 37808,
+    "oov_share": 0.4693186627168853,
+    "bytes_per_span": 4.527586754126111
+   }
+  },
+  "kin_Latn": {
+   "alone": {
+    "spans": 26843,
+    "oov_share": 0.5575010244756547,
+    "bytes_per_span": 5.556383414670491
+   },
+   "chunked": {
+    "spans": 41254,
+    "oov_share": 0.3285984389392544,
+    "bytes_per_span": 3.639016822611141
+   }
+  },
+  "kir_Cyrl": {
+   "alone": {
+    "spans": 28742,
+    "oov_share": 0.3744694175770649,
+    "bytes_per_span": 8.705030965138125
+   },
+   "chunked": {
+    "spans": 35004,
+    "oov_share": 0.28722431722088904,
+    "bytes_per_span": 7.174837161467261
+   }
+  },
+  "kjh_Cyrl": {
+   "alone": {
+    "spans": 34061,
+    "oov_share": 0.5052112386600511,
+    "bytes_per_span": 7.603417398197352
+   },
+   "chunked": {
+    "spans": 39928,
+    "oov_share": 0.4134441995592066,
+    "bytes_per_span": 6.509867761971549
+   }
+  },
+  "kmb_Latn": {
+   "alone": {
+    "spans": 29628,
+    "oov_share": 0.5049952747401107,
+    "bytes_per_span": 4.9465033076819225
+   },
+   "chunked": {
+    "spans": 43863,
+    "oov_share": 0.2777283815516495,
+    "bytes_per_span": 3.363427034174589
+   }
+  },
+  "kmr_Latn": {
+   "alone": {
+    "spans": 27947,
+    "oov_share": 0.5478226643289082,
+    "bytes_per_span": 5.1787669517300605
+   },
+   "chunked": {
+    "spans": 37466,
+    "oov_share": 0.3690813003790103,
+    "bytes_per_span": 3.889019377568996
+   }
+  },
+  "knc_Arab": {
+   "alone": {
+    "spans": 31598,
+    "oov_share": 0.6077916323817963,
+    "bytes_per_span": 6.689505664915501
+   },
+   "chunked": {
+    "spans": 40996,
+    "oov_share": 0.48387647575373205,
+    "bytes_per_span": 5.179358961849936
+   }
+  },
+  "knc_Latn": {
+   "alone": {
+    "spans": 30707,
+    "oov_share": 0.5678835444686879,
+    "bytes_per_span": 4.773569544403556
+   },
+   "chunked": {
+    "spans": 40488,
+    "oov_share": 0.38907824540604624,
+    "bytes_per_span": 3.644462556806955
+   }
+  },
+  "kor_Hang": {
+   "alone": {
+    "spans": 31710,
+    "oov_share": 0.3912330495111952,
+    "bytes_per_span": 4.976316619362977
+   },
+   "chunked": {
+    "spans": 36702,
+    "oov_share": 0.33679363522423844,
+    "bytes_per_span": 4.32594953953463
+   }
+  },
+  "ktu_Latn": {
+   "alone": {
+    "spans": 33011,
+    "oov_share": 0.3962618521099028,
+    "bytes_per_span": 4.546242161703675
+   },
+   "chunked": {
+    "spans": 45289,
+    "oov_share": 0.20865993949965775,
+    "bytes_per_span": 3.3352469694627835
+   }
+  },
+  "lao_Laoo": {
+   "alone": {
+    "spans": 32054,
+    "oov_share": 0.4201659699257503,
+    "bytes_per_span": 11.253166531478131
+   },
+   "chunked": {
+    "spans": 40215,
+    "oov_share": 0.34206141986820837,
+    "bytes_per_span": 8.99236603257491
+   }
+  },
+  "lij_Latn": {
+   "alone": {
+    "spans": 31044,
+    "oov_share": 0.40526349697203967,
+    "bytes_per_span": 4.972973843576859
+   },
+   "chunked": {
+    "spans": 38911,
+    "oov_share": 0.27657988743542955,
+    "bytes_per_span": 3.992547094651898
+   }
+  },
+  "lim_Latn": {
+   "alone": {
+    "spans": 28367,
+    "oov_share": 0.320689533613001,
+    "bytes_per_span": 5.014805936475482
+   },
+   "chunked": {
+    "spans": 37584,
+    "oov_share": 0.2016017454235845,
+    "bytes_per_span": 3.810956790123457
+   }
+  },
+  "lin_Latn": {
+   "alone": {
+    "spans": 30094,
+    "oov_share": 0.453379411178308,
+    "bytes_per_span": 4.731408254137038
+   },
+   "chunked": {
+    "spans": 40968,
+    "oov_share": 0.26384007029876977,
+    "bytes_per_span": 3.499389767623511
+   }
+  },
+  "lit_Latn": {
+   "alone": {
+    "spans": 24831,
+    "oov_share": 0.44645805646168096,
+    "bytes_per_span": 5.603358704844751
+   },
+   "chunked": {
+    "spans": 38048,
+    "oov_share": 0.22673990748528175,
+    "bytes_per_span": 3.682558873002523
+   }
+  },
+  "lld_Latn": {
+   "alone": {
+    "spans": 30384,
+    "oov_share": 0.39655739863085837,
+    "bytes_per_span": 4.781727224855187
+   },
+   "chunked": {
+    "spans": 36441,
+    "oov_share": 0.2954639005515765,
+    "bytes_per_span": 4.01369336736094
+   }
+  },
+  "lld_Latn_gard1241": {
+   "alone": {
+    "spans": 31433,
+    "oov_share": 0.3664938122355486,
+    "bytes_per_span": 4.649094900264053
+   },
+   "chunked": {
+    "spans": 37980,
+    "oov_share": 0.26408636124275936,
+    "bytes_per_span": 3.8733543970510795
+   }
+  },
+  "lmo_Latn": {
+   "alone": {
+    "spans": 32018,
+    "oov_share": 0.38731338622025113,
+    "bytes_per_span": 4.783028296583172
+   },
+   "chunked": {
+    "spans": 38339,
+    "oov_share": 0.29007016354104176,
+    "bytes_per_span": 4.019823156576854
+   }
+  },
+  "lmo_Latn_east2276": {
+   "alone": {
+    "spans": 34947,
+    "oov_share": 0.4142844879388789,
+    "bytes_per_span": 4.6605717228946695
+   },
+   "chunked": {
+    "spans": 40301,
+    "oov_share": 0.34371355549490085,
+    "bytes_per_span": 4.065507059378179
+   }
+  },
+  "ltg_Latn": {
+   "alone": {
+    "spans": 25481,
+    "oov_share": 0.5118715905969153,
+    "bytes_per_span": 5.411404575958557
+   },
+   "chunked": {
+    "spans": 36937,
+    "oov_share": 0.32365920350867694,
+    "bytes_per_span": 3.7595094349838916
+   }
+  },
+  "ltz_Latn": {
+   "alone": {
+    "spans": 27369,
+    "oov_share": 0.49095692206511016,
+    "bytes_per_span": 5.549124922357412
+   },
+   "chunked": {
+    "spans": 35548,
+    "oov_share": 0.3570383706537639,
+    "bytes_per_span": 4.299735568808372
+   }
+  },
+  "lua_Latn": {
+   "alone": {
+    "spans": 29247,
+    "oov_share": 0.46507334085547236,
+    "bytes_per_span": 4.895989332239204
+   },
+   "chunked": {
+    "spans": 42015,
+    "oov_share": 0.2535047007021302,
+    "bytes_per_span": 3.4313697488992028
+   }
+  },
+  "lug_Latn": {
+   "alone": {
+    "spans": 24417,
+    "oov_share": 0.5244706556907073,
+    "bytes_per_span": 5.601015685792685
+   },
+   "chunked": {
+    "spans": 38376,
+    "oov_share": 0.29276110068792993,
+    "bytes_per_span": 3.5891442568271836
+   }
+  },
+  "luo_Latn": {
+   "alone": {
+    "spans": 29998,
+    "oov_share": 0.4493632908860591,
+    "bytes_per_span": 4.597006467097806
+   },
+   "chunked": {
+    "spans": 38960,
+    "oov_share": 0.2760010266940452,
+    "bytes_per_span": 3.564630390143737
+   }
+  },
+  "lus_Latn": {
+   "alone": {
+    "spans": 32898,
+    "oov_share": 0.3891725940786674,
+    "bytes_per_span": 4.455255638640647
+   },
+   "chunked": {
+    "spans": 40848,
+    "oov_share": 0.2662309048178613,
+    "bytes_per_span": 3.612025068546808
+   }
+  },
+  "lvs_Latn": {
+   "alone": {
+    "spans": 28009,
+    "oov_share": 0.4024063693812703,
+    "bytes_per_span": 5.236102681281017
+   },
+   "chunked": {
+    "spans": 39711,
+    "oov_share": 0.22472362821384503,
+    "bytes_per_span": 3.717685276119967
+   }
+  },
+  "mag_Deva": {
+   "alone": {
+    "spans": 33307,
+    "oov_share": 0.4308403638874711,
+    "bytes_per_span": 9.808808959077671
+   },
+   "chunked": {
+    "spans": 39624,
+    "oov_share": 0.32757924490207957,
+    "bytes_per_span": 8.26847365233192
+   }
+  },
+  "mai_Deva": {
+   "alone": {
+    "spans": 33130,
+    "oov_share": 0.3367944461213402,
+    "bytes_per_span": 10.122517355870812
+   },
+   "chunked": {
+    "spans": 39461,
+    "oov_share": 0.2521983730772155,
+    "bytes_per_span": 8.521933047819365
+   }
+  },
+  "mal_Mlym": {
+   "alone": {
+    "spans": 31731,
+    "oov_share": 0.4419967854779238,
+    "bytes_per_span": 12.976363808263212
+   },
+   "chunked": {
+    "spans": 38309,
+    "oov_share": 0.3669111696990263,
+    "bytes_per_span": 10.771829074107911
+   }
+  },
+  "mar_Deva": {
+   "alone": {
+    "spans": 34490,
+    "oov_share": 0.36291678747463035,
+    "bytes_per_span": 10.30765439257756
+   },
+   "chunked": {
+    "spans": 42200,
+    "oov_share": 0.2572748815165877,
+    "bytes_per_span": 8.446232227488151
+   }
+  },
+  "mfe_Latn": {
+   "alone": {
+    "spans": 27328,
+    "oov_share": 0.3306132903981265,
+    "bytes_per_span": 4.5614388173302105
+   },
+   "chunked": {
+    "spans": 36204,
+    "oov_share": 0.18528339410009945,
+    "bytes_per_span": 3.470196663352116
+   }
+  },
+  "mhr_Cyrl": {
+   "alone": {
+    "spans": 32489,
+    "oov_share": 0.5731786143002247,
+    "bytes_per_span": 7.594231893871772
+   },
+   "chunked": {
+    "spans": 40252,
+    "oov_share": 0.45011428003577464,
+    "bytes_per_span": 6.153184934910066
+   }
+  },
+  "min_Arab": {
+   "alone": {
+    "spans": 35549,
+    "oov_share": 0.5355706208332162,
+    "bytes_per_span": 6.512250696222116
+   },
+   "chunked": {
+    "spans": 45675,
+    "oov_share": 0.40199233716475097,
+    "bytes_per_span": 5.089370552818829
+   }
+  },
+  "min_Latn": {
+   "alone": {
+    "spans": 26077,
+    "oov_share": 0.3527629712006749,
+    "bytes_per_span": 5.419833569812479
+   },
+   "chunked": {
+    "spans": 36926,
+    "oov_share": 0.19333261116828251,
+    "bytes_per_span": 3.8538969831555003
+   }
+  },
+  "mkd_Cyrl": {
+   "alone": {
+    "spans": 32204,
+    "oov_share": 0.2922618308284685,
+    "bytes_per_span": 7.800117997764253
+   },
+   "chunked": {
+    "spans": 34893,
+    "oov_share": 0.2601094775456395,
+    "bytes_per_span": 7.226177170206059
+   }
+  },
+  "mlt_Latn": {
+   "alone": {
+    "spans": 24785,
+    "oov_share": 0.440548718983256,
+    "bytes_per_span": 6.2052451079281825
+   },
+   "chunked": {
+    "spans": 40400,
+    "oov_share": 0.22173267326732674,
+    "bytes_per_span": 3.830940594059406
+   }
+  },
+  "mni_Beng": {
+   "alone": {
+    "spans": 36659,
+    "oov_share": 0.6243487274611964,
+    "bytes_per_span": 10.036553097465834
+   },
+   "chunked": {
+    "spans": 41240,
+    "oov_share": 0.5842628516003879,
+    "bytes_per_span": 8.943913676042676
+   }
+  },
+  "mni_Mtei": {
+   "alone": {
+    "spans": 45056,
+    "oov_share": 0.8900257457386364,
+    "bytes_per_span": 7.868275035511363
+   },
+   "chunked": {
+    "spans": 58660,
+    "oov_share": 0.8379986362086601,
+    "bytes_per_span": 6.059205591544494
+   }
+  },
+  "mos_Latn": {
+   "alone": {
+    "spans": 29901,
+    "oov_share": 0.4684793150730745,
+    "bytes_per_span": 4.510350824387144
+   },
+   "chunked": {
+    "spans": 36942,
+    "oov_share": 0.37039142439499756,
+    "bytes_per_span": 3.677169617237832
+   }
+  },
+  "mri_Latn": {
+   "alone": {
+    "spans": 36874,
+    "oov_share": 0.3942615392959809,
+    "bytes_per_span": 4.170987687801703
+   },
+   "chunked": {
+    "spans": 46715,
+    "oov_share": 0.2830354275928503,
+    "bytes_per_span": 3.313154233115702
+   }
+  },
+  "mya_Mymr": {
+   "alone": {
+    "spans": 28773,
+    "oov_share": 0.5698397803496333,
+    "bytes_per_span": 16.17933479303514
+   },
+   "chunked": {
+    "spans": 36622,
+    "oov_share": 0.48896837966249795,
+    "bytes_per_span": 12.736032985637049
+   }
+  },
+  "myv_Cyrl": {
+   "alone": {
+    "spans": 27689,
+    "oov_share": 0.6299974719202571,
+    "bytes_per_span": 9.21051681173029
+   },
+   "chunked": {
+    "spans": 33685,
+    "oov_share": 0.534332789075256,
+    "bytes_per_span": 7.59913908267775
+   }
+  },
+  "nld_Latn": {
+   "alone": {
+    "spans": 28866,
+    "oov_share": 0.25559481743227325,
+    "bytes_per_span": 5.11782027298552
+   },
+   "chunked": {
+    "spans": 38713,
+    "oov_share": 0.15286854544984887,
+    "bytes_per_span": 3.8412161289489317
+   }
+  },
+  "nno_Latn": {
+   "alone": {
+    "spans": 27400,
+    "oov_share": 0.32857664233576644,
+    "bytes_per_span": 4.979598540145985
+   },
+   "chunked": {
+    "spans": 38481,
+    "oov_share": 0.17800992697694967,
+    "bytes_per_span": 3.571061043112185
+   }
+  },
+  "nob_Latn": {
+   "alone": {
+    "spans": 26553,
+    "oov_share": 0.2683689225322939,
+    "bytes_per_span": 5.004820547584077
+   },
+   "chunked": {
+    "spans": 36991,
+    "oov_share": 0.14995539455543241,
+    "bytes_per_span": 3.6190154361871807
+   }
+  },
+  "nob_Latn_radical": {
+   "alone": {
+    "spans": 26556,
+    "oov_share": 0.2759075161921976,
+    "bytes_per_span": 4.998305467690917
+   },
+   "chunked": {
+    "spans": 36910,
+    "oov_share": 0.15610945543213223,
+    "bytes_per_span": 3.622676781360065
+   }
+  },
+  "npi_Deva": {
+   "alone": {
+    "spans": 31280,
+    "oov_share": 0.41093350383631716,
+    "bytes_per_span": 10.852685421994885
+   },
+   "chunked": {
+    "spans": 38057,
+    "oov_share": 0.3012586383582521,
+    "bytes_per_span": 8.944399190687653
+   }
+  },
+  "nqo_Nkoo": {
+   "alone": {
+    "spans": 37483,
+    "oov_share": 0.9525918416348744,
+    "bytes_per_span": 8.146919937038124
+   },
+   "chunked": {
+    "spans": 41560,
+    "oov_share": 0.9497834456207892,
+    "bytes_per_span": 7.370163618864293
+   }
+  },
+  "nso_Latn": {
+   "alone": {
+    "spans": 33777,
+    "oov_share": 0.3905024128845072,
+    "bytes_per_span": 4.59241495692335
+   },
+   "chunked": {
+    "spans": 41150,
+    "oov_share": 0.3075334143377886,
+    "bytes_per_span": 3.7932199270959903
+   }
+  },
+  "nus_Latn": {
+   "alone": {
+    "spans": 33239,
+    "oov_share": 0.6892806642799122,
+    "bytes_per_span": 5.258190679623334
+   },
+   "chunked": {
+    "spans": 51166,
+    "oov_share": 0.4831919634132041,
+    "bytes_per_span": 3.4348004534261034
+   }
+  },
+  "nya_Latn": {
+   "alone": {
+    "spans": 26210,
+    "oov_share": 0.5212132773750477,
+    "bytes_per_span": 5.628462418924075
+   },
+   "chunked": {
+    "spans": 40074,
+    "oov_share": 0.298747317462694,
+    "bytes_per_span": 3.705569696062285
+   }
+  },
+  "nya_Latn_MZ": {
+   "alone": {
+    "spans": 27450,
+    "oov_share": 0.5039708561020037,
+    "bytes_per_span": 5.3649908925318766
+   },
+   "chunked": {
+    "spans": 41408,
+    "oov_share": 0.2904994204018547,
+    "bytes_per_span": 3.58008114374034
+   }
+  },
+  "oci_Latn": {
+   "alone": {
+    "spans": 30812,
+    "oov_share": 0.37216019732571726,
+    "bytes_per_span": 5.042515902894976
+   },
+   "chunked": {
+    "spans": 38095,
+    "oov_share": 0.25885286783042394,
+    "bytes_per_span": 4.104029400183751
+   }
+  },
+  "oci_Latn_aran1260": {
+   "alone": {
+    "spans": 30730,
+    "oov_share": 0.42538236251220307,
+    "bytes_per_span": 5.077058249267816
+   },
+   "chunked": {
+    "spans": 37425,
+    "oov_share": 0.30615898463593855,
+    "bytes_per_span": 4.194789579158317
+   }
+  },
+  "ory_Orya": {
+   "alone": {
+    "spans": 28601,
+    "oov_share": 0.43946015873570854,
+    "bytes_per_span": 12.637984685850146
+   },
+   "chunked": {
+    "spans": 34141,
+    "oov_share": 0.3756187575056384,
+    "bytes_per_span": 10.614129638850649
+   }
+  },
+  "pag_Latn": {
+   "alone": {
+    "spans": 26525,
+    "oov_share": 0.36082940622054666,
+    "bytes_per_span": 4.898887841658812
+   },
+   "chunked": {
+    "spans": 32954,
+    "oov_share": 0.242428840201493,
+    "bytes_per_span": 3.9728712751107604
+   }
+  },
+  "pan_Guru": {
+   "alone": {
+    "spans": 32072,
+    "oov_share": 0.36087553005737094,
+    "bytes_per_span": 10.731229733100523
+   },
+   "chunked": {
+    "spans": 40146,
+    "oov_share": 0.28473571464155834,
+    "bytes_per_span": 8.59599960145469
+   }
+  },
+  "pap_Latn": {
+   "alone": {
+    "spans": 30805,
+    "oov_share": 0.3156305794513878,
+    "bytes_per_span": 4.634669696477845
+   },
+   "chunked": {
+    "spans": 39840,
+    "oov_share": 0.203539156626506,
+    "bytes_per_span": 3.6081074297188755
+   }
+  },
+  "pbt_Arab": {
+   "alone": {
+    "spans": 34419,
+    "oov_share": 0.5262790900374793,
+    "bytes_per_span": 6.242337081263256
+   },
+   "chunked": {
+    "spans": 41325,
+    "oov_share": 0.4090502117362371,
+    "bytes_per_span": 5.222310949788263
+   }
+  },
+  "pes_Arab": {
+   "alone": {
+    "spans": 35224,
+    "oov_share": 0.27705541676129913,
+    "bytes_per_span": 6.345133999545764
+   },
+   "chunked": {
+    "spans": 43138,
+    "oov_share": 0.17740739023598684,
+    "bytes_per_span": 5.20320830822013
+   }
+  },
+  "plt_Latn": {
+   "alone": {
+    "spans": 28662,
+    "oov_share": 0.33165864210452867,
+    "bytes_per_span": 5.781278347637987
+   },
+   "chunked": {
+    "spans": 41612,
+    "oov_share": 0.17826588484091127,
+    "bytes_per_span": 4.005407094107469
+   }
+  },
+  "pol_Latn": {
+   "alone": {
+    "spans": 27531,
+    "oov_share": 0.40525226108750134,
+    "bytes_per_span": 5.384875231557154
+   },
+   "chunked": {
+    "spans": 37661,
+    "oov_share": 0.2664825681739731,
+    "bytes_per_span": 3.9623217652213163
+   }
+  },
+  "por_Latn": {
+   "alone": {
+    "spans": 28981,
+    "oov_share": 0.25834167213001624,
+    "bytes_per_span": 5.087747144680998
+   },
+   "chunked": {
+    "spans": 35867,
+    "oov_share": 0.16722892909917195,
+    "bytes_per_span": 4.1381492737056345
+   }
+  },
+  "prs_Arab": {
+   "alone": {
+    "spans": 34953,
+    "oov_share": 0.2620375933396275,
+    "bytes_per_span": 6.151603581952908
+   },
+   "chunked": {
+    "spans": 42811,
+    "oov_share": 0.15834715376889116,
+    "bytes_per_span": 5.044824928172666
+   }
+  },
+  "quy_Latn": {
+   "alone": {
+    "spans": 22864,
+    "oov_share": 0.49413925822253324,
+    "bytes_per_span": 6.217897130860742
+   },
+   "chunked": {
+    "spans": 34308,
+    "oov_share": 0.28008044770898916,
+    "bytes_per_span": 4.1722630290311296
+   }
+  },
+  "ron_Latn": {
+   "alone": {
+    "spans": 29395,
+    "oov_share": 0.34482054771219595,
+    "bytes_per_span": 5.338492940976357
+   },
+   "chunked": {
+    "spans": 39177,
+    "oov_share": 0.22423871148888377,
+    "bytes_per_span": 4.030349439722286
+   }
+  },
+  "run_Latn": {
+   "alone": {
+    "spans": 27404,
+    "oov_share": 0.5524740913735221,
+    "bytes_per_span": 5.40519632170486
+   },
+   "chunked": {
+    "spans": 42212,
+    "oov_share": 0.3074954989102625,
+    "bytes_per_span": 3.5321235667582678
+   }
+  },
+  "rus_Cyrl": {
+   "alone": {
+    "spans": 33424,
+    "oov_share": 0.3292843465773097,
+    "bytes_per_span": 7.789073719483007
+   },
+   "chunked": {
+    "spans": 38291,
+    "oov_share": 0.2754433156616437,
+    "bytes_per_span": 6.82374448303779
+   }
+  },
+  "sag_Latn": {
+   "alone": {
+    "spans": 36230,
+    "oov_share": 0.3152911951421474,
+    "bytes_per_span": 4.067982335081425
+   },
+   "chunked": {
+    "spans": 43972,
+    "oov_share": 0.20904211771127082,
+    "bytes_per_span": 3.373919767124534
+   }
+  },
+  "san_Deva": {
+   "alone": {
+    "spans": 32500,
+    "oov_share": 0.5602769230769231,
+    "bytes_per_span": 10.671138461538462
+   },
+   "chunked": {
+    "spans": 38740,
+    "oov_share": 0.4475993804852865,
+    "bytes_per_span": 8.976097057305111
+   }
+  },
+  "sat_Olck": {
+   "alone": {
+    "spans": 26828,
+    "oov_share": 0.9493066944982854,
+    "bytes_per_span": 13.766028030415983
+   },
+   "chunked": {
+    "spans": 30037,
+    "oov_share": 0.9324499783600226,
+    "bytes_per_span": 12.325864766787628
+   }
+  },
+  "scn_Latn": {
+   "alone": {
+    "spans": 28276,
+    "oov_share": 0.36288725420851603,
+    "bytes_per_span": 5.164167491865894
+   },
+   "chunked": {
+    "spans": 37972,
+    "oov_share": 0.23754345307068367,
+    "bytes_per_span": 3.8711945644158856
+   }
+  },
+  "seh_Latn_MZ": {
+   "alone": {
+    "spans": 28827,
+    "oov_share": 0.4908592638845527,
+    "bytes_per_span": 5.182294376799528
+   },
+   "chunked": {
+    "spans": 42157,
+    "oov_share": 0.2862869748796167,
+    "bytes_per_span": 3.5667623407737743
+   }
+  },
+  "shn_Mymr": {
+   "alone": {
+    "spans": 45882,
+    "oov_share": 0.8774682882176017,
+    "bytes_per_span": 11.387428621245805
+   },
+   "chunked": {
+    "spans": 53459,
+    "oov_share": 0.8353878673375859,
+    "bytes_per_span": 9.789782824220431
+   }
+  },
+  "sin_Sinh": {
+   "alone": {
+    "spans": 30881,
+    "oov_share": 0.41394384896862146,
+    "bytes_per_span": 11.206113791651825
+   },
+   "chunked": {
+    "spans": 33361,
+    "oov_share": 0.38041425616738106,
+    "bytes_per_span": 10.400737387967986
+   }
+  },
+  "slk_Latn": {
+   "alone": {
+    "spans": 25318,
+    "oov_share": 0.4296152934670985,
+    "bytes_per_span": 5.677304684414251
+   },
+   "chunked": {
+    "spans": 37040,
+    "oov_share": 0.23242440604751619,
+    "bytes_per_span": 3.906938444924406
+   }
+  },
+  "slv_Latn": {
+   "alone": {
+    "spans": 26177,
+    "oov_share": 0.3710127210910341,
+    "bytes_per_span": 5.119341406578294
+   },
+   "chunked": {
+    "spans": 37874,
+    "oov_share": 0.1861963352167714,
+    "bytes_per_span": 3.56410730316312
+   }
+  },
+  "smo_Latn": {
+   "alone": {
+    "spans": 37181,
+    "oov_share": 0.32414405206960545,
+    "bytes_per_span": 4.305639977407816
+   },
+   "chunked": {
+    "spans": 45370,
+    "oov_share": 0.24513996032620675,
+    "bytes_per_span": 3.549900815516861
+   }
+  },
+  "sna_Latn": {
+   "alone": {
+    "spans": 24202,
+    "oov_share": 0.6109825634245104,
+    "bytes_per_span": 6.099578547227502
+   },
+   "chunked": {
+    "spans": 42350,
+    "oov_share": 0.28968122786304606,
+    "bytes_per_span": 3.508760330578512
+   }
+  },
+  "snd_Arab": {
+   "alone": {
+    "spans": 35174,
+    "oov_share": 0.2955876499687269,
+    "bytes_per_span": 6.023795985671234
+   },
+   "chunked": {
+    "spans": 44830,
+    "oov_share": 0.1751951817979032,
+    "bytes_per_span": 4.747691278161945
+   }
+  },
+  "som_Latn": {
+   "alone": {
+    "spans": 29453,
+    "oov_share": 0.34587308593352123,
+    "bytes_per_span": 5.158795368892812
+   },
+   "chunked": {
+    "spans": 40749,
+    "oov_share": 0.20596824461949986,
+    "bytes_per_span": 3.752607425949103
+   }
+  },
+  "sot_Latn": {
+   "alone": {
+    "spans": 33926,
+    "oov_share": 0.37375464245711254,
+    "bytes_per_span": 4.687466839592053
+   },
+   "chunked": {
+    "spans": 41854,
+    "oov_share": 0.2816218282601424,
+    "bytes_per_span": 3.8227887418167916
+   }
+  },
+  "spa_Latn": {
+   "alone": {
+    "spans": 32257,
+    "oov_share": 0.23904888861332424,
+    "bytes_per_span": 4.956598567752736
+   },
+   "chunked": {
+    "spans": 39183,
+    "oov_share": 0.16098818365107317,
+    "bytes_per_span": 4.105249725646326
+   }
+  },
+  "srd_Latn": {
+   "alone": {
+    "spans": 31087,
+    "oov_share": 0.38980924502203496,
+    "bytes_per_span": 5.0715733264708724
+   },
+   "chunked": {
+    "spans": 38019,
+    "oov_share": 0.28383176832636314,
+    "bytes_per_span": 4.172440095741603
+   }
+  },
+  "srp_Cyrl": {
+   "alone": {
+    "spans": 30990,
+    "oov_share": 0.3329783801226202,
+    "bytes_per_span": 7.6796385930945466
+   },
+   "chunked": {
+    "spans": 33399,
+    "oov_share": 0.303542022216234,
+    "bytes_per_span": 7.154196233420162
+   }
+  },
+  "ssw_Latn": {
+   "alone": {
+    "spans": 22881,
+    "oov_share": 0.6414055329749574,
+    "bytes_per_span": 6.501289279314715
+   },
+   "chunked": {
+    "spans": 38723,
+    "oov_share": 0.3421480773700385,
+    "bytes_per_span": 3.8666942127417814
+   }
+  },
+  "sun_Latn": {
+   "alone": {
+    "spans": 24899,
+    "oov_share": 0.3220611269528897,
+    "bytes_per_span": 5.551949877505121
+   },
+   "chunked": {
+    "spans": 34269,
+    "oov_share": 0.18579474160319823,
+    "bytes_per_span": 4.062417928740261
+   }
+  },
+  "swe_Latn": {
+   "alone": {
+    "spans": 25285,
+    "oov_share": 0.31231955704963416,
+    "bytes_per_span": 5.433656317975084
+   },
+   "chunked": {
+    "spans": 35505,
+    "oov_share": 0.18042529221236445,
+    "bytes_per_span": 3.8971130826644136
+   }
+  },
+  "swh_Latn": {
+   "alone": {
+    "spans": 27756,
+    "oov_share": 0.3050511601095259,
+    "bytes_per_span": 4.982994667819571
+   },
+   "chunked": {
+    "spans": 41406,
+    "oov_share": 0.1525382794764044,
+    "bytes_per_span": 3.3638844611892
+   }
+  },
+  "szl_Latn": {
+   "alone": {
+    "spans": 26406,
+    "oov_share": 0.4879951526168295,
+    "bytes_per_span": 5.50924032416875
+   },
+   "chunked": {
+    "spans": 36418,
+    "oov_share": 0.3482343895875666,
+    "bytes_per_span": 4.021417980119721
+   }
+  },
+  "tam_Taml": {
+   "alone": {
+    "spans": 28583,
+    "oov_share": 0.45226183395724734,
+    "bytes_per_span": 14.751460658433334
+   },
+   "chunked": {
+    "spans": 34403,
+    "oov_share": 0.35738162369560794,
+    "bytes_per_span": 12.282155625962853
+   }
+  },
+  "taq_Latn": {
+   "alone": {
+    "spans": 28025,
+    "oov_share": 0.5464406779661017,
+    "bytes_per_span": 4.747582515611062
+   },
+   "chunked": {
+    "spans": 34831,
+    "oov_share": 0.4064769888892079,
+    "bytes_per_span": 3.8479802474806926
+   }
+  },
+  "taq_Tfng": {
+   "alone": {
+    "spans": 32133,
+    "oov_share": 0.9012852830423552,
+    "bytes_per_span": 9.428998226122678
+   },
+   "chunked": {
+    "spans": 42127,
+    "oov_share": 0.8284235763287203,
+    "bytes_per_span": 7.214280627625988
+   }
+  },
+  "tat_Cyrl": {
+   "alone": {
+    "spans": 31655,
+    "oov_share": 0.32459327120518083,
+    "bytes_per_span": 7.732111830674459
+   },
+   "chunked": {
+    "spans": 37463,
+    "oov_share": 0.24949950617943037,
+    "bytes_per_span": 6.5587379547820515
+   }
+  },
+  "tel_Telu": {
+   "alone": {
+    "spans": 25926,
+    "oov_share": 0.4939443030162771,
+    "bytes_per_span": 13.641749595001157
+   },
+   "chunked": {
+    "spans": 33368,
+    "oov_share": 0.393760489091345,
+    "bytes_per_span": 10.626858067609685
+   }
+  },
+  "tgk_Cyrl": {
+   "alone": {
+    "spans": 31222,
+    "oov_share": 0.3762090833386714,
+    "bytes_per_span": 8.506790083915188
+   },
+   "chunked": {
+    "spans": 34895,
+    "oov_share": 0.34497779051440036,
+    "bytes_per_span": 7.638429574437598
+   }
+  },
+  "tha_Thai": {
+   "alone": {
+    "spans": 37308,
+    "oov_share": 0.3886297844966227,
+    "bytes_per_span": 9.779591508523641
+   },
+   "chunked": {
+    "spans": 41342,
+    "oov_share": 0.35486914034154127,
+    "bytes_per_span": 8.847515843452179
+   }
+  },
+  "tir_Ethi": {
+   "alone": {
+    "spans": 31861,
+    "oov_share": 0.6316499795988827,
+    "bytes_per_span": 7.2753209252691375
+   },
+   "chunked": {
+    "spans": 35208,
+    "oov_share": 0.5834185412406271,
+    "bytes_per_span": 6.610770279481936
+   }
+  },
+  "tpi_Latn": {
+   "alone": {
+    "spans": 36868,
+    "oov_share": 0.37493219051752197,
+    "bytes_per_span": 4.587908213084518
+   },
+   "chunked": {
+    "spans": 48751,
+    "oov_share": 0.21720580090664807,
+    "bytes_per_span": 3.4894873951303564
+   }
+  },
+  "tsn_Latn": {
+   "alone": {
+    "spans": 36419,
+    "oov_share": 0.3375710480792993,
+    "bytes_per_span": 4.482467942557456
+   },
+   "chunked": {
+    "spans": 44273,
+    "oov_share": 0.2626205588055926,
+    "bytes_per_span": 3.709213290267206
+   }
+  },
+  "tso_Latn": {
+   "alone": {
+    "spans": 32657,
+    "oov_share": 0.4453256575925529,
+    "bytes_per_span": 4.885568178338488
+   },
+   "chunked": {
+    "spans": 47958,
+    "oov_share": 0.24242045122815797,
+    "bytes_per_span": 3.3470953751198964
+   }
+  },
+  "tso_Latn_MZ": {
+   "alone": {
+    "spans": 28427,
+    "oov_share": 0.5268230907236079,
+    "bytes_per_span": 5.3962078305836005
+   },
+   "chunked": {
+    "spans": 45794,
+    "oov_share": 0.26322225619076733,
+    "bytes_per_span": 3.370987465606848
+   }
+  },
+  "tuk_Latn": {
+   "alone": {
+    "spans": 24211,
+    "oov_share": 0.6247573417041841,
+    "bytes_per_span": 6.385692453843294
+   },
+   "chunked": {
+    "spans": 39352,
+    "oov_share": 0.3810225655621061,
+    "bytes_per_span": 3.9534712339906486
+   }
+  },
+  "tum_Latn": {
+   "alone": {
+    "spans": 31032,
+    "oov_share": 0.5052848672338232,
+    "bytes_per_span": 5.634441866460428
+   },
+   "chunked": {
+    "spans": 49917,
+    "oov_share": 0.27213173868621915,
+    "bytes_per_span": 3.522146763627622
+   }
+  },
+  "tur_Latn": {
+   "alone": {
+    "spans": 23997,
+    "oov_share": 0.4493478351460599,
+    "bytes_per_span": 6.1630620494228445
+   },
+   "chunked": {
+    "spans": 40587,
+    "oov_share": 0.21122526917485895,
+    "bytes_per_span": 3.667923226648927
+   }
+  },
+  "twi_Latn_akua1239": {
+   "alone": {
+    "spans": 31348,
+    "oov_share": 0.47368253158096213,
+    "bytes_per_span": 4.426566288120454
+   },
+   "chunked": {
+    "spans": 40277,
+    "oov_share": 0.3661891402040867,
+    "bytes_per_span": 3.4694987213546193
+   }
+  },
+  "twi_Latn_asan1239": {
+   "alone": {
+    "spans": 31967,
+    "oov_share": 0.4937591891638252,
+    "bytes_per_span": 4.564081709262677
+   },
+   "chunked": {
+    "spans": 40863,
+    "oov_share": 0.3940973496806402,
+    "bytes_per_span": 3.5943273866333847
+   }
+  },
+  "tyv_Cyrl": {
+   "alone": {
+    "spans": 32355,
+    "oov_share": 0.5318497913769124,
+    "bytes_per_span": 8.379786740843764
+   },
+   "chunked": {
+    "spans": 39877,
+    "oov_share": 0.41888808084860946,
+    "bytes_per_span": 6.822754971537478
+   }
+  },
+  "uig_Arab": {
+   "alone": {
+    "spans": 31979,
+    "oov_share": 0.43978861127615,
+    "bytes_per_span": 8.17386409831452
+   },
+   "chunked": {
+    "spans": 46001,
+    "oov_share": 0.2878198300036956,
+    "bytes_per_span": 5.702854285776396
+   }
+  },
+  "ukr_Cyrl": {
+   "alone": {
+    "spans": 31433,
+    "oov_share": 0.3646168039958006,
+    "bytes_per_span": 7.822543187096364
+   },
+   "chunked": {
+    "spans": 35329,
+    "oov_share": 0.31540660647060487,
+    "bytes_per_span": 6.9867530923603836
+   }
+  },
+  "umb_Latn": {
+   "alone": {
+    "spans": 24447,
+    "oov_share": 0.5909518550333375,
+    "bytes_per_span": 5.695790894588293
+   },
+   "chunked": {
+    "spans": 39471,
+    "oov_share": 0.3015125028501938,
+    "bytes_per_span": 3.552532238858909
+   }
+  },
+  "urd_Arab": {
+   "alone": {
+    "spans": 33836,
+    "oov_share": 0.279761201087599,
+    "bytes_per_span": 6.847736139023525
+   },
+   "chunked": {
+    "spans": 41095,
+    "oov_share": 0.18466966784280325,
+    "bytes_per_span": 5.661345662489354
+   }
+  },
+  "uzn_Latn": {
+   "alone": {
+    "spans": 24777,
+    "oov_share": 0.45300076684021473,
+    "bytes_per_span": 6.032772329176252
+   },
+   "chunked": {
+    "spans": 41453,
+    "oov_share": 0.21216799749113455,
+    "bytes_per_span": 3.6293633753889947
+   }
+  },
+  "vec_Latn": {
+   "alone": {
+    "spans": 28767,
+    "oov_share": 0.35220912851531266,
+    "bytes_per_span": 4.852156985434699
+   },
+   "chunked": {
+    "spans": 35689,
+    "oov_share": 0.2482277452436325,
+    "bytes_per_span": 3.9384404158143966
+   }
+  },
+  "vie_Latn": {
+   "alone": {
+    "spans": 34881,
+    "oov_share": 0.11688311688311688,
+    "bytes_per_span": 5.263782575040853
+   },
+   "chunked": {
+    "spans": 41664,
+    "oov_share": 0.0769489247311828,
+    "bytes_per_span": 4.429987519201229
+   }
+  },
+  "vmw_Latn": {
+   "alone": {
+    "spans": 28429,
+    "oov_share": 0.557986563016638,
+    "bytes_per_span": 5.843962151324352
+   },
+   "chunked": {
+    "spans": 42457,
+    "oov_share": 0.34375956850460465,
+    "bytes_per_span": 3.9359351814777304
+   }
+  },
+  "war_Latn": {
+   "alone": {
+    "spans": 32842,
+    "oov_share": 0.24614822483405396,
+    "bytes_per_span": 5.018908714451008
+   },
+   "chunked": {
+    "spans": 42166,
+    "oov_share": 0.15510126642318456,
+    "bytes_per_span": 3.9321016933074042
+   }
+  },
+  "wol_Latn": {
+   "alone": {
+    "spans": 29949,
+    "oov_share": 0.4443220140906207,
+    "bytes_per_span": 4.414304317339477
+   },
+   "chunked": {
+    "spans": 36663,
+    "oov_share": 0.3230504868668685,
+    "bytes_per_span": 3.6325996235987237
+   }
+  },
+  "xho_Latn": {
+   "alone": {
+    "spans": 22632,
+    "oov_share": 0.6242488511841641,
+    "bytes_per_span": 6.152527394839166
+   },
+   "chunked": {
+    "spans": 37223,
+    "oov_share": 0.34322864895360394,
+    "bytes_per_span": 3.767052628751041
+   }
+  },
+  "ydd_Hebr": {
+   "alone": {
+    "spans": 36523,
+    "oov_share": 0.3086274402431345,
+    "bytes_per_span": 7.026996687019139
+   },
+   "chunked": {
+    "spans": 42096,
+    "oov_share": 0.27591695172938047,
+    "bytes_per_span": 6.1191799695933105
+   }
+  },
+  "yor_Latn": {
+   "alone": {
+    "spans": 32081,
+    "oov_share": 0.37888469810791436,
+    "bytes_per_span": 5.2633334372369935
+   },
+   "chunked": {
+    "spans": 39279,
+    "oov_share": 0.2800733216222409,
+    "bytes_per_span": 4.3234807403447135
+   }
+  },
+  "yue_Hant": {
+   "alone": {
+    "spans": 31639,
+    "oov_share": 0.43907835266601347,
+    "bytes_per_span": 3.6553620531622366
+   },
+   "chunked": {
+    "spans": 44653,
+    "oov_share": 0.2707320896692271,
+    "bytes_per_span": 2.612030546659799
+   }
+  },
+  "zgh_Tfng": {
+   "alone": {
+    "spans": 34913,
+    "oov_share": 0.9041044882994873,
+    "bytes_per_span": 8.69578666972188
+   },
+   "chunked": {
+    "spans": 43226,
+    "oov_share": 0.8302873270716699,
+    "bytes_per_span": 7.045065469856105
+   }
+  },
+  "zsm_Latn": {
+   "alone": {
+    "spans": 25812,
+    "oov_share": 0.25887184255385093,
+    "bytes_per_span": 5.678637842863784
+   },
+   "chunked": {
+    "spans": 37273,
+    "oov_share": 0.1259088348134038,
+    "bytes_per_span": 3.9586832291471037
+   }
+  },
+  "zul_Latn": {
+   "alone": {
+    "spans": 23242,
+    "oov_share": 0.6386713707942517,
+    "bytes_per_span": 6.375397986403924
+   },
+   "chunked": {
+    "spans": 39310,
+    "oov_share": 0.34459425082676165,
+    "bytes_per_span": 3.7942253879419994
+   }
+  }
+ }
+}

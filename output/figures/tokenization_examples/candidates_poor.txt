@@ -1,0 +1,128 @@
+
+===== eng_Latn (poor), 367 sentences pass the filters
+--- id 957: BPE 14 vs FANTA 19 (0.74x), 5 cuts inside words, 1 spelled spans
+  en:    Yet, Spanish is also widely used in public transport and other facilities.
+  FANTA: *Yet* | , |  Spanish |  is |  also |  widely |  used |  in |  public |  transport |  and |  other |  fac | il | it | i | e | s | .
+--- id 890: BPE 20 vs FANTA 26 (0.77x), 6 cuts inside words, 0 spelled spans
+  en:    Most deaths happen as result of fatigue trying to swim back against the current, which may be impossible.
+  FANTA: Most |  deaths |  happen |  as |  result |  of |  fatigue |  trying |  to |  swim |  back |  against |  the |  current | , |  which |  may |  be |  im | po | s | s | i | bl | e | .
+--- id 106: BPE 14 vs FANTA 18 (0.78x), 4 cuts inside words, 1 spelled spans
+  en:    The result of plotting analysis will be posted to a public website.
+  FANTA: The |  result |  of | * plotting* |  analysis |  will |  be |  posted |  to |  a |  public |   | we | b | s | it | e | .
+--- id 126: BPE 11 vs FANTA 14 (0.79x), 3 cuts inside words, 0 spelled spans
+  en:    They all ran back from where the accident had happened.
+  FANTA: They |  all |  ran |  back |  from |  where |  the |  accident |  had |  happ | en | e | d | .
+--- id 617: BPE 15 vs FANTA 19 (0.79x), 5 cuts inside words, 2 spelled spans
+  en:    These relationships help in planning, design, and operations of roadway facilities.
+  FANTA: *These* |  relationships |  help |  in |  planning | , |  design | , |  and |  operations |  of | * roadway* |  fac | il | it | i | e | s | .
+--- id 103: BPE 12 vs FANTA 15 (0.80x), 4 cuts inside words, 2 spelled spans
+  en:    Scientists say the explosion caused by the collision was massive.
+  FANTA: Scientists |  say |  the | * explosion* |  caused |  by |  the | * collision* |  was |  ma | s | s | iv | e | .
+--- id 104: BPE 20 vs FANTA 25 (0.80x), 5 cuts inside words, 0 spelled spans
+  en:    They are still trying to determine just how large the crash was and how the Earth will be affected.
+  FANTA: They |  are |  still |  trying |  to |  determine |  just |  how |  large |  the |  crash |  was |  and |  how |  the |  Earth |  will |  be |  a | f | f | ect | e | d | .
+--- id 358: BPE 16 vs FANTA 20 (0.80x), 3 cuts inside words, 0 spelled spans
+  en:    It has brought us the train, the car, and many other transportation devices.
+  FANTA: It |  has |  brought |  us |  the |  train | , |  the |  car | , |  and |  many |  other |  transportation |   | de | v | ice | s | .
+--- id 379: BPE 20 vs FANTA 25 (0.80x), 9 cuts inside words, 3 spelled spans
+  en:    Plants make their food from the sun by photosynthesis. They also provide shade.
+  FANTA: *Plants* |  make |  their |  food |  from |  the |  sun |  by |  photos | *ynthe* | s | i | s | . |  The | y |  also | * provi* | d | e |   | sha | d | e | .
+--- id 964: BPE 16 vs FANTA 20 (0.80x), 3 cuts inside words, 0 spelled spans
+  en:    The area is also home to an extremely wide variety of animal and bird species.
+  FANTA: The |  area |  is |  also |  home |  to |  an |  extremely |  wide |  variety |  of |  animal |  and |  bird |   | spec | i | e | s | .
+
+===== vie_Latn (poor), 324 sentences pass the filters
+--- id 416: BPE 23 vs FANTA 27 (0.85x), 3 cuts inside words, 2 spelled spans
+  en:    It also had no authority to override tax laws and tariffs between states.
+  FANTA: *Nó* |  cũng |  không |  có |  thẩm |  quyề | n |  trong |  việc |  sửa |  đồ | i |  luật |  thuế |  quan |  hay |  biểu |  thuế |  giữa |  các |  tiể | *u* |   | bang | .
+--- id 358: BPE 20 vs FANTA 23 (0.87x), 2 cuts inside words, 2 spelled spans
+  en:    It has brought us the train, the car, and many other transportation devices.
+  FANTA: *Nó* |  mang |  đến |  cho |  chúng |  ta |  xe |  lửa | , |  xe |  hơi |  và |  nhiề | u |  phương |  tiện |  di |  chuyể | *n* |   | khác | .
+--- id 100: BPE 21 vs FANTA 24 (0.88x), 3 cuts inside words, 1 spelled spans
+  en:    In one year's time, an infected person may infect 10 to 15 close contacts.
+  FANTA: *Trong* |  vòng |  một |  năm |  thì |  một |  ngườ | i |  nhiễ | m |  bệnh |  có |  thể |  truyền |  cho |  10 |  đến |  15 |  ngườ | i |  tiếp |  xúc |  gần | .
+--- id 752: BPE 23 vs FANTA 26 (0.88x), 3 cuts inside words, 3 spelled spans
+  en:    Smaller tournaments and matches can also be seen here at other times of the year.
+  FANTA: *Những* |  giải |  đấu |  và |  trận |  đấu |  nhỏ |  hơn |  cũng |  có |  thể | * diễn* |  ra |  ở |  đây |  vào |  những |  thờ | i |  gian |  khác |  tron | g | * nă* | m | .
+--- id 61: BPE 25 vs FANTA 28 (0.89x), 2 cuts inside words, 0 spelled spans
+  en:    Several large television screens were installed in various places in Rome to let the people watch the ceremony.
+  FANTA: Một |  số |  màn |  hình |  truyề | n |  hình |  lớn |  được |  lắp |  đặt |  tại |  nhiều |  nơi |  ở |  Rome |  để |  mọi |  ngườ | i |  có |  thể |  xem |  buổi |  lễ | .
+--- id 913: BPE 25 vs FANTA 28 (0.89x), 2 cuts inside words, 0 spelled spans
+  en:    An increasingly more popular option for those planning a gap-year is to travel and learn.
+  FANTA: Một |  lựa |  chọn |  ngày |  càng |  phổ |  biến |  cho |  những |  ngườ | i |  có |  kế |  hoạch |  nghỉ |  phép |  một |  năm |  là |  đi |  du |  lịch |  và |  học |  hỏ | i | .
+--- id 918: BPE 18 vs FANTA 20 (0.90x), 2 cuts inside words, 1 spelled spans
+  en:    In the archipelagos and lakes you do not necessarily need a yacht.
+  FANTA: *Trong* |  quần |  đảo |  và |  hồ |  bạn |  không |  nhất |  thiết |  phải |  cần |  đến |  thuyề | n |  buồ | m | .
+--- id 994: BPE 18 vs FANTA 20 (0.90x), 2 cuts inside words, 2 spelled spans
+  en:    Inland waterways can be a good theme to base a holiday around.
+  FANTA: Du | * ngoạn* |  bằng |  đườ | ng | * thủy* |  trên |  đất |  liền |  có |  thể |  là |  một |  ý |  tưởng |   | khá |  ha | y | .
+--- id 491: BPE 19 vs FANTA 21 (0.90x), 4 cuts inside words, 2 spelled spans
+  en:    It was at this time that the transfer of the title of Fashion Capital from Constantinople to Paris was made.
+  FANTA: *Thời* |  điểm |  này | , |  danh |  hiệu |  Kinh |  đô |  thời |  trang |  được |  chuyể | n |  từ | * Constantinople* |  san | g |  Par | i | s | .
+--- id 263: BPE 20 vs FANTA 22 (0.91x), 2 cuts inside words, 1 spelled spans
+  en:    All I say to people is you treat us the way we treat you.
+  FANTA: *Tôi* |  luôn |  nói |  với |  mọi |  ngườ | i |  là |  anh |  phải |  đối |  xử |  với |  tôi |  như |  tôi |  đối |  xử |  vớ | i |  anh | .
+
+===== jpn_Jpan (poor), 997 sentences pass the filters
+--- id 220: BPE 14 vs FANTA 24 (0.58x), 17 cuts inside words, 4 spelled spans
+  en:    International sanctions have meant that new aircraft cannot be purchased.
+  FANTA: 国 | 際 | *的な* | *制裁* | に | より、 | 新 | し | い | *航空機を購* | 入 | *するこ* | と | が | で | き | ま | せ | ん | 。
+--- id 402: BPE 22 vs FANTA 36 (0.61x), 28 cuts inside words, 4 spelled spans
+  en:    However, that is not true. Although there is something written on the back of the document, it is not a treasure map.
+  FANTA: *しか* | し | 、 | そ | う | で | は | あ | りま | せ | ん | でし | た | *。裏面* | *に何か書か* | れて | い | ま | す | が | *宝* | の | 地 | 図 | で | は | あ | りま | せ | ん | でし | た | 。
+--- id 514: BPE 20 vs FANTA 31 (0.65x), 22 cuts inside words, 8 spelled spans
+  en:    We perceive the Foster Care System to be a safety zone for these children.
+  FANTA: *里親* | *制度と* | は | 、 | こ | う | *した* | *子* | *供た* | ち | の | *安全* | 地 | *帯で* | あ | ると | 私 | た | ち | は | *認識し* | て | い | ま | す | 。
+--- id 792: BPE 22 vs FANTA 34 (0.65x), 23 cuts inside words, 10 spelled spans
+  en:    Any amendments or requests though should be coursed through the travel agent first and not directly with the hotel.
+  FANTA: *しか* | し | 、 | *変更* | *願* | い | *や要* | 望 | は | 、 | ホ | *テル* | に | 直 | 接 | で | は | な | く | 、 | ま | ず | *旅* | *行* | 代 | 理 | *店に* | *連絡し* | て | *ください。*
+--- id 788: BPE 26 vs FANTA 40 (0.65x), 28 cuts inside words, 7 spelled spans
+  en:    Booking in advance gives the traveller peace of mind that they will have somewhere to sleep once they arrive at their destination.
+  FANTA: *事前に* | *予約し* | て | *おけ* | ば | 、 | 旅 | 行者 | に | と | っ | て | 目 | *的地* | に | 着 | い | た | *ら寝* | 場 | 所が | あ | *ると* | い | う | *安心感に* | つ | な | が | りま | す | 。
+--- id 927: BPE 29 vs FANTA 44 (0.66x), 29 cuts inside words, 8 spelled spans
+  en:    It is not something to be ashamed of: it is no different from the personal fears and dislikes of other things that very many people have.
+  FANTA: そ | れは | 恥 | ず | べ | き | こ | と | で | は | な | く | 、 | 非 | 常に | *多く* | の | 人が | *持* | っ | て | い | *る個* | *人的な* | 恐 | *怖心* | *や嫌* | 悪 | *感と* | *何ら変わりま* | せ | ん | 。
+--- id 334: BPE 16 vs FANTA 24 (0.67x), 17 cuts inside words, 5 spelled spans
+  en:    He is speculated to make a run for president in 2016.
+  FANTA: 201 | *6年に* | *大統領* | 選 | に | 出 | *馬す* | るの | で | は | な | い | か | と | 憶 | *測さ* | *れていま* | す | 。
+--- id 582: BPE 26 vs FANTA 38 (0.68x), 26 cuts inside words, 9 spelled spans
+  en:    The term bug is used by entomologists in a formal sense for this group of insects.
+  FANTA: 昆 | *虫* | *学者* | は | 、 | こ | の | 昆 | *虫* | *群に* | つ | い | て | 昆 | *虫* | と | い | う | 呼 | *称* | *を正* | 式 | な | *意味で* | *使用* | し | て | いま | す | 。
+--- id 483: BPE 19 vs FANTA 27 (0.70x), 18 cuts inside words, 8 spelled spans
+  en:    For example, one might say that the motor car necessarily leads to the development of roads.
+  FANTA: *例え* | ば | *、自* | *動車* | は | 必 | *然的に* | 道 | *路の* | *発達* | に | つ | な | が | *ると* | *言えるか* | もし | れま | せ | ん | 。
+--- id 869: BPE 30 vs FANTA 41 (0.73x), 31 cuts inside words, 7 spelled spans
+  en:    You may also wish to consult the advice of governments other than your own, but their advice is designed for their citizens.
+  FANTA: *自* | 国 | 以 | 外の | *政府か* | らの | *助言* | *を参考に* | し | て | もか | い | ま | い | ま | *せん* | が | 、 | そ | の | よう | な | *助言* | は | そ | の | 国 | の | 国 | 民 | 向 | け | *のもので* | す | 。
+
+===== cmn_Hans (poor), 1004 sentences pass the filters
+--- id 671: BPE 27 vs FANTA 44 (0.61x), 25 cuts inside words, 8 spelled spans
+  en:    Before an organization can be innovative, leadership must create a culture of innovation as well as shared knowledge and organizational learning.
+  FANTA: 在 | 组 | 织 | *能够* | *创* | 新 | *前* | ， | 领 | 导 | *必* | 须 | 创 | 造 | 出 | *一种创* | 新 | 文 | 化 | ， | 分 | 享 | *知* | 识 | ， | 并 | 进 | 行 | *有组* | 织 | *的学* | 习 | 。
+--- id 624: BPE 21 vs FANTA 32 (0.66x), 15 cuts inside words, 5 spelled spans
+  en:    This seems sensible, because the Earth doesn't feel as if it's moving, does it?
+  FANTA: *这* | 似 | *乎是* | 合 | 理 | 的 | *，因* | 为 | 地 | 球 | *感觉* | 不到 | 自 | *己在* | 移 | 动 | ， | 不是 | 吗 | ？
+--- id 565: BPE 35 vs FANTA 51 (0.69x), 29 cuts inside words, 14 spelled spans
+  en:    We can start living more friendly to the environment, we can join to the environmental movement, and we can even be activists in order to reduce the future suffering in some degree.
+  FANTA: *我* | 们 | *可* | 以 | 开 | *始更* | *环* | 保 | 地 | *生活* | ， | *加* | 入 | *环* | 保 | 运 | 动 | ， | *甚至* | *可* | 以 | 成 | *为环保* | *积极* | 分 | 子 | ， | 在 | *一定程* | 度 | 上减 | 少 | 将 | 来 | *的灾* | *难。*
+--- id 373: BPE 46 vs FANTA 65 (0.71x), 39 cuts inside words, 15 spelled spans
+  en:    This new environment has different resources and different competitors, so the new population will need different features or adaptations to be a strong competitor than what they had needed before.
+  FANTA: 这 | 个 | 新 | 的 | *环境有* | 不同 | 的 | *资源* | 和 | 不同 | *的竞* | 争 | *对手* | ， | 所 | 以 | 新 | *的种群将* | *需要* | 不同 | *的特征* | *或适* | 应 | *能* | 力 | 来 | 成 | 为 | *一* | 个 | 强 | *有力* | 的 | 竞 | 争 | *对手* | ， | 而 | 不 | 是 | *它* | 们 | *之前所需要* | *的那些。*
+--- id 780: BPE 32 vs FANTA 45 (0.71x), 27 cuts inside words, 14 spelled spans
+  en:    The local tap water is perfectly safe to drink, but bottled water is easy to find if you are fearful.
+  FANTA: *当* | 地 | *的自* | 来 | 水 | *完全* | 可 | 以 | *达到* | *安全* | 饮 | *用* | 标 | *准* | ， | 但 | *如果* | 你 | *还* | 是 | *担* | *心* | ， | 也可 | 以 | *很容易* | 地 | 买 | 到 | 瓶 | *装* | 水 | *。*
+--- id 793: BPE 32 vs FANTA 45 (0.71x), 30 cuts inside words, 12 spelled spans
+  en:    For some festivals, the vast majority of the attendants to music festivals decide to camp on site, and most attendants consider it a vital part of the experience.
+  FANTA: 在 | 一 | 些 | *音* | 乐 | *节* | ， | 绝 | *大多数* | *参加* | 者 | *选择在* | 现 | *场露* | 营 | ， | 而 | 且大 | 部 | 分 | *参加* | 者 | *认* | 为 | *这是* | *音* | *乐节体* | 验 | *极* | 为 | 重 | 要 | 的 | 一部 | 分 | 。
+--- id 514: BPE 15 vs FANTA 21 (0.71x), 15 cuts inside words, 9 spelled spans
+  en:    We perceive the Foster Care System to be a safety zone for these children.
+  FANTA: *我* | 们 | *认* | *为寄养* | *系* | 统 | *对这* | 些 | *孩子* | 来 | *说是* | 一 | 个 | *安全* | 地 | *带。*
+--- id 990: BPE 31 vs FANTA 43 (0.72x), 21 cuts inside words, 13 spelled spans
+  en:    Singapore is generally an extremely safe place to be and very easy to navigate, and you can buy almost anything after arriving.
+  FANTA: *通常来* | 讲 | ， | *新* | 加 | 坡 | *是* | 一 | 个 | 非 | *常安全* | *的地* | 方 | ， | 导 | *航* | *也很容易* | *。到* | *达后* | 你 | 几 | *乎可* | 以 | 买 | *到* | 任 | *何东西* | *。*
+--- id 331: BPE 33 vs FANTA 45 (0.73x), 28 cuts inside words, 12 spelled spans
+  en:    Scientists hope to understand how planets form, especially how the Earth formed, since comets collided with the Earth long ago.
+  FANTA: *科学家希* | 望 | 了 | 解 | *自* | 从 | *彗星很* | 久 | 以 | *前* | *与地* | 球 | *相* | *撞* | 以 | 来 | ， | *行* | 星 | 是 | *如* | 何 | *形成* | *的* | ， | 尤 | 其 | 是 | 地 | 球 | *的形成* | 方 | 式 | 。
+--- id 623: BPE 44 vs FANTA 60 (0.73x), 30 cuts inside words, 14 spelled spans
+  en:    Some people thought he was right but many people believed the opposite; that the Solar System moved around the Earth, including the Sun (and even the other stars).
+  FANTA: *有* | 些 | *人认* | 为 | 他 | 是 | *对的* | ， | 但 | *也有很多* | 人持 | 相 | *反意见* | ； | 他 | 们 | *认* | *为太* | 阳 | *系* | 是 | 围 | 绕 | *着* | *地* | 球 | *运* | *转的* | ， | 太 | 阳 | 也是 | （ | *甚至* | 其 | 他 | 恒 | *星* | 也是 | ） | 。

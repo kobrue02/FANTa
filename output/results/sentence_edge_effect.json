@@ -1,0 +1,145 @@
+{
+ "chunk": 5,
+ "per_language": {
+  "eng_Latn": {
+   "fanta": {
+    "bytes_per_token_alone": 4.831248628483651,
+    "bytes_per_token_chunked": 4.714908986875514,
+    "bytes_per_token_alone_same_sentences": 4.830475562394666,
+    "mid_text_last_word_cut": 0.5061881188118812
+   },
+   "bpe": {
+    "bytes_per_token_alone": 4.5199657827202735,
+    "bytes_per_token_chunked": 4.533959214553458,
+    "bytes_per_token_alone_same_sentences": 4.518730506906125,
+    "mid_text_last_word_cut": 0.24752475247524752
+   }
+  },
+  "deu_Latn": {
+   "fanta": {
+    "bytes_per_token_alone": 5.51916696081892,
+    "bytes_per_token_chunked": 5.111813862035064,
+    "bytes_per_token_alone_same_sentences": 5.518733415885371,
+    "mid_text_last_word_cut": 0.5111386138613861
+   },
+   "bpe": {
+    "bytes_per_token_alone": 3.7725715388698546,
+    "bytes_per_token_chunked": 3.7803116593558395,
+    "bytes_per_token_alone_same_sentences": 3.7722666924620927,
+    "mid_text_last_word_cut": 0.620049504950495
+   }
+  },
+  "fra_Latn": {
+   "fanta": {
+    "bytes_per_token_alone": 5.311440883906296,
+    "bytes_per_token_chunked": 4.965093337380482,
+    "bytes_per_token_alone_same_sentences": 5.310359380579814,
+    "mid_text_last_word_cut": 0.5618811881188119
+   },
+   "bpe": {
+    "bytes_per_token_alone": 3.8002364614243325,
+    "bytes_per_token_chunked": 3.8033621651785716,
+    "bytes_per_token_alone_same_sentences": 3.7992985553026433,
+    "mid_text_last_word_cut": 0.6695544554455446
+   }
+  },
+  "spa_Latn": {
+   "fanta": {
+    "bytes_per_token_alone": 4.956598567752736,
+    "bytes_per_token_chunked": 4.835293048063519,
+    "bytes_per_token_alone_same_sentences": 4.956509583423938,
+    "mid_text_last_word_cut": 0.5358910891089109
+   },
+   "bpe": {
+    "bytes_per_token_alone": 4.045570709243187,
+    "bytes_per_token_chunked": 4.051058751840755,
+    "bytes_per_token_alone_same_sentences": 4.044794280933911,
+    "mid_text_last_word_cut": 0.6175742574257426
+   }
+  },
+  "tur_Latn": {
+   "fanta": {
+    "bytes_per_token_alone": 6.1630620494228445,
+    "bytes_per_token_chunked": 5.031011450381679,
+    "bytes_per_token_alone_same_sentences": 6.162805259862242,
+    "mid_text_last_word_cut": 0.7128712871287128
+   },
+   "bpe": {
+    "bytes_per_token_alone": 3.9640569299632795,
+    "bytes_per_token_chunked": 3.986336879624129,
+    "bytes_per_token_alone_same_sentences": 3.9640728210085387,
+    "mid_text_last_word_cut": 0.7425742574257426
+   }
+  },
+  "fin_Latn": {
+   "fanta": {
+    "bytes_per_token_alone": 6.42309047660999,
+    "bytes_per_token_chunked": 5.077803363338218,
+    "bytes_per_token_alone_same_sentences": 6.421637839745853,
+    "mid_text_last_word_cut": 0.7301980198019802
+   },
+   "bpe": {
+    "bytes_per_token_alone": 3.6935332708528583,
+    "bytes_per_token_chunked": 3.707742083407638,
+    "bytes_per_token_alone_same_sentences": 3.693158749492489,
+    "mid_text_last_word_cut": 0.8688118811881188
+   }
+  },
+  "rus_Cyrl": {
+   "fanta": {
+    "bytes_per_token_alone": 7.789073719483007,
+    "bytes_per_token_chunked": 7.558667830133799,
+    "bytes_per_token_alone_same_sentences": 7.786510457242165,
+    "mid_text_last_word_cut": 0.46163366336633666
+   },
+   "bpe": {
+    "bytes_per_token_alone": 6.009741458910434,
+    "bytes_per_token_chunked": 6.027438882961451,
+    "bytes_per_token_alone_same_sentences": 6.0080688044759905,
+    "mid_text_last_word_cut": 0.8465346534653465
+   }
+  },
+  "hin_Deva": {
+   "fanta": {
+    "bytes_per_token_alone": 9.598297169542684,
+    "bytes_per_token_chunked": 8.251453666674845,
+    "bytes_per_token_alone_same_sentences": 9.596011184661036,
+    "mid_text_last_word_cut": 0.3527227722772277
+   },
+   "bpe": {
+    "bytes_per_token_alone": 3.8942315468419655,
+    "bytes_per_token_chunked": 3.897385681507405,
+    "bytes_per_token_alone_same_sentences": 3.8943169449526414,
+    "mid_text_last_word_cut": 0.9727722772277227
+   }
+  },
+  "vie_Latn": {
+   "fanta": {
+    "bytes_per_token_alone": 5.263782575040853,
+    "bytes_per_token_chunked": 4.7054261575203515,
+    "bytes_per_token_alone_same_sentences": 5.263378622928217,
+    "mid_text_last_word_cut": 0.22524752475247525
+   },
+   "bpe": {
+    "bytes_per_token_alone": 4.809965419679346,
+    "bytes_per_token_chunked": 4.828554864551491,
+    "bytes_per_token_alone_same_sentences": 4.809165113776541,
+    "mid_text_last_word_cut": 0.2079207920792079
+   }
+  },
+  "ind_Latn": {
+   "fanta": {
+    "bytes_per_token_alone": 5.554138885639646,
+    "bytes_per_token_chunked": 4.976406342983163,
+    "bytes_per_token_alone_same_sentences": 5.552296516169348,
+    "mid_text_last_word_cut": 0.5210396039603961
+   },
+   "bpe": {
+    "bytes_per_token_alone": 4.584269301322692,
+    "bytes_per_token_chunked": 4.605598211682379,
+    "bytes_per_token_alone_same_sentences": 4.583473046169719,
+    "mid_text_last_word_cut": 0.40222772277227725
+   }
+  }
+ }
+}

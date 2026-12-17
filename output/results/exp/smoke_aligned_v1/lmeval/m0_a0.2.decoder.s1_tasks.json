@@ -1,0 +1,202 @@
+{
+  "label": "smoke_aligned_v1.2.lmeval.tkfanta-lm0-af0.2-evtasks-ondec.s1",
+  "tasks": [
+    "xcopa"
+  ],
+  "checkpoint": "checkpoints/exp/smoke_aligned_v1/models/m0_a0.2.decoder.s1/final.pt",
+  "system": "fanta",
+  "tokenizer_checkpoint": "checkpoints/exp/smoke_aligned_v1/seg/m0_a0.2_s0.pt",
+  "shard_dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/smoke_aligned_v1/pretrain_data/m0_a0.2/final",
+  "num_fewshot": 0,
+  "results": {
+    "xcopa_et": {
+      "name": "xcopa_et",
+      "alias": "xcopa_et",
+      "sample_len": 10,
+      "acc,none": 0.3,
+      "acc_stderr,none": 0.15275252316519464
+    },
+    "xcopa_ht": {
+      "name": "xcopa_ht",
+      "alias": "xcopa_ht",
+      "sample_len": 10,
+      "acc,none": 0.4,
+      "acc_stderr,none": 0.16329931618554522
+    },
+    "xcopa_id": {
+      "name": "xcopa_id",
+      "alias": "xcopa_id",
+      "sample_len": 10,
+      "acc,none": 0.6,
+      "acc_stderr,none": 0.16329931618554522
+    },
+    "xcopa_it": {
+      "name": "xcopa_it",
+      "alias": "xcopa_it",
+      "sample_len": 10,
+      "acc,none": 0.4,
+      "acc_stderr,none": 0.16329931618554522
+    },
+    "xcopa_qu": {
+      "name": "xcopa_qu",
+      "alias": "xcopa_qu",
+      "sample_len": 10,
+      "acc,none": 0.5,
+      "acc_stderr,none": 0.16666666666666666
+    },
+    "xcopa_sw": {
+      "name": "xcopa_sw",
+      "alias": "xcopa_sw",
+      "sample_len": 10,
+      "acc,none": 0.7,
+      "acc_stderr,none": 0.15275252316519466
+    },
+    "xcopa_ta": {
+      "name": "xcopa_ta",
+      "alias": "xcopa_ta",
+      "sample_len": 10,
+      "acc,none": 0.3,
+      "acc_stderr,none": 0.15275252316519464
+    },
+    "xcopa_th": {
+      "name": "xcopa_th",
+      "alias": "xcopa_th",
+      "sample_len": 10,
+      "acc,none": 0.5,
+      "acc_stderr,none": 0.16666666666666666
+    },
+    "xcopa_tr": {
+      "name": "xcopa_tr",
+      "alias": "xcopa_tr",
+      "sample_len": 10,
+      "acc,none": 0.5,
+      "acc_stderr,none": 0.16666666666666666
+    },
+    "xcopa_vi": {
+      "name": "xcopa_vi",
+      "alias": "xcopa_vi",
+      "sample_len": 10,
+      "acc,none": 0.7,
+      "acc_stderr,none": 0.15275252316519466
+    },
+    "xcopa_zh": {
+      "name": "xcopa_zh",
+      "alias": "xcopa_zh",
+      "sample_len": 10,
+      "acc,none": 0.4,
+      "acc_stderr,none": 0.16329931618554522
+    },
+    "xcopa": {
+      "alias": "xcopa",
+      "name": "xcopa",
+      "sample_len": 110,
+      "acc,none": 0.4818181818181818,
+      "acc_stderr,none": 0.04839005885657973,
+      "sample_count": {
+        "acc,none": 110
+      }
+    }
+  },
+  "_provenance": {
+    "result_provenance_version": 1,
+    "created_at": "2026-10-17T19:49:44+00:00",
+    "git": {
+      "commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+      "branch": "main",
+      "dirty": true,
+      "untracked": 248
+    },
+    "spec": null,
+    "checkpoint": {
+      "path": "checkpoints/exp/smoke_aligned_v1/models/m0_a0.2.decoder.s1/final.pt",
+      "sha256": "677b0fbd292160b9136aa30e3cb815b91229ffcb381d0839c26a2979d451af23",
+      "size_bytes": 30186675
+    },
+    "vocab_json": {
+      "path": "vocab_out/exp/smoke_aligned_v1/final/m0_a0.2_4k.json",
+      "sha256": "6dc556dd1927cb04a4e457c0cf917bb9ef9d8eaedf854ec9c880e695c52d0ad6",
+      "size_bytes": 73123,
+      "num_entries": 4000
+    },
+    "lineage": null,
+    "wandb": {
+      "run_id": "a8787655",
+      "url": "https://wandb.ai/konradbrg-uni/pretraining/runs/a8787655",
+      "project": "pretraining"
+    },
+    "slurm": {
+      "job_id": "7788903",
+      "job_name": "smoke_aligned_v1.2.m0_a0.2.decoder.s1.eval_lm_tasks",
+      "partition": "gpu_h100_il",
+      "nodelist": "uc2n915",
+      "num_nodes": "1",
+      "cpus_per_task": "8",
+      "gpus": "1",
+      "submit_dir": "/pfs/data6/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers"
+    },
+    "eval_data": {
+      "role": null,
+      "shard_dir": null,
+      "benchmarks": [
+        "xcopa"
+      ],
+      "num_fewshot": 0,
+      "limit": 10
+    },
+    "model_lineage": {
+      "shards": {
+        "dir": "/scratch/slurm_tmpdir/job_7785538/shard_data",
+        "schema_version": 2,
+        "spec_name": "mix_mid_smoke",
+        "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+        "spec_role": "pretrain",
+        "git_commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+        "tokenizer_checkpoint_sha256": "0db6a36a30c6c0a470928dc5d97c310308343f210870b115d3ffbea97e3e7f87",
+        "vocab_json_sha256": "6dc556dd1927cb04a4e457c0cf917bb9ef9d8eaedf854ec9c880e695c52d0ad6",
+        "vocab_size": 4215,
+        "total_tokens": 1259193,
+        "num_docs": 2710,
+        "per_source": {
+          "fineweb_edu_en": {
+            "docs": 121,
+            "tokens": 44669,
+            "bytes": 509313,
+            "languages": 1
+          },
+          "wikipedia": {
+            "docs": 693,
+            "tokens": 445075,
+            "bytes": 13617616,
+            "languages": 8
+          },
+          "opus100_docs": {
+            "docs": 948,
+            "tokens": 375750,
+            "bytes": 2147317,
+            "languages": 7
+          },
+          "fineweb2": {
+            "docs": 948,
+            "tokens": 393699,
+            "bytes": 5259095,
+            "languages": 7
+          }
+        }
+      },
+      "spec_hash": "f7bd4bccfb1887bc128048fdb505900911b5b839db8031b77a647ef4ebf51993",
+      "git": {
+        "commit": "6fc8884ff0f3ae4306743a4c250a27ce3c4a2177",
+        "branch": "main",
+        "dirty": true,
+        "untracked": 248
+      },
+      "step": 246,
+      "vocab_json": {
+        "path": "vocab_out/exp/smoke_aligned_v1/final/m0_a0.2_4k.json",
+        "sha256": "6dc556dd1927cb04a4e457c0cf917bb9ef9d8eaedf854ec9c880e695c52d0ad6",
+        "size_bytes": 73123
+      }
+    },
+    "lineage_notes": []
+  }
+}

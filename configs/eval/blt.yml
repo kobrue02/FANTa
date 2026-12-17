@@ -1,0 +1,4 @@
+eval_data_source: bouquet_test
+output: output/results/blt_comparison.json
+use_wandb: true
+run_name: blt_v1

@@ -1,0 +1,34 @@
+\begin{tikzpicture}
+\begin{axis}[
+    ybar, width=14.0cm, height=7cm,
+    bar width=14pt,
+    symbolic x coords={fanta,magnet,parity_bpe,manta,Anthropic,Encoder-only,Other,Chinese_labs,OpenAI_tiktoken,Meta_Llama},
+    xtick=data,
+    xticklabels={{fanta}, {magnet}, {parity\_bpe}, {manta}, {Anthropic}, {Encoder-only}, {Other}, {Chinese labs}, {OpenAI/tiktoken}, {Meta/Llama}},
+    x tick label style={rotate=40, anchor=east, font=\small},
+    ylabel={Mean token parity relative to eng (derived from anchor-invariant parity)},
+    ymin=0,
+    enlarge x limits=0.060,
+    legend style={at={(1.02,1)}, anchor=north west, font=\scriptsize, draw=none, fill=none},
+    axis y line*=left, axis x line*=bottom,
+]
+\addplot+[ybar, fill=oursCol, draw=oursCol] table [x=name, y=value] {figures/tikz/fanta_eval_parity_vs_eng/bar_fanta_eval_parity_vs_eng_fanta.dat};
+\addlegendentry{This work}
+\addplot+[ybar, fill=reproCol, draw=reproCol] table [x=name, y=value] {figures/tikz/fanta_eval_parity_vs_eng/bar_fanta_eval_parity_vs_eng_magnet.dat};
+\addlegendentry{Reproduced baselines}
+\addplot+[ybar, fill=reproCol, draw=reproCol, forget plot] table [x=name, y=value] {figures/tikz/fanta_eval_parity_vs_eng/bar_fanta_eval_parity_vs_eng_parity_bpe.dat};
+\addplot+[ybar, fill=reproCol, draw=reproCol, forget plot] table [x=name, y=value] {figures/tikz/fanta_eval_parity_vs_eng/bar_fanta_eval_parity_vs_eng_manta.dat};
+\addplot+[ybar, fill=anthropicCol, draw=anthropicCol] table [x=name, y=value] {figures/tikz/fanta_eval_parity_vs_eng/bar_fanta_eval_parity_vs_eng_Anthropic.dat};
+\addlegendentry{Anthropic}
+\addplot+[ybar, fill=encCol, draw=encCol] table [x=name, y=value] {figures/tikz/fanta_eval_parity_vs_eng/bar_fanta_eval_parity_vs_eng_Encoder-only.dat};
+\addlegendentry{Encoder-only}
+\addplot+[ybar, fill=otherCol, draw=otherCol] table [x=name, y=value] {figures/tikz/fanta_eval_parity_vs_eng/bar_fanta_eval_parity_vs_eng_Other.dat};
+\addlegendentry{Other}
+\addplot+[ybar, fill=chinaCol, draw=chinaCol] table [x=name, y=value] {figures/tikz/fanta_eval_parity_vs_eng/bar_fanta_eval_parity_vs_eng_Chinese_labs.dat};
+\addlegendentry{Chinese labs}
+\addplot+[ybar, fill=openaiCol, draw=openaiCol] table [x=name, y=value] {figures/tikz/fanta_eval_parity_vs_eng/bar_fanta_eval_parity_vs_eng_OpenAI_tiktoken.dat};
+\addlegendentry{OpenAI/tiktoken}
+\addplot+[ybar, fill=metaCol, draw=metaCol] table [x=name, y=value] {figures/tikz/fanta_eval_parity_vs_eng/bar_fanta_eval_parity_vs_eng_Meta_Llama.dat};
+\addlegendentry{Meta/Llama}
+\end{axis}
+\end{tikzpicture}

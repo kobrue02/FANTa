@@ -1,0 +1,122 @@
+{
+ "kind": "vs_fanta_oov",
+ "allocation": "unconstrained",
+ "vocab_size_requested": 128000,
+ "realised_vocab_size": 128000,
+ "vocab": {
+  "path": "vocab_out/exp/aligned_v3/vs/fanta_vs128k_alun.json",
+  "sha256": "ad4925248260d5ed2dd5c736675bbbae90baec9d1f2cd43a03c68ed1497d5101",
+  "bytes": 3102575
+ },
+ "spans_cache": {
+  "path": "output/results/exp/aligned_v3/vs/fanta_spans.pkl",
+  "sha256": "3ccfe5bd813300b903ded99cf1c7d6e213a9af9dcab0b1f62e85c836d1d8e23f",
+  "bytes": 177498104
+ },
+ "spans_provenance": {
+  "kind": "vs_fanta_spans",
+  "checkpoint": {
+   "path": "checkpoints/exp/aligned_v3/seg/m5_a0.2_s0.pt",
+   "sha256": "20869bc70fdfffb43a6ae212cf7d831be159296f1d913957de200a31acee82a3",
+   "bytes": 1031221
+  },
+  "spec": {
+   "path": "configs/data/mix_mid.yml",
+   "name": "mix_mid",
+   "hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a"
+  },
+  "eval_parts": [
+   "bouquet_test",
+   "flores_devtest",
+   "mix_heldout"
+  ],
+  "num_groups": null,
+  "cache": {
+   "path": "output/results/exp/aligned_v3/vs/fanta_spans.pkl",
+   "sha256": "3ccfe5bd813300b903ded99cf1c7d6e213a9af9dcab0b1f62e85c836d1d8e23f",
+   "bytes": 177498104
+  },
+  "data_cache": {
+   "dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/aligned_v1/spec_cache",
+   "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+   "parts": {
+    "bouquet_test": {
+     "dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/aligned_v1/spec_cache/parts/8466a9c50f1433a4",
+     "key_sha256": "8466a9c50f1433a492be55bfbcfbeac31ea3c1b7d88af5d9ca010e00f4cbba5b",
+     "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+     "unit": "bouquet_test",
+     "format": 1,
+     "items": 1052,
+     "bytes": 45729765,
+     "completed_at": "2026-10-18T12:44:32Z",
+     "code_version": "e78a02f29cfa04a772e4b4f4dd1f6084c17c8bc7"
+    },
+    "flores_devtest": {
+     "dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/aligned_v1/spec_cache/parts/f577f345b6acadc4",
+     "key_sha256": "f577f345b6acadc40e68f1b09b01a329a94caa5e1c3615ef79a9d677bdae605f",
+     "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+     "unit": "flores_devtest",
+     "format": 1,
+     "items": 1012,
+     "bytes": 43916915,
+     "completed_at": "2026-10-18T12:47:27Z",
+     "code_version": "e78a02f29cfa04a772e4b4f4dd1f6084c17c8bc7"
+    },
+    "mix_heldout": {
+     "dir": "/pfs/work9/workspace/scratch/tu_zxoqp65-rl-tokenizers/exp/aligned_v1/spec_cache/parts/ea88d29ac0010521",
+     "key_sha256": "ea88d29ac0010521832d245a85ecb8ecdc5d902c44ce0458d333173f2cffcf1a",
+     "spec_hash": "8bbf24db4b2295960230614ab76da042bd16f7eac52a4010fa0b7b64234ab39a",
+     "unit": "mix_heldout",
+     "format": 1,
+     "items": 147211,
+     "bytes": 338155059,
+     "completed_at": "2026-10-18T13:16:49Z",
+     "code_version": "e78a02f29cfa04a772e4b4f4dd1f6084c17c8bc7"
+    }
+   },
+   "fallback_used": [],
+   "peak_rss_mb_after_load": 1452.8
+  },
+  "languages": {
+   "mix_heldout": 107,
+   "bouquet_test": 261,
+   "flores_devtest": 218
+  },
+  "tokens": {
+   "mix_heldout": 65345965,
+   "bouquet_test": 7632662,
+   "flores_devtest": 6576279
+  },
+  "spans_partition_bytes": true,
+  "partition_mismatches": [],
+  "seconds": 2012.7,
+  "argv": [
+   "/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers/src/systems/tokenization/vocab_alloc/spans.py",
+   "--checkpoint",
+   "checkpoints/exp/aligned_v3/seg/m5_a0.2_s0.pt",
+   "--spec",
+   "configs/data/mix_mid.yml",
+   "--eval-parts",
+   "bouquet_test,flores_devtest,mix_heldout",
+   "--device",
+   "cuda",
+   "--out",
+   "output/results/exp/aligned_v3/vs/fanta_spans.pkl"
+  ],
+  "created_utc": "2026-10-24T15:41:58Z"
+ },
+ "argv": [
+  "/home/tu/tu_tu/tu_zxoqp65/work/rl-tokenizers/src/systems/tokenization/vocab_alloc/oov.py",
+  "--spans",
+  "output/results/exp/aligned_v3/vs/fanta_spans.pkl",
+  "--vocab-dir",
+  "vocab_out/exp/aligned_v3/vs",
+  "--sizes",
+  "128000,256000",
+  "--allocations",
+  "unconstrained,equal_share,fair",
+  "--out-dir",
+  "output/results/exp/aligned_v3/vs/oov"
+ ],
+ "created_utc": "2026-10-24T15:43:57Z"
+}

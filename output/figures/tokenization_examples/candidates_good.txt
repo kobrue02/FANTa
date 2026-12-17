@@ -1,0 +1,145 @@
+
+===== deu_Latn (good), 105 sentences pass the filters
+--- id 657: BPE 37 vs FANTA 16 (2.31x), 3 cuts inside words, 10 spelled spans
+  en:    Two popular content theories are Maslow's Hierarchy of Needs Theory and Hertzberg's Two Factor Theory.
+  FANTA: *Zwei* | * populäre* | * Inhaltstheorien* |  sind | * Maslows* | * Theorie* |  der | * Bedarfshierarchie* |  und | * Hertzbergs* | * Zwei-Faktoren* | *-Th* | *eor* | i | e | .
+--- id 186: BPE 24 vs FANTA 13 (1.85x), 3 cuts inside words, 7 spelled spans
+  en:    Suspected cases of H5N1 in Croatia and Denmark remain unconfirmed.
+  FANTA: *Verdachtsfälle* |  von | * H5N1* |  in | * Kroatien* |  und | * Dänemark* | * bleiben* | * unbe* | *stät* | i | gt | .
+--- id 318: BPE 33 vs FANTA 19 (1.74x), 3 cuts inside words, 8 spelled spans
+  en:    Xinhua reported that government investigators recovered two 'black box' flight recorders on Wednesday.
+  FANTA: *Xinhua* | * berichtete* | , |  dass | * Ermittler* |  der | * Regierung* |  am | * Mittwoch* |  zwei | * „Black* | * Box“-Flugschreiber* |   | * geborg* | en |  ha | b | en | .
+--- id 21: BPE 26 vs FANTA 15 (1.73x), 3 cuts inside words, 5 spelled spans
+  en:    Gosling and Stone received nominations for Best Actor and Actress respectively.
+  FANTA: *Gosling* |  und |  Stone |  wurden |  als | * bester* | * Schauspieler* | * beziehungsweise* |  beste | * Schauspielerin* |  no | m | in | iert | .
+--- id 552: BPE 26 vs FANTA 15 (1.73x), 3 cuts inside words, 7 spelled spans
+  en:    At the same time, the German navy, using mainly U-boats, was trying to stop this traffic.
+  FANTA: *Gleichzeitig* | * versuchte* |  die |  deutsche | * Marine* |  diesen | * Verkehr* | * hauptsächlich* |  mit | * U-Booten* | * aufzuhal* | t | e | n | .
+--- id 725: BPE 27 vs FANTA 16 (1.69x), 4 cuts inside words, 8 spelled spans
+  en:    As with all South African National Parks, there are daily conservation and entry fees for the park.
+  FANTA: *Wie* |  alle | * südafrikanischen* | * Nationalparks* | * erhebt* |  der |  Park | * tägliche* | * Schutz-* |  und | * Eintrittsg* | e | bü | *hr* | en | .
+--- id 909: BPE 28 vs FANTA 17 (1.65x), 3 cuts inside words, 6 spelled spans
+  en:    In remote locations, without cell phone coverage, a satellite phone may be your only option.
+  FANTA: In | * abgelegenen* |   | *Gegenden* |  ohne | * Handy-Abdeckung* |  kann |  ein | * Satellitentelefon* |  die | * einzige* | * Option* |  dar | st | ell | en | .
+--- id 216: BPE 26 vs FANTA 16 (1.62x), 4 cuts inside words, 8 spelled spans
+  en:    Earlier the Chinese news agency Xinhua reported a plane to be hijacked.
+  FANTA: *Zuvor* | * meldete* |  die | * chinesische* | * Nachrichtenagentur* | * Xinhua* |  die | * geplante* | * Entführung* |  eines |  Flu | *gz* | eu | g | s | .
+--- id 554: BPE 30 vs FANTA 19 (1.58x), 3 cuts inside words, 5 spelled spans
+  en:    Goats seem to have been first domesticated roughly 10,000 years ago in the Zagros Mountains of Iran.
+  FANTA: *Ziegen* |  wurden | * anscheinend* |  bereits |  vor | * ungefähr* |  10 | .000 |  Jahren |  im | * Zāgros-* | *Gebirge* |  im |  Iran |  dome | st | iz | iert | .
+--- id 654: BPE 30 vs FANTA 19 (1.58x), 3 cuts inside words, 5 spelled spans
+  en:    Content theories are centered on finding what makes people tick or appeals to them.
+  FANTA: *Inhaltliche* | * Theorien* | * konzentrieren* |  sich |  darauf | , |  das |  zu |  finden | , |  was |  Menschen | * bewegt* | * beziehungsweise* |  an | s | pr | icht | .
+
+===== tur_Latn (good), 203 sentences pass the filters
+--- id 642: BPE 31 vs FANTA 15 (2.07x), 3 cuts inside words, 10 spelled spans
+  en:    Atoms are so incredibly tiny that trillions of them could fit into the period at the end of this sentence.
+  FANTA: *Atomlar* | * öylesine* | * inanılmaz* | * küçüktür* |  ki | * trilyonlarcası* |  bu | * cümlenin* | * sonundaki* | * noktaya* | * sığ* | *ab* | il | ir | .
+--- id 194: BPE 30 vs FANTA 15 (2.00x), 3 cuts inside words, 9 spelled spans
+  en:    Bachmann, who won the Ames Straw Poll in August, decided to end her campaign.
+  FANTA: *Ağustos'ta* | * Ames* | * Kamuoyu* | * Yoklaması'nı* | * kazanan* | * Bachmann* | , | * kampanya* | sını | * sonlandırmaya* | * karar* |  ver | d | i | .
+--- id 657: BPE 40 vs FANTA 20 (2.00x), 5 cuts inside words, 11 spelled spans
+  en:    Two popular content theories are Maslow's Hierarchy of Needs Theory and Hertzberg's Two Factor Theory.
+  FANTA: *İki* | * popüler* | * içerik* | * teorisi* | , | * Maslow'un* | * İhtiyaçlar* | * Hiyerarşisi* | * Teorisi* |  ve | * Hertzberg'in* | * İki* | * Faktör* |  Teor | i | s | i | d | ir | .
+--- id 406: BPE 33 vs FANTA 18 (1.83x), 3 cuts inside words, 9 spelled spans
+  en:    The D-Day landings and the following battles had freed the north of France, but the south still wasn't free.
+  FANTA: *Normandiya* | * Çıkarması* |  ve | * sonraki* | * savaşlar* | * Fransa'nın* | * kuzeyini* | * özgürleştirdi* |  ancak | * güney* |  hala | * işgal* |  altın | da | y | dı | .
+--- id 837: BPE 27 vs FANTA 15 (1.80x), 3 cuts inside words, 7 spelled spans
+  en:    A curry can be either "dry" or "wet" depending on the amount of liquid.
+  FANTA: *Köri* | , | * içerdiği* | * sıvı* | * miktarına* |  göre | * "kuru"* |  veya | * "ıslak"* |  olarak | * adlandırılab* | il | i | r | .
+--- id 43: BPE 36 vs FANTA 20 (1.80x), 3 cuts inside words, 10 spelled spans
+  en:    The speeds of 802.11n are substantially faster than that of its predecessors with a maximum theoretical throughput of 600Mbit/s.
+  FANTA: *802* | *.11n'n* | in | * hızları* | , | * 600Mbit/s* | * maksimum* | * teorik* |  iş | * hacmi* | * üretimiyle* | * öncekilerden* |  önemli | * ölçüde* |  daha |  hızlı | dı | r | .
+--- id 945: BPE 36 vs FANTA 20 (1.80x), 3 cuts inside words, 10 spelled spans
+  en:    The village of Haldarsvík offer views of the nearby island Eysturoy and has an unusual octagonal church.
+  FANTA: *Haldarsvík* | * köyü* | , | * yakındaki* | * Eysturoy* | * adasından* | * manzaralar* | * sunar* |  ve |  sıra | * dışı* |  bir | * sekizgen* | * kiliseye* |   | sah | i | pt | ir | .
+--- id 198: BPE 34 vs FANTA 19 (1.79x), 3 cuts inside words, 9 spelled spans
+  en:    According to police, the driver of the vehicle that hit the photographer is unlikely to face criminal charges.
+  FANTA: Pol | ise |  göre | , | * fotoğrafçıya* | * çarpan* | * aracın* | * şoförünün* | * cezai* | * kovuşturma* |  ile | * yüzyüze* | * gelme* | * ihtimali* |  dü | şü | k | .
+--- id 634: BPE 16 vs FANTA 9 (1.78x), 3 cuts inside words, 3 spelled spans
+  en:    All citizens of Vatican City are Roman Catholic.
+  FANTA: *Vatikan* | * Şehri'nin* |  tüm | * vatandaşları* |  Katol | i | kt | ir | .
+--- id 260: BPE 30 vs FANTA 17 (1.76x), 3 cuts inside words, 7 spelled spans
+  en:    I don't know if you realize it or not, but most of the goods from Central America came into this country duty-free.
+  FANTA: *Farkında* | * mısın* | * bilmiyorum* |  ama |  Orta | * Amerika'dan* |  gelen | * ürünlerin* |  çoğu |  bu | * ülkeye* | * gümrüksü* | z |  gel | d | i | .
+
+===== fin_Latn (good), 177 sentences pass the filters
+--- id 106: BPE 21 vs FANTA 9 (2.33x), 3 cuts inside words, 6 spelled spans
+  en:    The result of plotting analysis will be posted to a public website.
+  FANTA: *Liikerata-analyysin* | * tulokset* | * kerrotaan* | * julkisella* | * verkkosi* | vu | st | *olla* | .
+--- id 280: BPE 31 vs FANTA 14 (2.21x), 3 cuts inside words, 9 spelled spans
+  en:    Police superintendent Chandra Shekhar Solanki said the accused appeared in court with covered faces.
+  FANTA: *Poliisikomisario* | * Chandra* | * Shekhar* | * Solanki* |  sanoi | * syytettyjen* | * esiintyneen* | * oikeussalissa* | * kasvot* | * peit* | ett | y | inä | .
+--- id 664: BPE 26 vs FANTA 12 (2.17x), 3 cuts inside words, 9 spelled spans
+  en:    Virtual team members often function as the point of contact for their immediate physical group.
+  FANTA: *Virtuaaliset* | * tiimin* | * jäsenet* | * toimivat* | * välittömän* | * fyysisen* | * ryhmänsä* | * yhteyshenk* | ilö | i | *nä* | .
+--- id 316: BPE 28 vs FANTA 13 (2.15x), 4 cuts inside words, 7 spelled spans
+  en:    While he was working at the hospital Liggins began to investigate premature labor during his spare time.
+  FANTA: *Sairaalassa* | * työskennellessään* | * Liggins* | * alkoi* | * joutoaikoinaan* | * tutkia* | * ennenaikaista* |  syn | n | yt | y | stä | .
+--- id 307: BPE 32 vs FANTA 15 (2.13x), 4 cuts inside words, 7 spelled spans
+  en:    The Northern Marianas emergency management office said that there were no damages reported in the nation.
+  FANTA: *Pohjois-Mariaanien* | * hätätilanteiden* | * hallintavirastosta* | * sanottiin* | , |  ettei | * maassa* |  ollut | * ilmoitettu* | * vah* | in | go | i | sta | .
+--- id 208: BPE 34 vs FANTA 16 (2.12x), 6 cuts inside words, 8 spelled spans
+  en:    Danielle Lantagne, a UN expert on the disease, stated the outbreak was likely caused by the peacekeepers.
+  FANTA: *YK:n* | * tautiasiantuntija* | * Danielle* | * Lantagne* | * totesi* | * rauhanturvaajien* | * todennäköisesti* | * aiheuttaneen* |  ep | i | d | e | m | ia | n | .
+--- id 514: BPE 19 vs FANTA 9 (2.11x), 3 cuts inside words, 4 spelled spans
+  en:    We perceive the Foster Care System to be a safety zone for these children.
+  FANTA: *Pidämme* | * sijaiskotijärjestelmää* | * turva-alueena* | * näille* |  lap | s | ill | e | .
+--- id 126: BPE 19 vs FANTA 9 (2.11x), 3 cuts inside words, 5 spelled spans
+  en:    They all ran back from where the accident had happened.
+  FANTA: *Kaikki* | * juoksivat* | * poispäin* | * onnettomuuden* | * tapahtuma* | pa | i | kalta | .
+--- id 855: BPE 21 vs FANTA 10 (2.10x), 3 cuts inside words, 5 spelled spans
+  en:    Think of the skiing route as of a similar hiking route.
+  FANTA: *Ajattele* | * hiihtoreittiä* | * ikään* |  kuin | * samanlaisena* | * vaellusr* | e | itt | inä | .
+--- id 518: BPE 23 vs FANTA 11 (2.09x), 4 cuts inside words, 6 spelled spans
+  en:    The distinct characteristics of the Internet lead to additional dimensions in terms of the uses and gratifications approach.
+  FANTA: *Internetin* | * erityispiirteet* | * merkitsevät* | * käyttötarkoitusteorian* | * tapauksessa* | * lisäulottu* | vuu | k | s | ia | .
+
+===== tam_Taml (good), 5 sentences pass the filters
+--- id 563: BPE 62 vs FANTA 15 (4.13x), 3 cuts inside words, 9 spelled spans
+  en:    Their predecessors, the Australopithecus did not walk upright as habitually.
+  FANTA: அ | வர்களின் |  மு | *ன்னோர்களான* |  ஆ | *ஸ்ட்ராலோபெ* | *திகஸ்* | * நேராக* | * நடக்கு* | ம் | * பழக்கம்* | * கொண்டவர்கள்* | * அல்ல* | *ர்* | .
+--- id 439: BPE 72 vs FANTA 20 (3.60x), 3 cuts inside words, 8 spelled spans
+  en:    Its all-pervading power affected everyone from king to commoner.
+  FANTA: அ | தன் |  அ | *னைத்திலு* | ம் | * வியாபித்திரு* | க்கு | ம் | * சக்தி* | * அரசனிலிரு* | *ந்து* |  பொது | *மக்கள்* |  வரை |  அ | *னைவரையு* | ம் | * பாதித்தது* | .
+--- id 649: BPE 78 vs FANTA 23 (3.39x), 3 cuts inside words, 11 spelled spans
+  en:    Some atoms have unstable nuclei which means that they tend to break apart with little or no nudging.
+  FANTA: *சில* | * அணுகளில்* | * நிலையில்லாத* | * அணு* | *க்கரு* |  உள்ள | து | . |  அ | *தாவது* | , |  அ | வை |  சிறிது | * இடித்தால்* | * அல்லது* | * இடிக்காமலே* | * பிளந* | ்து | * கொள்ளலாம்* | .
+--- id 537: BPE 78 vs FANTA 26 (3.00x), 3 cuts inside words, 9 spelled spans
+  en:    The amount of inner peace a person possesses correlates oppositely to the amount of tension in one’s body and spirit.
+  FANTA: *ஒரு* | * நபர்* |  பெ | ற்றிரு | க்கும் | * உள்* |  அ | *மைதியின்* |  அ | ளவு |  ஒரு | *வரின்* |  உடல் |  மற்று | ம் |  ஆ | *வியில்* |  உள்ள | * பதற்றத்தின்* | * அளவோடு* |  தொடர்பு | *டையது* | .
+--- id 41: BPE 49 vs FANTA 21 (2.33x), 4 cuts inside words, 8 spelled spans
+  en:    The 802.11n standard operates on both the 2.4Ghz and 5.0Ghz frequencies.
+  FANTA: *802* | *.11n* | * தரம்* |  2 | .4 | *Ghz* |  மற்று | ம் |  5 | .0 | *Ghz* |  அ | *லைவரிசை* |  ஆ | கிய | * இரண்டிலு* | ம் |  செ | *யல்படு* | ம் | .
+
+===== khm_Khmr (good), 152 sentences pass the filters
+--- id 389: BPE 89 vs FANTA 10 (8.90x), 4 cuts inside words, 6 spelled spans
+  en:    The Babylonians built each of their gods a primary temple that was considered the home of the god.
+  FANTA: *ពួកបាប៊ីឡូន* | បាន | *កសាងប្រាសាទដ៏ប្រណីតមួយថ្វាយដល* | *់ព្រះរបស់ពួកគេ* | *គ្រប់ព្រះអង្គដែល* | ត្រូវបាន | ច | ាត់ទុ | *កថាជារាជដំ* | *ណាក់របស់ព្រះ។*
+--- id 149: BPE 93 vs FANTA 14 (6.64x), 3 cuts inside words, 9 spelled spans
+  en:    Efforts to search for the crash site are being met by bad weather and harsh terrain.
+  FANTA: *កិច* | ្ច | *ប្រឹងប្រែងដើម្បីស្រាវជ្រាវរកកន* | ្ល | *ែងដែល* | ដែល | បុ | *កឬធ្ល* | *ាក់កំ* | ពុ | *ងជួបអាកាសធាតុ* | *ដ៏អាក្រក់ន* | *ិងភូមិសាស្ត្រដ៏ស្មុ* | *គស្មាញ។*
+--- id 909: BPE 84 vs FANTA 13 (6.46x), 4 cuts inside words, 7 spelled spans
+  en:    In remote locations, without cell phone coverage, a satellite phone may be your only option.
+  FANTA: ន | ៅ | តំ | បន | *់ដាច* | *់ស្រយាល* | *ដោយគ្មាន* | សេ | *វាទូរស័ព្ទដៃគ្របដណ្តប់* | * ទូរស័ព្ទប្រើប្រព័ន* | *្ធផ្កាយរណបអាច* | *ជាជម្រើសតែមួយគត់របស់អ្ន* | ក។
+--- id 587: BPE 64 vs FANTA 10 (6.40x), 4 cuts inside words, 9 spelled spans
+  en:    Research has found that females are two times more likely to have MS then males.
+  FANTA: *ការសិក្សាស្រាវជ្រាវបាន* | *រកឃើញថា* | * ស្ត្រីទំន* | *ងជាមាន* | *ជំងឺកំ* | *ណកកោសិកាទ្វេ* | *ដងច* | ្រើន | *ជាងបុ* | *រស។*
+--- id 576: BPE 81 vs FANTA 13 (6.23x), 4 cuts inside words, 9 spelled spans
+  en:    They have feet with scales and claws, they lay eggs, and they walk on their two back legs like a T-Rex.
+  FANTA: *ពួកគេ* | មាន | *ជើងដែល* | មាន | *ស្រកាន* | *ិងក្រញាំ* | * ពួកវាក្រាបពង* | * ហើយពួកវាដើរដោយជើងក្រោយទាំ* | *ងពីររបស់ពួកវាដូច* | ជា | * សត្វដាយណូស័រ(T-Rex* | *)។​*
+--- id 442: BPE 86 vs FANTA 15 (5.73x), 3 cuts inside words, 11 spelled spans
+  en:    Soon after the outbreak of hostilities, Britain initiated a naval blockade of Germany.
+  FANTA: ភ្ល | *ាមៗបន* | *្ទាប់ពីការផ្ទុ* | *ះ​សង្រ្គាម* |  ច | *ក្រភព​អង់គ្ល* | េ | *សបាន* | *​ផ្តួច* | *ផ្តើម​ឱ្យមាន* | *ការ​រាំងខ* | *្ទប់​កងទ័ពជើងទឹក​អាល* | ្ល | *ឺម៉ង់* | *។*
+--- id 103: BPE 74 vs FANTA 13 (5.69x), 3 cuts inside words, 8 spelled spans
+  en:    Scientists say the explosion caused by the collision was massive.
+  FANTA: *អ្ន* | *កវិទ្យាសាស្ត្រ​បាន* | *​ន* | ិយាយថា | * ការផ្ទុ* | *ះ​ដែល* | *កើតពី​ការប៉ះទង្គិច* | *​គ្ន* | ាន | េ | ះ |  គឺមាន | *ភាពធំសម្បើមណាស់។*
+--- id 282: BPE 39 vs FANTA 7 (5.57x), 3 cuts inside words, 6 spelled spans
+  en:    However, the driver sustained serious injuries to the head.
+  FANTA: *ទោះយ៉ាងជាណាក្តី* |  អ្ន | *កបើកបរបាន* | *រងរបួសច* | *ំក្បាល* | *យ៉ាងធ្ងន* | *់ធ្ងរ។*
+--- id 456: BPE 88 vs FANTA 16 (5.50x), 3 cuts inside words, 9 spelled spans
+  en:    Same goes for the military because instead of army rankings being based on class they were now based on cailaber.
+  FANTA: *យោធាក៏ដូច* | គ្ន | ាន | េ | ះដែរ | * ការឡើងតំ* | *ណែងក្រៅ* | *ពីអាស្រ័យ​ល* | *ើវណ្ណៈ​របស់បុ* | គ្គល | *ហើយ* | * វាក៏អាស្រ័យទៅ* | ល | *ើសមត្ថភាព​របស់បុ* | គ្គល | *ផងដែរ។*
+--- id 978: BPE 54 vs FANTA 10 (5.40x), 6 cuts inside words, 7 spelled spans
+  en:    Persian has a relatively easy and mostly regular grammar.
+  FANTA: *ភាសាពែរ្ស​​មាន* | *វេ* | *យ្យាករណ៍ដែល* | *ងាយ​ន* | *ិងភាគច* | ្រើន | *គឺមាន* | ល | ក្ខ | *ណៈសាមញ្ញធម្មតា។*

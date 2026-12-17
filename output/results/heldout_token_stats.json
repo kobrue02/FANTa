@@ -1,0 +1,2505 @@
+{
+ "spec": "configs/data/mix_mid.yml",
+ "languages": 107,
+ "oov": {
+  "macro_oov_span_share": 0.2570249553763391,
+  "macro_oov_byte_share": 0.45976735996678164,
+  "min_oov_byte_share": [
+   0.1617662445221992,
+   "vi"
+  ],
+  "max_oov_byte_share": [
+   0.7280339081103273,
+   "my"
+  ]
+ },
+ "per_language_oov": {
+  "af": {
+   "spans": 753654,
+   "bytes": 3016232,
+   "oov_span_share": 0.1896984557900575,
+   "oov_byte_share": 0.36612104108702515,
+   "level": 3
+  },
+  "als": {
+   "spans": 544401,
+   "bytes": 2345450,
+   "oov_span_share": 0.25076552026906634,
+   "oov_byte_share": 0.4559146432454326,
+   "level": 1
+  },
+  "am": {
+   "spans": 641555,
+   "bytes": 3853397,
+   "oov_span_share": 0.30857681726430314,
+   "oov_byte_share": 0.5256925253224622,
+   "level": 2
+  },
+  "ar": {
+   "spans": 816740,
+   "bytes": 4240754,
+   "oov_span_share": 0.24728554986899134,
+   "oov_byte_share": 0.4424281625390202,
+   "level": 5
+  },
+  "as": {
+   "spans": 476090,
+   "bytes": 4250933,
+   "oov_span_share": 0.35032241803020436,
+   "oov_byte_share": 0.5494720805997177,
+   "level": 1
+  },
+  "az": {
+   "spans": 1078878,
+   "bytes": 4080902,
+   "oov_span_share": 0.19763402349477885,
+   "oov_byte_share": 0.40984542142888997,
+   "level": 1
+  },
+  "azb": {
+   "spans": 279284,
+   "bytes": 1606575,
+   "oov_span_share": 0.2834569828561608,
+   "oov_byte_share": 0.4887969749311423,
+   "level": 1
+  },
+  "ba": {
+   "spans": 411239,
+   "bytes": 2635851,
+   "oov_span_share": 0.271676567640715,
+   "oov_byte_share": 0.46324962981594936,
+   "level": 1
+  },
+  "be": {
+   "spans": 402925,
+   "bytes": 2628201,
+   "oov_span_share": 0.3516014146553329,
+   "oov_byte_share": 0.5786623625818573,
+   "level": 3
+  },
+  "bg": {
+   "spans": 642956,
+   "bytes": 4157811,
+   "oov_span_share": 0.26092765290315356,
+   "oov_byte_share": 0.46280362431096556,
+   "level": 3
+  },
+  "bn": {
+   "spans": 646559,
+   "bytes": 5273083,
+   "oov_span_share": 0.2967447672988853,
+   "oov_byte_share": 0.5072704146701276,
+   "level": 3
+  },
+  "bo": {
+   "spans": 188465,
+   "bytes": 1978970,
+   "oov_span_share": 0.2625951768232828,
+   "oov_byte_share": 0.4010934981328671,
+   "level": 1
+  },
+  "br": {
+   "spans": 488345,
+   "bytes": 1983124,
+   "oov_span_share": 0.23808168405532973,
+   "oov_byte_share": 0.43713958380817336,
+   "level": 1
+  },
+  "bs": {
+   "spans": 734768,
+   "bytes": 2808025,
+   "oov_span_share": 0.2024679898961305,
+   "oov_byte_share": 0.400113959099367,
+   "level": 3
+  },
+  "ca": {
+   "spans": 744084,
+   "bytes": 3141116,
+   "oov_span_share": 0.20750076604254358,
+   "oov_byte_share": 0.3896516397356863,
+   "level": 4
+  },
+  "ce": {
+   "spans": 339994,
+   "bytes": 1972654,
+   "oov_span_share": 0.2551339141278964,
+   "oov_byte_share": 0.4606742996997953,
+   "level": 1
+  },
+  "ceb": {
+   "spans": 426949,
+   "bytes": 1738631,
+   "oov_span_share": 0.17587346498059486,
+   "oov_byte_share": 0.32699290418725996,
+   "level": 3
+  },
+  "ckb": {
+   "spans": 363540,
+   "bytes": 2293532,
+   "oov_span_share": 0.3177944655333663,
+   "oov_byte_share": 0.537113064042708,
+   "level": 1
+  },
+  "cs": {
+   "spans": 727698,
+   "bytes": 3051166,
+   "oov_span_share": 0.25643055223458083,
+   "oov_byte_share": 0.4751062380742313,
+   "level": 4
+  },
+  "cy": {
+   "spans": 600042,
+   "bytes": 2497202,
+   "oov_span_share": 0.24568613530386207,
+   "oov_byte_share": 0.44038527920448567,
+   "level": 1
+  },
+  "da": {
+   "spans": 716812,
+   "bytes": 2800734,
+   "oov_span_share": 0.17837871017784301,
+   "oov_byte_share": 0.3573884560261703,
+   "level": 3
+  },
+  "de": {
+   "spans": 908581,
+   "bytes": 3924966,
+   "oov_span_share": 0.24018441944086438,
+   "oov_byte_share": 0.4534013797826529,
+   "level": 5
+  },
+  "dv": {
+   "spans": 466897,
+   "bytes": 2451559,
+   "oov_span_share": 0.23926047929200658,
+   "oov_byte_share": 0.45736977980134275,
+   "level": 1
+  },
+  "el": {
+   "spans": 587093,
+   "bytes": 4087438,
+   "oov_span_share": 0.33554309112866276,
+   "oov_byte_share": 0.5493309011659626,
+   "level": 3
+  },
+  "en": {
+   "spans": 781929,
+   "bytes": 3255008,
+   "oov_span_share": 0.1242836625831757,
+   "oov_byte_share": 0.23165872403385798,
+   "level": 5
+  },
+  "es": {
+   "spans": 844820,
+   "bytes": 3602627,
+   "oov_span_share": 0.18571411661655737,
+   "oov_byte_share": 0.35549808514731057,
+   "level": 5
+  },
+  "et": {
+   "spans": 782923,
+   "bytes": 3060525,
+   "oov_span_share": 0.24703706494763852,
+   "oov_byte_share": 0.48331675121098505,
+   "level": 3
+  },
+  "eu": {
+   "spans": 742045,
+   "bytes": 3009942,
+   "oov_span_share": 0.22800504012559886,
+   "oov_byte_share": 0.4347817997821885,
+   "level": 4
+  },
+  "fa": {
+   "spans": 811883,
+   "bytes": 4080109,
+   "oov_span_share": 0.1933098734669897,
+   "oov_byte_share": 0.3582112634735984,
+   "level": 4
+  },
+  "fi": {
+   "spans": 853893,
+   "bytes": 3408676,
+   "oov_span_share": 0.23773470446531356,
+   "oov_byte_share": 0.47873367841355413,
+   "level": 4
+  },
+  "fr": {
+   "spans": 956875,
+   "bytes": 4162885,
+   "oov_span_share": 0.19531286740692358,
+   "oov_byte_share": 0.36711247127893276,
+   "level": 5
+  },
+  "fy": {
+   "spans": 658255,
+   "bytes": 2664299,
+   "oov_span_share": 0.22554481166113435,
+   "oov_byte_share": 0.4271686473627772,
+   "level": 0
+  },
+  "ga": {
+   "spans": 581611,
+   "bytes": 2624692,
+   "oov_span_share": 0.2476208324808162,
+   "oov_byte_share": 0.44144493906332627,
+   "level": 2
+  },
+  "gd": {
+   "spans": 406826,
+   "bytes": 1852230,
+   "oov_span_share": 0.2599932157728365,
+   "oov_byte_share": 0.44642943910853405,
+   "level": 1
+  },
+  "gl": {
+   "spans": 646598,
+   "bytes": 2846092,
+   "oov_span_share": 0.20254934286836643,
+   "oov_byte_share": 0.3776919368734391,
+   "level": 3
+  },
+  "gom": {
+   "spans": 418391,
+   "bytes": 3538661,
+   "oov_span_share": 0.29693277341051794,
+   "oov_byte_share": 0.5079571058092313,
+   "level": 2
+  },
+  "gu": {
+   "spans": 395901,
+   "bytes": 3847075,
+   "oov_span_share": 0.38453552782134925,
+   "oov_byte_share": 0.5949291344722939,
+   "level": 1
+  },
+  "he": {
+   "spans": 710911,
+   "bytes": 3891400,
+   "oov_span_share": 0.3130434048706519,
+   "oov_byte_share": 0.5436775967518117,
+   "level": 3
+  },
+  "hi": {
+   "spans": 651469,
+   "bytes": 4787878,
+   "oov_span_share": 0.21972342505936585,
+   "oov_byte_share": 0.37008900393869687,
+   "level": 4
+  },
+  "hr": {
+   "spans": 767258,
+   "bytes": 2926438,
+   "oov_span_share": 0.20802129140393452,
+   "oov_byte_share": 0.4121358456936385,
+   "level": 4
+  },
+  "ht": {
+   "spans": 344178,
+   "bytes": 1244778,
+   "oov_span_share": 0.1652894723079337,
+   "oov_byte_share": 0.3104810657000686,
+   "level": 0
+  },
+  "hu": {
+   "spans": 794650,
+   "bytes": 3473168,
+   "oov_span_share": 0.28723463159881707,
+   "oov_byte_share": 0.5455998673257384,
+   "level": 4
+  },
+  "hy": {
+   "spans": 554144,
+   "bytes": 3625043,
+   "oov_span_share": 0.34920706531154355,
+   "oov_byte_share": 0.5909193353016778,
+   "level": 1
+  },
+  "id": {
+   "spans": 773512,
+   "bytes": 3213814,
+   "oov_span_share": 0.1657233501225579,
+   "oov_byte_share": 0.3000509674797608,
+   "level": 3
+  },
+  "ilo": {
+   "spans": 377504,
+   "bytes": 1471507,
+   "oov_span_share": 0.1851980376366873,
+   "oov_byte_share": 0.3728531362745811,
+   "level": 1
+  },
+  "is": {
+   "spans": 639680,
+   "bytes": 2680330,
+   "oov_span_share": 0.248650887943972,
+   "oov_byte_share": 0.4651986882212265,
+   "level": 2
+  },
+  "it": {
+   "spans": 754391,
+   "bytes": 3127322,
+   "oov_span_share": 0.202426858220737,
+   "oov_byte_share": 0.39112825606061674,
+   "level": 4
+  },
+  "ja": {
+   "spans": 967032,
+   "bytes": 3578973,
+   "oov_span_share": 0.2741884446429901,
+   "oov_byte_share": 0.5352638871542199,
+   "level": 5
+  },
+  "jv": {
+   "spans": 395873,
+   "bytes": 1676406,
+   "oov_span_share": 0.2637108365561683,
+   "oov_byte_share": 0.4582523565293849,
+   "level": 1
+  },
+  "ka": {
+   "spans": 415748,
+   "bytes": 3982969,
+   "oov_span_share": 0.3926368858058247,
+   "oov_byte_share": 0.6428864999953552,
+   "level": 3
+  },
+  "kk": {
+   "spans": 577779,
+   "bytes": 3719431,
+   "oov_span_share": 0.3049816625387908,
+   "oov_byte_share": 0.5112873447578407,
+   "level": 3
+  },
+  "km": {
+   "spans": 422255,
+   "bytes": 4006682,
+   "oov_span_share": 0.39199062178067756,
+   "oov_byte_share": 0.7006498144849029,
+   "level": 1
+  },
+  "kn": {
+   "spans": 606071,
+   "bytes": 4261519,
+   "oov_span_share": 0.29950781344099947,
+   "oov_byte_share": 0.6011696768218093,
+   "level": 1
+  },
+  "ko": {
+   "spans": 724665,
+   "bytes": 3267139,
+   "oov_span_share": 0.3437781595633845,
+   "oov_byte_share": 0.5688386689393993,
+   "level": 4
+  },
+  "ky": {
+   "spans": 422746,
+   "bytes": 2974379,
+   "oov_span_share": 0.32473873200456066,
+   "oov_byte_share": 0.5208290537285262,
+   "level": 1
+  },
+  "li": {
+   "spans": 604005,
+   "bytes": 2460770,
+   "oov_span_share": 0.24341520351652718,
+   "oov_byte_share": 0.45037285077435113,
+   "level": 1
+  },
+  "lo": {
+   "spans": 284734,
+   "bytes": 2495367,
+   "oov_span_share": 0.3457121383466674,
+   "oov_byte_share": 0.6212044160237753,
+   "level": 2
+  },
+  "lt": {
+   "spans": 939232,
+   "bytes": 3707070,
+   "oov_span_share": 0.23747380838812987,
+   "oov_byte_share": 0.4734539676887677,
+   "level": 3
+  },
+  "lv": {
+   "spans": 958264,
+   "bytes": 3787364,
+   "oov_span_share": 0.22572276533397895,
+   "oov_byte_share": 0.42585793179636283,
+   "level": 3
+  },
+  "mai": {
+   "spans": 229865,
+   "bytes": 1942159,
+   "oov_span_share": 0.29188001653144235,
+   "oov_byte_share": 0.4598475202081807,
+   "level": 1
+  },
+  "mg": {
+   "spans": 828453,
+   "bytes": 3453853,
+   "oov_span_share": 0.19669311355019536,
+   "oov_byte_share": 0.36799307903376316,
+   "level": 1
+  },
+  "min": {
+   "spans": 420047,
+   "bytes": 1635749,
+   "oov_span_share": 0.2072791854244882,
+   "oov_byte_share": 0.37558085011820275,
+   "level": 1
+  },
+  "mk": {
+   "spans": 550934,
+   "bytes": 3738738,
+   "oov_span_share": 0.262467010567509,
+   "oov_byte_share": 0.45301944131950406,
+   "level": 1
+  },
+  "ml": {
+   "spans": 568921,
+   "bytes": 5296029,
+   "oov_span_share": 0.31594896303704734,
+   "oov_byte_share": 0.622106676530661,
+   "level": 1
+  },
+  "mn": {
+   "spans": 525933,
+   "bytes": 3310633,
+   "oov_span_share": 0.2676044287009942,
+   "oov_byte_share": 0.4328619330502656,
+   "level": 1
+  },
+  "mr": {
+   "spans": 483345,
+   "bytes": 3837268,
+   "oov_span_share": 0.2822890481953884,
+   "oov_byte_share": 0.49612380474858675,
+   "level": 2
+  },
+  "ms": {
+   "spans": 659935,
+   "bytes": 2741804,
+   "oov_span_share": 0.17631281868668883,
+   "oov_byte_share": 0.31346296088268893,
+   "level": 3
+  },
+  "mt": {
+   "spans": 924747,
+   "bytes": 3724939,
+   "oov_span_share": 0.217555720645755,
+   "oov_byte_share": 0.41029477261238373,
+   "level": 2
+  },
+  "my": {
+   "spans": 409571,
+   "bytes": 4286880,
+   "oov_span_share": 0.42712740892299506,
+   "oov_byte_share": 0.7280339081103273,
+   "level": 1
+  },
+  "ne": {
+   "spans": 446605,
+   "bytes": 3700707,
+   "oov_span_share": 0.296255079992387,
+   "oov_byte_share": 0.4966880652804991,
+   "level": 1
+  },
+  "nl": {
+   "spans": 801261,
+   "bytes": 3229545,
+   "oov_span_share": 0.178439983975259,
+   "oov_byte_share": 0.35404770641065536,
+   "level": 4
+  },
+  "no": {
+   "spans": 754901,
+   "bytes": 2897943,
+   "oov_span_share": 0.1788366951428068,
+   "oov_byte_share": 0.36304889364628634,
+   "level": 1
+  },
+  "or": {
+   "spans": 324151,
+   "bytes": 3020925,
+   "oov_span_share": 0.3713300282892849,
+   "oov_byte_share": 0.5759533917591466,
+   "level": 1
+  },
+  "pa": {
+   "spans": 448759,
+   "bytes": 3584900,
+   "oov_span_share": 0.3044863724181576,
+   "oov_byte_share": 0.48077659069988005,
+   "level": 2
+  },
+  "pl": {
+   "spans": 713749,
+   "bytes": 2989730,
+   "oov_span_share": 0.2786806006032933,
+   "oov_byte_share": 0.5149297762674221,
+   "level": 4
+  },
+  "pt": {
+   "spans": 821704,
+   "bytes": 3539112,
+   "oov_span_share": 0.19360743041289807,
+   "oov_byte_share": 0.36666655364396494,
+   "level": 4
+  },
+  "qu": {
+   "spans": 284895,
+   "bytes": 1299361,
+   "oov_span_share": 0.30686393232594467,
+   "oov_byte_share": 0.5306939334026495,
+   "level": 1
+  },
+  "rm": {
+   "spans": 258665,
+   "bytes": 1104722,
+   "oov_span_share": 0.22263158912106393,
+   "oov_byte_share": 0.41180677129630805,
+   "level": 1
+  },
+  "ro": {
+   "spans": 725350,
+   "bytes": 3037493,
+   "oov_span_share": 0.2444006341766044,
+   "oov_byte_share": 0.4505126431567085,
+   "level": 3
+  },
+  "ru": {
+   "spans": 699558,
+   "bytes": 4522151,
+   "oov_span_share": 0.2812533056587159,
+   "oov_byte_share": 0.49654887685086146,
+   "level": 4
+  },
+  "scn": {
+   "spans": 264873,
+   "bytes": 1095406,
+   "oov_span_share": 0.2589693928788514,
+   "oov_byte_share": 0.487643850773138,
+   "level": 1
+  },
+  "sd": {
+   "spans": 546565,
+   "bytes": 2638388,
+   "oov_span_share": 0.20109044669892875,
+   "oov_byte_share": 0.34776120873806277,
+   "level": 1
+  },
+  "si": {
+   "spans": 422114,
+   "bytes": 4046016,
+   "oov_span_share": 0.37974812491412274,
+   "oov_byte_share": 0.5937445625523973,
+   "level": 0
+  },
+  "sk": {
+   "spans": 674239,
+   "bytes": 2766681,
+   "oov_span_share": 0.24047407521665165,
+   "oov_byte_share": 0.45849882946389553,
+   "level": 3
+  },
+  "sl": {
+   "spans": 739045,
+   "bytes": 2819438,
+   "oov_span_share": 0.21110487182783186,
+   "oov_byte_share": 0.41778219631004476,
+   "level": 3
+  },
+  "so": {
+   "spans": 446745,
+   "bytes": 1832497,
+   "oov_span_share": 0.23322477028282354,
+   "oov_byte_share": 0.43045800347831403,
+   "level": 1
+  },
+  "sr": {
+   "spans": 570496,
+   "bytes": 3717384,
+   "oov_span_share": 0.30405121157729414,
+   "oov_byte_share": 0.5209128247175971,
+   "level": 4
+  },
+  "su": {
+   "spans": 560499,
+   "bytes": 2336118,
+   "oov_span_share": 0.21229119052843984,
+   "oov_byte_share": 0.3812418721999488,
+   "level": 1
+  },
+  "sv": {
+   "spans": 787044,
+   "bytes": 3184525,
+   "oov_span_share": 0.19551384674808525,
+   "oov_byte_share": 0.3788907293866432,
+   "level": 4
+  },
+  "sw": {
+   "spans": 549410,
+   "bytes": 2008031,
+   "oov_span_share": 0.1853697602883093,
+   "oov_byte_share": 0.3655884794607255,
+   "level": 2
+  },
+  "ta": {
+   "spans": 520513,
+   "bytes": 5436569,
+   "oov_span_share": 0.33673318437771965,
+   "oov_byte_share": 0.6177122004705541,
+   "level": 3
+  },
+  "te": {
+   "spans": 468984,
+   "bytes": 4469135,
+   "oov_span_share": 0.3924249014891766,
+   "oov_byte_share": 0.6594117206126018,
+   "level": 1
+  },
+  "tg": {
+   "spans": 540612,
+   "bytes": 3586586,
+   "oov_span_share": 0.3033099524242895,
+   "oov_byte_share": 0.4989457941340316,
+   "level": 1
+  },
+  "th": {
+   "spans": 505621,
+   "bytes": 4063125,
+   "oov_span_share": 0.34073545204807554,
+   "oov_byte_share": 0.6251353330256884,
+   "level": 3
+  },
+  "tl": {
+   "spans": 492220,
+   "bytes": 2002056,
+   "oov_span_share": 0.1890171061720369,
+   "oov_byte_share": 0.36055235218195697,
+   "level": 3
+  },
+  "tr": {
+   "spans": 811228,
+   "bytes": 3202669,
+   "oov_span_share": 0.24298717499889058,
+   "oov_byte_share": 0.48398570067652946,
+   "level": 4
+  },
+  "tt": {
+   "spans": 705929,
+   "bytes": 4182716,
+   "oov_span_share": 0.25265147061531684,
+   "oov_byte_share": 0.43371746970150493,
+   "level": 1
+  },
+  "ug": {
+   "spans": 828273,
+   "bytes": 4522081,
+   "oov_span_share": 0.2709155073266906,
+   "oov_byte_share": 0.49910052473628846,
+   "level": 1
+  },
+  "uk": {
+   "spans": 614189,
+   "bytes": 4116742,
+   "oov_span_share": 0.32130988995244136,
+   "oov_byte_share": 0.5524424411342757,
+   "level": 3
+  },
+  "ur": {
+   "spans": 929159,
+   "bytes": 4730396,
+   "oov_span_share": 0.16626971271870583,
+   "oov_byte_share": 0.2787669362142197,
+   "level": 3
+  },
+  "uz": {
+   "spans": 980209,
+   "bytes": 4178287,
+   "oov_span_share": 0.260206751825376,
+   "oov_byte_share": 0.5002674541026023,
+   "level": 3
+  },
+  "vi": {
+   "spans": 819028,
+   "bytes": 3631932,
+   "oov_span_share": 0.11459681476091171,
+   "oov_byte_share": 0.1617662445221992,
+   "level": 4
+  },
+  "war": {
+   "spans": 312545,
+   "bytes": 1308079,
+   "oov_span_share": 0.16469948327440848,
+   "oov_byte_share": 0.29997194359056295,
+   "level": 1
+  },
+  "wuu": {
+   "spans": 315575,
+   "bytes": 908017,
+   "oov_span_share": 0.2819551612136576,
+   "oov_byte_share": 0.5608243017476545,
+   "level": 1
+  },
+  "yi": {
+   "spans": 443406,
+   "bytes": 2720153,
+   "oov_span_share": 0.27891368181756676,
+   "oov_byte_share": 0.4581540082488007,
+   "level": 1
+  },
+  "yo": {
+   "spans": 605257,
+   "bytes": 2551895,
+   "oov_span_share": 0.24480675151216755,
+   "oov_byte_share": 0.41178379204473536,
+   "level": 2
+  },
+  "zh": {
+   "spans": 1455240,
+   "bytes": 4074622,
+   "oov_span_share": 0.23178582226986613,
+   "oov_byte_share": 0.4558965224258839,
+   "level": 5
+  }
+ },
+ "sharing": {
+  "fanta_min1": {
+   "occurrence_share": 0.861024974444321,
+   "type_share": 0.945532199205221,
+   "per_language": {
+    "af": {
+     "occurrence_share": 0.9838558868945958,
+     "type_share": 0.991243961352657
+    },
+    "als": {
+     "occurrence_share": 0.9022393621715978,
+     "type_share": 0.9494967331802932
+    },
+    "am": {
+     "occurrence_share": 0.6742007186881461,
+     "type_share": 0.8785768686758786
+    },
+    "ar": {
+     "occurrence_share": 0.9826992771303833,
+     "type_share": 0.9886980108499096
+    },
+    "as": {
+     "occurrence_share": 0.8137210843665638,
+     "type_share": 0.9362592842673869
+    },
+    "az": {
+     "occurrence_share": 0.9039432568401962,
+     "type_share": 0.9543040043584854
+    },
+    "azb": {
+     "occurrence_share": 0.9206322238268231,
+     "type_share": 0.9444544961100054
+    },
+    "ba": {
+     "occurrence_share": 0.8890940353571607,
+     "type_share": 0.9423361261705273
+    },
+    "be": {
+     "occurrence_share": 0.8936215818966837,
+     "type_share": 0.9510317545172672
+    },
+    "bg": {
+     "occurrence_share": 0.9592121904665702,
+     "type_share": 0.9865494841421475
+    },
+    "bn": {
+     "occurrence_share": 0.9195506448264334,
+     "type_share": 0.9740111003435821
+    },
+    "bo": {
+     "occurrence_share": 0.17112430293218206,
+     "type_share": 0.501523726599913
+    },
+    "br": {
+     "occurrence_share": 0.9271552546636601,
+     "type_share": 0.9710109819121447
+    },
+    "bs": {
+     "occurrence_share": 0.9989129711382745,
+     "type_share": 0.9993761343012704
+    },
+    "ca": {
+     "occurrence_share": 0.9691666412294001,
+     "type_share": 0.9834950307619499
+    },
+    "ce": {
+     "occurrence_share": 0.8544955577492597,
+     "type_share": 0.8931567328918323
+    },
+    "ceb": {
+     "occurrence_share": 0.9722219064400613,
+     "type_share": 0.9881508859658659
+    },
+    "ckb": {
+     "occurrence_share": 0.7638996971884084,
+     "type_share": 0.8292866082603254
+    },
+    "cs": {
+     "occurrence_share": 0.9575397250754952,
+     "type_share": 0.9774753636790239
+    },
+    "cy": {
+     "occurrence_share": 0.8985771729044232,
+     "type_share": 0.9294188770497998
+    },
+    "da": {
+     "occurrence_share": 0.9879242310017183,
+     "type_share": 0.9924011344785145
+    },
+    "de": {
+     "occurrence_share": 0.9881003079579462,
+     "type_share": 0.9913645086354914
+    },
+    "dv": {
+     "occurrence_share": 0.2886761058259452,
+     "type_share": 0.6739319965126417
+    },
+    "el": {
+     "occurrence_share": 0.8204246112515317,
+     "type_share": 0.9371928884124006
+    },
+    "es": {
+     "occurrence_share": 0.9984213395355598,
+     "type_share": 0.998514268148983
+    },
+    "et": {
+     "occurrence_share": 0.9616089239913691,
+     "type_share": 0.9756743059856974
+    },
+    "eu": {
+     "occurrence_share": 0.918461041624844,
+     "type_share": 0.9670250465493423
+    },
+    "fa": {
+     "occurrence_share": 0.9933535693454953,
+     "type_share": 0.9940192424373754
+    },
+    "fi": {
+     "occurrence_share": 0.9458405605836904,
+     "type_share": 0.9747553702738695
+    },
+    "fr": {
+     "occurrence_share": 0.9937972817652292,
+     "type_share": 0.9948191897212724
+    },
+    "fy": {
+     "occurrence_share": 0.9528196959918711,
+     "type_share": 0.9799895076069849
+    },
+    "ga": {
+     "occurrence_share": 0.9438540923965704,
+     "type_share": 0.9655095017207841
+    },
+    "gd": {
+     "occurrence_share": 0.93884818006072,
+     "type_share": 0.9711749857503461
+    },
+    "gl": {
+     "occurrence_share": 0.9759381727207493,
+     "type_share": 0.9904801081271669
+    },
+    "gom": {
+     "occurrence_share": 0.9153887209891316,
+     "type_share": 0.9377669310555217
+    },
+    "gu": {
+     "occurrence_share": 0.3482473744474951,
+     "type_share": 0.8421660649819495
+    },
+    "he": {
+     "occurrence_share": 0.9217613874868182,
+     "type_share": 0.947584897700907
+    },
+    "hi": {
+     "occurrence_share": 0.9807269350770962,
+     "type_share": 0.9921376375913421
+    },
+    "hr": {
+     "occurrence_share": 0.9991426013573559,
+     "type_share": 0.998970310622962
+    },
+    "ht": {
+     "occurrence_share": 0.9342299914023857,
+     "type_share": 0.969073200120494
+    },
+    "hu": {
+     "occurrence_share": 0.9266824270523076,
+     "type_share": 0.9673147535062903
+    },
+    "hy": {
+     "occurrence_share": 0.5737273072625079,
+     "type_share": 0.8702844222301559
+    },
+    "id": {
+     "occurrence_share": 0.9999984503884102,
+     "type_share": 0.999945139346061
+    },
+    "ilo": {
+     "occurrence_share": 0.9369584935840125,
+     "type_share": 0.9777841070919966
+    },
+    "is": {
+     "occurrence_share": 0.9060094918470402,
+     "type_share": 0.956588579795022
+    },
+    "it": {
+     "occurrence_share": 0.9931708111593832,
+     "type_share": 0.9949655247893182
+    },
+    "ja": {
+     "occurrence_share": 0.9385738078853598,
+     "type_share": 0.9563322741715842
+    },
+    "jv": {
+     "occurrence_share": 0.9630845658491064,
+     "type_share": 0.9872638326585695
+    },
+    "ka": {
+     "occurrence_share": 0.5704764167755733,
+     "type_share": 0.8762727918541321
+    },
+    "kk": {
+     "occurrence_share": 0.9015033605849087,
+     "type_share": 0.9586058596899919
+    },
+    "km": {
+     "occurrence_share": 0.5512921884433365,
+     "type_share": 0.8852615908124203
+    },
+    "kn": {
+     "occurrence_share": 0.618987723414078,
+     "type_share": 0.8528610354223434
+    },
+    "ko": {
+     "occurrence_share": 0.791826572261908,
+     "type_share": 0.891465175027066
+    },
+    "ky": {
+     "occurrence_share": 0.9060862315388281,
+     "type_share": 0.9558017109015134
+    },
+    "li": {
+     "occurrence_share": 0.962762127965933,
+     "type_share": 0.9865707786013063
+    },
+    "lo": {
+     "occurrence_share": 0.3860159529356193,
+     "type_share": 0.7925083349676407
+    },
+    "lt": {
+     "occurrence_share": 0.9514583440963209,
+     "type_share": 0.9724652310453118
+    },
+    "lv": {
+     "occurrence_share": 0.9087203926885743,
+     "type_share": 0.9555251453985631
+    },
+    "mai": {
+     "occurrence_share": 0.891056201312265,
+     "type_share": 0.9413133402275078
+    },
+    "mg": {
+     "occurrence_share": 0.8924180543409336,
+     "type_share": 0.9818283335871275
+    },
+    "min": {
+     "occurrence_share": 0.9716439425791339,
+     "type_share": 0.9855169526998744
+    },
+    "mk": {
+     "occurrence_share": 0.9579703296811475,
+     "type_share": 0.9835096453018046
+    },
+    "ml": {
+     "occurrence_share": 0.5171145845913493,
+     "type_share": 0.8917423068408236
+    },
+    "mn": {
+     "occurrence_share": 0.7772299975856134,
+     "type_share": 0.8874663935475612
+    },
+    "mr": {
+     "occurrence_share": 0.9703201480533407,
+     "type_share": 0.9809066272480906
+    },
+    "ms": {
+     "occurrence_share": 0.9963317267007616,
+     "type_share": 0.997699793571218
+    },
+    "mt": {
+     "occurrence_share": 0.9143778772546413,
+     "type_share": 0.9629211580788983
+    },
+    "my": {
+     "occurrence_share": 0.44657591462375124,
+     "type_share": 0.8600995546240503
+    },
+    "ne": {
+     "occurrence_share": 0.9380297553898236,
+     "type_share": 0.9714285714285714
+    },
+    "nl": {
+     "occurrence_share": 0.9963116223392943,
+     "type_share": 0.9963247394404827
+    },
+    "no": {
+     "occurrence_share": 0.9910307680146863,
+     "type_share": 0.9928937067148449
+    },
+    "or": {
+     "occurrence_share": 0.5063793035763358,
+     "type_share": 0.8326359832635983
+    },
+    "pa": {
+     "occurrence_share": 0.4105114091465407,
+     "type_share": 0.8573331557213267
+    },
+    "pl": {
+     "occurrence_share": 0.9188875788835776,
+     "type_share": 0.9646698311602475
+    },
+    "pt": {
+     "occurrence_share": 0.9829584555760803,
+     "type_share": 0.989877040491838
+    },
+    "qu": {
+     "occurrence_share": 0.8792379640554816,
+     "type_share": 0.9576708651662192
+    },
+    "rm": {
+     "occurrence_share": 0.9329762579695442,
+     "type_share": 0.9610667936659126
+    },
+    "ro": {
+     "occurrence_share": 0.9540317548360258,
+     "type_share": 0.9808570932855243
+    },
+    "ru": {
+     "occurrence_share": 0.9982438519903343,
+     "type_share": 0.9989643618641486
+    },
+    "scn": {
+     "occurrence_share": 0.9440337478792943,
+     "type_share": 0.970304114490161
+    },
+    "sd": {
+     "occurrence_share": 0.813690868784581,
+     "type_share": 0.9268693508627773
+    },
+    "si": {
+     "occurrence_share": 0.4910872861578889,
+     "type_share": 0.8824467479211755
+    },
+    "sk": {
+     "occurrence_share": 0.9726968455503006,
+     "type_share": 0.987257314738857
+    },
+    "sl": {
+     "occurrence_share": 0.98219985626787,
+     "type_share": 0.9874270318814549
+    },
+    "so": {
+     "occurrence_share": 0.8668702361386413,
+     "type_share": 0.9158233670653174
+    },
+    "sr": {
+     "occurrence_share": 0.9642475745272469,
+     "type_share": 0.9855603296471085
+    },
+    "su": {
+     "occurrence_share": 0.95178138660506,
+     "type_share": 0.989933489124573
+    },
+    "sv": {
+     "occurrence_share": 0.9755103716876775,
+     "type_share": 0.9851967276977016
+    },
+    "sw": {
+     "occurrence_share": 0.92179700870933,
+     "type_share": 0.9420115049174244
+    },
+    "ta": {
+     "occurrence_share": 0.6127204632153378,
+     "type_share": 0.8886243099902587
+    },
+    "te": {
+     "occurrence_share": 0.5370617983245772,
+     "type_share": 0.8761750029012417
+    },
+    "tg": {
+     "occurrence_share": 0.880588574205008,
+     "type_share": 0.9518933853404843
+    },
+    "th": {
+     "occurrence_share": 0.7526084634815112,
+     "type_share": 0.9149225617413144
+    },
+    "tl": {
+     "occurrence_share": 0.9869407939235737,
+     "type_share": 0.9905061219144896
+    },
+    "tr": {
+     "occurrence_share": 0.9734037875950563,
+     "type_share": 0.9850973428879447
+    },
+    "tt": {
+     "occurrence_share": 0.9508505899635123,
+     "type_share": 0.9768781370854933
+    },
+    "ug": {
+     "occurrence_share": 0.7993445728545856,
+     "type_share": 0.9368203003625065
+    },
+    "uk": {
+     "occurrence_share": 0.926603237662051,
+     "type_share": 0.9724424903823506
+    },
+    "ur": {
+     "occurrence_share": 0.9115362968394203,
+     "type_share": 0.9549262429429977
+    },
+    "uz": {
+     "occurrence_share": 0.950505549181413,
+     "type_share": 0.9630480566724104
+    },
+    "vi": {
+     "occurrence_share": 0.5871740419487844,
+     "type_share": 0.8913337040273255
+    },
+    "war": {
+     "occurrence_share": 0.9871489912628463,
+     "type_share": 0.9907947911989223
+    },
+    "wuu": {
+     "occurrence_share": 0.9969284677202258,
+     "type_share": 0.9944569903510573
+    },
+    "yi": {
+     "occurrence_share": 0.7984981265677094,
+     "type_share": 0.8880516684607105
+    },
+    "yo": {
+     "occurrence_share": 0.8019125503734527,
+     "type_share": 0.9491418247515808
+    },
+    "zh": {
+     "occurrence_share": 0.997588412932404,
+     "type_share": 0.9953676518562015
+    },
+    "en": {
+     "occurrence_share": 0.9999415843492788,
+     "type_share": 0.9996849566815437
+    }
+   }
+  },
+  "bpe_min1": {
+   "occurrence_share": 0.9086976752858217,
+   "type_share": 0.97603921167811,
+   "per_language": {
+    "af": {
+     "occurrence_share": 0.9862298379752844,
+     "type_share": 0.9955298781259225
+    },
+    "als": {
+     "occurrence_share": 0.9075677877814375,
+     "type_share": 0.9695827725437416
+    },
+    "am": {
+     "occurrence_share": 0.516931004880455,
+     "type_share": 0.8780958259393565
+    },
+    "ar": {
+     "occurrence_share": 0.9877997544673305,
+     "type_share": 0.9942989488686976
+    },
+    "as": {
+     "occurrence_share": 0.9606849996792098,
+     "type_share": 0.9913987302887569
+    },
+    "az": {
+     "occurrence_share": 0.8663230649225632,
+     "type_share": 0.9596149330828833
+    },
+    "azb": {
+     "occurrence_share": 0.9780428536152828,
+     "type_share": 0.9928095175839979
+    },
+    "ba": {
+     "occurrence_share": 0.8516743703424206,
+     "type_share": 0.9709670608108109
+    },
+    "be": {
+     "occurrence_share": 0.9292457709279677,
+     "type_share": 0.9663636363636363
+    },
+    "bg": {
+     "occurrence_share": 0.9654103673969566,
+     "type_share": 0.9913990505445406
+    },
+    "bn": {
+     "occurrence_share": 0.9869292928727865,
+     "type_share": 0.9972499140598143
+    },
+    "bo": {
+     "occurrence_share": 0.7493379509018525,
+     "type_share": 0.8907826086956522
+    },
+    "br": {
+     "occurrence_share": 0.9794142831675818,
+     "type_share": 0.9982849862798903
+    },
+    "bs": {
+     "occurrence_share": 0.999617482293132,
+     "type_share": 0.9998422588532219
+    },
+    "ca": {
+     "occurrence_share": 0.9748237719515294,
+     "type_share": 0.9907816643515596
+    },
+    "ce": {
+     "occurrence_share": 0.9404607475216382,
+     "type_share": 0.9936944683290341
+    },
+    "ceb": {
+     "occurrence_share": 0.9819623564000877,
+     "type_share": 0.9976903591119058
+    },
+    "ckb": {
+     "occurrence_share": 0.779167897425799,
+     "type_share": 0.8912051125989044
+    },
+    "cs": {
+     "occurrence_share": 0.9608400109156764,
+     "type_share": 0.9866790083708951
+    },
+    "cy": {
+     "occurrence_share": 0.9218346872933086,
+     "type_share": 0.9577015163607342
+    },
+    "da": {
+     "occurrence_share": 0.9872642049879825,
+     "type_share": 0.994747686962143
+    },
+    "de": {
+     "occurrence_share": 0.9930363828514783,
+     "type_share": 0.9965649852518389
+    },
+    "dv": {
+     "occurrence_share": 0.921097900527773,
+     "type_share": 0.9894962998328957
+    },
+    "el": {
+     "occurrence_share": 0.8685998638551129,
+     "type_share": 0.9468723775095217
+    },
+    "es": {
+     "occurrence_share": 0.9995619490222114,
+     "type_share": 0.9995749449360485
+    },
+    "et": {
+     "occurrence_share": 0.9468499652985677,
+     "type_share": 0.9813116126822213
+    },
+    "eu": {
+     "occurrence_share": 0.9270565431219062,
+     "type_share": 0.9736235700765369
+    },
+    "fa": {
+     "occurrence_share": 0.9972055565014567,
+     "type_share": 0.9981875849569551
+    },
+    "fi": {
+     "occurrence_share": 0.9231736842538684,
+     "type_share": 0.9773786563805851
+    },
+    "fr": {
+     "occurrence_share": 0.9974002594445768,
+     "type_share": 0.9985495315378886
+    },
+    "fy": {
+     "occurrence_share": 0.9677698510387098,
+     "type_share": 0.9933199076575471
+    },
+    "ga": {
+     "occurrence_share": 0.9551039609618149,
+     "type_share": 0.9775048023455667
+    },
+    "gd": {
+     "occurrence_share": 0.9655304741587576,
+     "type_share": 0.9879213038662377
+    },
+    "gl": {
+     "occurrence_share": 0.9769889354601617,
+     "type_share": 0.9946261387967589
+    },
+    "gom": {
+     "occurrence_share": 1.0,
+     "type_share": 1.0
+    },
+    "gu": {
+     "occurrence_share": 0.7487236544944326,
+     "type_share": 0.9525010084711577
+    },
+    "he": {
+     "occurrence_share": 0.9494097733131244,
+     "type_share": 0.9758099665843383
+    },
+    "hi": {
+     "occurrence_share": 0.9981333091236906,
+     "type_share": 0.9994330147416167
+    },
+    "hr": {
+     "occurrence_share": 0.9989696178411377,
+     "type_share": 0.9992810927390366
+    },
+    "ht": {
+     "occurrence_share": 0.9509695642429136,
+     "type_share": 0.9897932478408793
+    },
+    "hu": {
+     "occurrence_share": 0.911392728731816,
+     "type_share": 0.9693374928166817
+    },
+    "hy": {
+     "occurrence_share": 0.4989945573481213,
+     "type_share": 0.8824786324786325
+    },
+    "id": {
+     "occurrence_share": 0.9999769721439702,
+     "type_share": 0.999795793342863
+    },
+    "ilo": {
+     "occurrence_share": 0.9806821457875945,
+     "type_share": 0.9993659650012681
+    },
+    "is": {
+     "occurrence_share": 0.91647092516436,
+     "type_share": 0.9709957784951577
+    },
+    "it": {
+     "occurrence_share": 0.9947103741555717,
+     "type_share": 0.9976634556261529
+    },
+    "ja": {
+     "occurrence_share": 0.8970388492850213,
+     "type_share": 0.948470514033428
+    },
+    "jv": {
+     "occurrence_share": 0.9783032939714108,
+     "type_share": 0.9961100305640456
+    },
+    "ka": {
+     "occurrence_share": 0.5831051399714061,
+     "type_share": 0.9002659574468085
+    },
+    "kk": {
+     "occurrence_share": 0.8977532603773478,
+     "type_share": 0.9724928707224335
+    },
+    "km": {
+     "occurrence_share": 0.7257047283568316,
+     "type_share": 0.9571372702385608
+    },
+    "kn": {
+     "occurrence_share": 0.8683236780043762,
+     "type_share": 0.9571016967239355
+    },
+    "ko": {
+     "occurrence_share": 0.7637275841135782,
+     "type_share": 0.9094937082767177
+    },
+    "ky": {
+     "occurrence_share": 0.9248849683595535,
+     "type_share": 0.9751419064396164
+    },
+    "li": {
+     "occurrence_share": 0.9945583405954438,
+     "type_share": 0.9996244836650394
+    },
+    "lo": {
+     "occurrence_share": 0.4336668569577091,
+     "type_share": 0.8878326996197718
+    },
+    "lt": {
+     "occurrence_share": 0.9157994739078337,
+     "type_share": 0.9736759390224736
+    },
+    "lv": {
+     "occurrence_share": 0.8741204209580049,
+     "type_share": 0.9639319073227932
+    },
+    "mai": {
+     "occurrence_share": 0.9959601711348457,
+     "type_share": 0.9989778534923339
+    },
+    "mg": {
+     "occurrence_share": 0.9216238428131962,
+     "type_share": 0.9886371860751249
+    },
+    "min": {
+     "occurrence_share": 0.9982590403728749,
+     "type_share": 0.9996986136226642
+    },
+    "mk": {
+     "occurrence_share": 0.9699336426940837,
+     "type_share": 0.9916967114607232
+    },
+    "ml": {
+     "occurrence_share": 0.7703539335042123,
+     "type_share": 0.9600173837461973
+    },
+    "mn": {
+     "occurrence_share": 0.8328360522978012,
+     "type_share": 0.9350627615062761
+    },
+    "mr": {
+     "occurrence_share": 0.9993396530430911,
+     "type_share": 0.9991067440821796
+    },
+    "ms": {
+     "occurrence_share": 0.996488946873141,
+     "type_share": 0.9985415009281358
+    },
+    "mt": {
+     "occurrence_share": 0.9037511433135085,
+     "type_share": 0.9726217362019097
+    },
+    "my": {
+     "occurrence_share": 0.6985155773855167,
+     "type_share": 0.9449174274284542
+    },
+    "ne": {
+     "occurrence_share": 0.9960460576055651,
+     "type_share": 0.9982169390787519
+    },
+    "nl": {
+     "occurrence_share": 0.9968091661455506,
+     "type_share": 0.9982599754814727
+    },
+    "no": {
+     "occurrence_share": 0.9904321070956249,
+     "type_share": 0.9968913259358404
+    },
+    "or": {
+     "occurrence_share": 0.6121930734532715,
+     "type_share": 0.9440785801986828
+    },
+    "pa": {
+     "occurrence_share": 0.7137487511834335,
+     "type_share": 0.9609542447115833
+    },
+    "pl": {
+     "occurrence_share": 0.915602883714579,
+     "type_share": 0.9694165490912109
+    },
+    "pt": {
+     "occurrence_share": 0.9887089193926718,
+     "type_share": 0.9956480455768317
+    },
+    "qu": {
+     "occurrence_share": 0.9898329780053782,
+     "type_share": 0.9996975013612439
+    },
+    "rm": {
+     "occurrence_share": 0.9864510139494048,
+     "type_share": 0.9986414068986339
+    },
+    "ro": {
+     "occurrence_share": 0.9631549729695036,
+     "type_share": 0.9888751545117429
+    },
+    "ru": {
+     "occurrence_share": 0.9997707699236247,
+     "type_share": 0.9997274090227614
+    },
+    "scn": {
+     "occurrence_share": 1.0,
+     "type_share": 1.0
+    },
+    "sd": {
+     "occurrence_share": 0.7632044963188562,
+     "type_share": 0.9530853295065681
+    },
+    "si": {
+     "occurrence_share": 0.7210292370100433,
+     "type_share": 0.9529320987654321
+    },
+    "sk": {
+     "occurrence_share": 0.9655396676462082,
+     "type_share": 0.9886071158213474
+    },
+    "sl": {
+     "occurrence_share": 0.9798894194944788,
+     "type_share": 0.9913307325530992
+    },
+    "so": {
+     "occurrence_share": 0.8751750669588507,
+     "type_share": 0.9499500926850135
+    },
+    "sr": {
+     "occurrence_share": 0.9792345818858529,
+     "type_share": 0.9931341790569727
+    },
+    "su": {
+     "occurrence_share": 0.9699863230806277,
+     "type_share": 0.9979474365267056
+    },
+    "sv": {
+     "occurrence_share": 0.9774134602123845,
+     "type_share": 0.9913931557056377
+    },
+    "sw": {
+     "occurrence_share": 0.884288887641731,
+     "type_share": 0.9594169589935889
+    },
+    "ta": {
+     "occurrence_share": 0.9011359469913425,
+     "type_share": 0.9744091279543602
+    },
+    "te": {
+     "occurrence_share": 0.8232677866615804,
+     "type_share": 0.9655575539568345
+    },
+    "tg": {
+     "occurrence_share": 0.9160903949160488,
+     "type_share": 0.9693940585163138
+    },
+    "th": {
+     "occurrence_share": 0.8329175440688384,
+     "type_share": 0.9487858719646799
+    },
+    "tl": {
+     "occurrence_share": 0.9902256594593614,
+     "type_share": 0.9957266942263923
+    },
+    "tr": {
+     "occurrence_share": 0.9647765182838365,
+     "type_share": 0.9860442304262529
+    },
+    "tt": {
+     "occurrence_share": 0.9497468070367154,
+     "type_share": 0.985348192566612
+    },
+    "ug": {
+     "occurrence_share": 0.7736929635161173,
+     "type_share": 0.9583238442268276
+    },
+    "uk": {
+     "occurrence_share": 0.9496924584258236,
+     "type_share": 0.9836171241338562
+    },
+    "ur": {
+     "occurrence_share": 0.9286411126583228,
+     "type_share": 0.973121785119177
+    },
+    "uz": {
+     "occurrence_share": 0.9282441065916222,
+     "type_share": 0.9727349178949232
+    },
+    "vi": {
+     "occurrence_share": 0.6536078466694795,
+     "type_share": 0.9442448127970325
+    },
+    "war": {
+     "occurrence_share": 0.9999701650415656,
+     "type_share": 0.9999224986437263
+    },
+    "wuu": {
+     "occurrence_share": 0.9999473339455762,
+     "type_share": 0.9994200881466018
+    },
+    "yi": {
+     "occurrence_share": 0.905895528333221,
+     "type_share": 0.9745087626128518
+    },
+    "yo": {
+     "occurrence_share": 0.9064736160309982,
+     "type_share": 0.9922161751677003
+    },
+    "zh": {
+     "occurrence_share": 0.9944079201540102,
+     "type_share": 0.993993688282602
+    },
+    "en": {
+     "occurrence_share": 0.9999856682566216,
+     "type_share": 0.9999579867238048
+    }
+   }
+  },
+  "fanta_min2": {
+   "occurrence_share": 0.8268021422656368,
+   "type_share": 0.9445382586409183,
+   "per_language": {
+    "af": {
+     "occurrence_share": 0.9773590538523367,
+     "type_share": 0.9911875531785584
+    },
+    "als": {
+     "occurrence_share": 0.8646952036782545,
+     "type_share": 0.9489968791796701
+    },
+    "am": {
+     "occurrence_share": 0.6013571290651808,
+     "type_share": 0.8769027134348114
+    },
+    "ar": {
+     "occurrence_share": 0.9781679646286542,
+     "type_share": 0.9885801294251998
+    },
+    "as": {
+     "occurrence_share": 0.7828183072364999,
+     "type_share": 0.9351737398708968
+    },
+    "az": {
+     "occurrence_share": 0.8505602731724851,
+     "type_share": 0.9539180001373532
+    },
+    "azb": {
+     "occurrence_share": 0.8977513406335902,
+     "type_share": 0.9432637220476806
+    },
+    "ba": {
+     "occurrence_share": 0.8656006861979535,
+     "type_share": 0.941255230125523
+    },
+    "be": {
+     "occurrence_share": 0.8654264256557508,
+     "type_share": 0.9504006930907516
+    },
+    "bg": {
+     "occurrence_share": 0.9503183603162072,
+     "type_share": 0.9864302235929067
+    },
+    "bn": {
+     "occurrence_share": 0.9034107262150893,
+     "type_share": 0.9737170349251604
+    },
+    "bo": {
+     "occurrence_share": 0.12181046115376112,
+     "type_share": 0.4757326007326007
+    },
+    "br": {
+     "occurrence_share": 0.9017871378255765,
+     "type_share": 0.9707392615535089
+    },
+    "bs": {
+     "occurrence_share": 0.998444334275199,
+     "type_share": 0.9993720385910829
+    },
+    "ca": {
+     "occurrence_share": 0.9596619788304148,
+     "type_share": 0.983381976294002
+    },
+    "ce": {
+     "occurrence_share": 0.8258874782058128,
+     "type_share": 0.8911625815156285
+    },
+    "ceb": {
+     "occurrence_share": 0.9634058676411125,
+     "type_share": 0.9880443128222003
+    },
+    "ckb": {
+     "occurrence_share": 0.7205131999102664,
+     "type_share": 0.8241814900747615
+    },
+    "cs": {
+     "occurrence_share": 0.9379599000877608,
+     "type_share": 0.9773076468502541
+    },
+    "cy": {
+     "occurrence_share": 0.8418550492975699,
+     "type_share": 0.9288435166844431
+    },
+    "da": {
+     "occurrence_share": 0.9831623605840142,
+     "type_share": 0.9923557278208441
+    },
+    "de": {
+     "occurrence_share": 0.983099767943253,
+     "type_share": 0.9913109756097561
+    },
+    "dv": {
+     "occurrence_share": 0.13259191385154312,
+     "type_share": 0.6623493975903615
+    },
+    "el": {
+     "occurrence_share": 0.7806096403729373,
+     "type_share": 0.9364491050442958
+    },
+    "es": {
+     "occurrence_share": 0.9979762102206975,
+     "type_share": 0.9985048463600742
+    },
+    "et": {
+     "occurrence_share": 0.9380240652401322,
+     "type_share": 0.9754963131026659
+    },
+    "eu": {
+     "occurrence_share": 0.8740155356564894,
+     "type_share": 0.9668057319064031
+    },
+    "fa": {
+     "occurrence_share": 0.9921098995113322,
+     "type_share": 0.9939510826685368
+    },
+    "fi": {
+     "occurrence_share": 0.9148457164390378,
+     "type_share": 0.9745817058240541
+    },
+    "fr": {
+     "occurrence_share": 0.9921195141027037,
+     "type_share": 0.9947875944748501
+    },
+    "fy": {
+     "occurrence_share": 0.9299004406724335,
+     "type_share": 0.9798323136188534
+    },
+    "ga": {
+     "occurrence_share": 0.9270953881579338,
+     "type_share": 0.9652127980682161
+    },
+    "gd": {
+     "occurrence_share": 0.9231834834057965,
+     "type_share": 0.9709096885528803
+    },
+    "gl": {
+     "occurrence_share": 0.9693402229487456,
+     "type_share": 0.9904193033295878
+    },
+    "gom": {
+     "occurrence_share": 0.9015521292333494,
+     "type_share": 0.9368029739776952
+    },
+    "gu": {
+     "occurrence_share": 0.21721256931608132,
+     "type_share": 0.8399003954885015
+    },
+    "he": {
+     "occurrence_share": 0.8871449373388428,
+     "type_share": 0.946952716405166
+    },
+    "hi": {
+     "occurrence_share": 0.9786624675483073,
+     "type_share": 0.992064233031463
+    },
+    "hr": {
+     "occurrence_share": 0.9987673307149955,
+     "type_share": 0.9989638498733594
+    },
+    "ht": {
+     "occurrence_share": 0.9095404973237967,
+     "type_share": 0.9687848383500557
+    },
+    "hu": {
+     "occurrence_share": 0.8816466356772964,
+     "type_share": 0.967078937795562
+    },
+    "hy": {
+     "occurrence_share": 0.4694292444955575,
+     "type_share": 0.8684305907937658
+    },
+    "id": {
+     "occurrence_share": 0.9999978007477458,
+     "type_share": 0.9999447544334568
+    },
+    "ilo": {
+     "occurrence_share": 0.9099788769991412,
+     "type_share": 0.9775969363331738
+    },
+    "is": {
+     "occurrence_share": 0.86230587518098,
+     "type_share": 0.9562135420512442
+    },
+    "it": {
+     "occurrence_share": 0.9906109401170377,
+     "type_share": 0.9949328045825072
+    },
+    "ja": {
+     "occurrence_share": 0.908268085106383,
+     "type_share": 0.9556763730187984
+    },
+    "jv": {
+     "occurrence_share": 0.9449475569199284,
+     "type_share": 0.9871336059986366
+    },
+    "ka": {
+     "occurrence_share": 0.4631034943641683,
+     "type_share": 0.8747753145596165
+    },
+    "kk": {
+     "occurrence_share": 0.8769949868763139,
+     "type_share": 0.9581104361229485
+    },
+    "km": {
+     "occurrence_share": 0.4704127322710848,
+     "type_share": 0.8834269662921348
+    },
+    "kn": {
+     "occurrence_share": 0.5158873861606007,
+     "type_share": 0.8505680163122633
+    },
+    "ko": {
+     "occurrence_share": 0.7199195364575671,
+     "type_share": 0.889845252266276
+    },
+    "ky": {
+     "occurrence_share": 0.8829761229211227,
+     "type_share": 0.9551524593812597
+    },
+    "li": {
+     "occurrence_share": 0.9467894498209847,
+     "type_share": 0.986462494451842
+    },
+    "lo": {
+     "occurrence_share": 0.3042547367780785,
+     "type_share": 0.7887380191693291
+    },
+    "lt": {
+     "occurrence_share": 0.9235419864788187,
+     "type_share": 0.9722692872472608
+    },
+    "lv": {
+     "occurrence_share": 0.8679462706705637,
+     "type_share": 0.9552161681116151
+    },
+    "mai": {
+     "occurrence_share": 0.8776258039583736,
+     "type_share": 0.940231700895208
+    },
+    "mg": {
+     "occurrence_share": 0.860356889997601,
+     "type_share": 0.9816720421850202
+    },
+    "min": {
+     "occurrence_share": 0.9563436286295542,
+     "type_share": 0.9853934481594057
+    },
+    "mk": {
+     "occurrence_share": 0.9500882617692101,
+     "type_share": 0.9833555782366334
+    },
+    "ml": {
+     "occurrence_share": 0.3986457730005792,
+     "type_share": 0.8905183029217508
+    },
+    "mn": {
+     "occurrence_share": 0.7300729481561637,
+     "type_share": 0.8856213402732596
+    },
+    "mr": {
+     "occurrence_share": 0.9657092614302462,
+     "type_share": 0.9806901706739753
+    },
+    "ms": {
+     "occurrence_share": 0.9948156082950267,
+     "type_share": 0.997681745229745
+    },
+    "mt": {
+     "occurrence_share": 0.8771139541803035,
+     "type_share": 0.9626662120695534
+    },
+    "my": {
+     "occurrence_share": 0.37373518148759055,
+     "type_share": 0.8577706751897722
+    },
+    "ne": {
+     "occurrence_share": 0.9304809971160161,
+     "type_share": 0.9710493046776233
+    },
+    "nl": {
+     "occurrence_share": 0.9949764651114674,
+     "type_share": 0.9963030403354853
+    },
+    "no": {
+     "occurrence_share": 0.9872274637096867,
+     "type_share": 0.9928506513177825
+    },
+    "or": {
+     "occurrence_share": 0.40123453115792357,
+     "type_share": 0.8298906439854192
+    },
+    "pa": {
+     "occurrence_share": 0.34293744353061756,
+     "type_share": 0.855640921957137
+    },
+    "pl": {
+     "occurrence_share": 0.881189132902587,
+     "type_share": 0.9644240077444337
+    },
+    "pt": {
+     "occurrence_share": 0.9780404846962092,
+     "type_share": 0.9898144197952219
+    },
+    "qu": {
+     "occurrence_share": 0.8061912811677123,
+     "type_share": 0.9570545721168954
+    },
+    "rm": {
+     "occurrence_share": 0.9117234783975686,
+     "type_share": 0.9606308692511437
+    },
+    "ro": {
+     "occurrence_share": 0.935495268526484,
+     "type_share": 0.980719944082013
+    },
+    "ru": {
+     "occurrence_share": 0.9978047822433485,
+     "type_share": 0.9989559022233141
+    },
+    "scn": {
+     "occurrence_share": 0.9176561422446103,
+     "type_share": 0.9699275362318841
+    },
+    "sd": {
+     "occurrence_share": 0.7619865418373317,
+     "type_share": 0.9253856472166331
+    },
+    "si": {
+     "occurrence_share": 0.3800535070373386,
+     "type_share": 0.8809688581314878
+    },
+    "sk": {
+     "occurrence_share": 0.9603615147786743,
+     "type_share": 0.9871703100049557
+    },
+    "sl": {
+     "occurrence_share": 0.9736965497314656,
+     "type_share": 0.9873467773823645
+    },
+    "so": {
+     "occurrence_share": 0.8060493680145621,
+     "type_share": 0.9147250698974837
+    },
+    "sr": {
+     "occurrence_share": 0.9563738175291507,
+     "type_share": 0.9854382724818866
+    },
+    "su": {
+     "occurrence_share": 0.9306951321542163,
+     "type_share": 0.9898666988358767
+    },
+    "sv": {
+     "occurrence_share": 0.9663809794309527,
+     "type_share": 0.9851113847531624
+    },
+    "sw": {
+     "occurrence_share": 0.8825753509219249,
+     "type_share": 0.9414080809974689
+    },
+    "ta": {
+     "occurrence_share": 0.51620676928421,
+     "type_share": 0.8873069762348045
+    },
+    "te": {
+     "occurrence_share": 0.3898517542033812,
+     "type_share": 0.8746770025839793
+    },
+    "tg": {
+     "occurrence_share": 0.8544031906662652,
+     "type_share": 0.9513797634691196
+    },
+    "th": {
+     "occurrence_share": 0.7206451263219941,
+     "type_share": 0.9138406104281476
+    },
+    "tl": {
+     "occurrence_share": 0.9825292826382023,
+     "type_share": 0.9904429211705774
+    },
+    "tr": {
+     "occurrence_share": 0.9569434119439656,
+     "type_share": 0.9849811465456637
+    },
+    "tt": {
+     "occurrence_share": 0.9407786702721714,
+     "type_share": 0.9766261853269007
+    },
+    "ug": {
+     "occurrence_share": 0.7431354468080597,
+     "type_share": 0.9358502471342939
+    },
+    "uk": {
+     "occurrence_share": 0.9059217485424713,
+     "type_share": 0.9721737751704456
+    },
+    "ur": {
+     "occurrence_share": 0.8987120632114765,
+     "type_share": 0.9544240861799098
+    },
+    "uz": {
+     "occurrence_share": 0.923876203121222,
+     "type_share": 0.9627365169262453
+    },
+    "vi": {
+     "occurrence_share": 0.5079979160880305,
+     "type_share": 0.890217478533023
+    },
+    "war": {
+     "occurrence_share": 0.9834943718513854,
+     "type_share": 0.9907103206072279
+    },
+    "wuu": {
+     "occurrence_share": 0.99377604492694,
+     "type_share": 0.9942735949098621
+    },
+    "yi": {
+     "occurrence_share": 0.7431590948956324,
+     "type_share": 0.8855885588558856
+    },
+    "yo": {
+     "occurrence_share": 0.744781066956811,
+     "type_share": 0.9484809663250366
+    },
+    "zh": {
+     "occurrence_share": 0.9952974256196113,
+     "type_share": 0.995317240469595
+    },
+    "en": {
+     "occurrence_share": 0.999925405421534,
+     "type_share": 0.9996832603072375
+    }
+   }
+  },
+  "bpe_min2": {
+   "occurrence_share": 0.898367222413018,
+   "type_share": 0.9757126992996844,
+   "per_language": {
+    "af": {
+     "occurrence_share": 0.9833175082885748,
+     "type_share": 0.995499702810563
+    },
+    "als": {
+     "occurrence_share": 0.8944926342522286,
+     "type_share": 0.9693733738074588
+    },
+    "am": {
+     "occurrence_share": 0.48442791408713787,
+     "type_share": 0.8764370063345586
+    },
+    "ar": {
+     "occurrence_share": 0.9866917594850972,
+     "type_share": 0.9942449493435646
+    },
+    "as": {
+     "occurrence_share": 0.9586510763978491,
+     "type_share": 0.9912627418348242
+    },
+    "az": {
+     "occurrence_share": 0.8480176305255089,
+     "type_share": 0.9593611189868633
+    },
+    "azb": {
+     "occurrence_share": 0.976051587787381,
+     "type_share": 0.99267740647051
+    },
+    "ba": {
+     "occurrence_share": 0.8338745007994253,
+     "type_share": 0.9704713840867605
+    },
+    "be": {
+     "occurrence_share": 0.9163805660131071,
+     "type_share": 0.9660750540310433
+    },
+    "bg": {
+     "occurrence_share": 0.9598262291467101,
+     "type_share": 0.9913415045541437
+    },
+    "bn": {
+     "occurrence_share": 0.9864260031620129,
+     "type_share": 0.9972886540600667
+    },
+    "bo": {
+     "occurrence_share": 0.7440290747685374,
+     "type_share": 0.8852218555188852
+    },
+    "br": {
+     "occurrence_share": 0.9744638736679542,
+     "type_share": 0.9982700672202451
+    },
+    "bs": {
+     "occurrence_share": 0.9995410507864317,
+     "type_share": 0.9998413265103733
+    },
+    "ca": {
+     "occurrence_share": 0.9699624166155891,
+     "type_share": 0.9907148308318494
+    },
+    "ce": {
+     "occurrence_share": 0.933649048503133,
+     "type_share": 0.9935878752550277
+    },
+    "ceb": {
+     "occurrence_share": 0.9790797959745823,
+     "type_share": 0.9976702239591162
+    },
+    "ckb": {
+     "occurrence_share": 0.7654359148366525,
+     "type_share": 0.888663967611336
+    },
+    "cs": {
+     "occurrence_share": 0.953038558228158,
+     "type_share": 0.986601902448897
+    },
+    "cy": {
+     "occurrence_share": 0.899141351296768,
+     "type_share": 0.9574468085106383
+    },
+    "da": {
+     "occurrence_share": 0.9846451608897829,
+     "type_share": 0.9947169504612509
+    },
+    "de": {
+     "occurrence_share": 0.9917829760449584,
+     "type_share": 0.9965439519158528
+    },
+    "dv": {
+     "occurrence_share": 0.9207763822325866,
+     "type_share": 0.9893853369538386
+    },
+    "el": {
+     "occurrence_share": 0.8523882896764252,
+     "type_share": 0.9462863855893486
+    },
+    "es": {
+     "occurrence_share": 0.9994869674980992,
+     "type_share": 0.9995721841941506
+    },
+    "et": {
+     "occurrence_share": 0.9358575326141495,
+     "type_share": 0.9811935039068485
+    },
+    "eu": {
+     "occurrence_share": 0.9094090882575978,
+     "type_share": 0.9734871985771602
+    },
+    "fa": {
+     "occurrence_share": 0.9969370829597671,
+     "type_share": 0.9981693363844394
+    },
+    "fi": {
+     "occurrence_share": 0.9095685257660758,
+     "type_share": 0.9772359695940482
+    },
+    "fr": {
+     "occurrence_share": 0.9969433111846173,
+     "type_share": 0.9985401459854014
+    },
+    "fy": {
+     "occurrence_share": 0.9612461753610188,
+     "type_share": 0.9932706580900544
+    },
+    "ga": {
+     "occurrence_share": 0.9471767617778903,
+     "type_share": 0.9773317711782386
+    },
+    "gd": {
+     "occurrence_share": 0.9574778039343952,
+     "type_share": 0.9878256246677299
+    },
+    "gl": {
+     "occurrence_share": 0.9727439997113775,
+     "type_share": 0.9945888818431621
+    },
+    "gom": {
+     "occurrence_share": 1.0,
+     "type_share": 1.0
+    },
+    "gu": {
+     "occurrence_share": 0.7338946426044376,
+     "type_share": 0.9517911975435005
+    },
+    "he": {
+     "occurrence_share": 0.9423655968188148,
+     "type_share": 0.9755362915074934
+    },
+    "hi": {
+     "occurrence_share": 0.9980417367389068,
+     "type_share": 0.9994258059224018
+    },
+    "hr": {
+     "occurrence_share": 0.9987662215111252,
+     "type_share": 0.9992773406134575
+    },
+    "ht": {
+     "occurrence_share": 0.9428421224942077,
+     "type_share": 0.9897036499240974
+    },
+    "hu": {
+     "occurrence_share": 0.8926586923370187,
+     "type_share": 0.9691615406844735
+    },
+    "hy": {
+     "occurrence_share": 0.43840474646982824,
+     "type_share": 0.8809466506217408
+    },
+    "id": {
+     "occurrence_share": 0.9999722719871589,
+     "type_share": 0.9997943740746833
+    },
+    "ilo": {
+     "occurrence_share": 0.9779988028277512,
+     "type_share": 0.9993609815323663
+    },
+    "is": {
+     "occurrence_share": 0.9001978064198539,
+     "type_share": 0.9708131340896596
+    },
+    "it": {
+     "occurrence_share": 0.9937378082740495,
+     "type_share": 0.9976489997937719
+    },
+    "ja": {
+     "occurrence_share": 0.883412323406735,
+     "type_share": 0.9478987309482814
+    },
+    "jv": {
+     "occurrence_share": 0.9744692365636222,
+     "type_share": 0.9960738123282293
+    },
+    "ka": {
+     "occurrence_share": 0.5204047457986816,
+     "type_share": 0.8988366211431462
+    },
+    "kk": {
+     "occurrence_share": 0.8813780677801969,
+     "type_share": 0.9722521874625435
+    },
+    "km": {
+     "occurrence_share": 0.711288224268342,
+     "type_share": 0.9566112430720507
+    },
+    "kn": {
+     "occurrence_share": 0.8618416732263299,
+     "type_share": 0.9563849408701313
+    },
+    "ko": {
+     "occurrence_share": 0.7192690154757985,
+     "type_share": 0.9085806413088912
+    },
+    "ky": {
+     "occurrence_share": 0.9117104812485993,
+     "type_share": 0.9748995322485012
+    },
+    "li": {
+     "occurrence_share": 0.9933605858182954,
+     "type_share": 0.9996219996219996
+    },
+    "lo": {
+     "occurrence_share": 0.3968809498869329,
+     "type_share": 0.8854368932038835
+    },
+    "lt": {
+     "occurrence_share": 0.900223003911337,
+     "type_share": 0.9735125518877249
+    },
+    "lv": {
+     "occurrence_share": 0.8506198356607825,
+     "type_share": 0.9637059038938846
+    },
+    "mai": {
+     "occurrence_share": 0.9958386011358638,
+     "type_share": 0.9989365473236441
+    },
+    "mg": {
+     "occurrence_share": 0.9059356563682583,
+     "type_share": 0.988568932250901
+    },
+    "min": {
+     "occurrence_share": 0.9979960995945824,
+     "type_share": 0.9996957527078009
+    },
+    "mk": {
+     "occurrence_share": 0.9652840598810546,
+     "type_share": 0.9916304168272673
+    },
+    "ml": {
+     "occurrence_share": 0.761715764668025,
+     "type_share": 0.9595034774187868
+    },
+    "mn": {
+     "occurrence_share": 0.8118051854726549,
+     "type_share": 0.9342038324571816
+    },
+    "mr": {
+     "occurrence_share": 0.9993065533156825,
+     "type_share": 0.9990934844192635
+    },
+    "ms": {
+     "occurrence_share": 0.9957492890536269,
+     "type_share": 0.9985307866969414
+    },
+    "mt": {
+     "occurrence_share": 0.8772472022439175,
+     "type_share": 0.9724503628099832
+    },
+    "my": {
+     "occurrence_share": 0.6821650583712799,
+     "type_share": 0.944021682476806
+    },
+    "ne": {
+     "occurrence_share": 0.995849539056397,
+     "type_share": 0.9981920449979912
+    },
+    "nl": {
+     "occurrence_share": 0.9962472251557145,
+     "type_share": 0.9982490349795058
+    },
+    "no": {
+     "occurrence_share": 0.9885880595311433,
+     "type_share": 0.996871197636016
+    },
+    "or": {
+     "occurrence_share": 0.5832148328112652,
+     "type_share": 0.9432358939496941
+    },
+    "pa": {
+     "occurrence_share": 0.696522803849848,
+     "type_share": 0.9603782505910166
+    },
+    "pl": {
+     "occurrence_share": 0.8989880451615323,
+     "type_share": 0.9692044125020892
+    },
+    "pt": {
+     "occurrence_share": 0.9866662833342916,
+     "type_share": 0.9956229358163224
+    },
+    "qu": {
+     "occurrence_share": 0.9874520692846754,
+     "type_share": 0.9996946378404789
+    },
+    "rm": {
+     "occurrence_share": 0.9843885101074827,
+     "type_share": 0.9986280487804878
+    },
+    "ro": {
+     "occurrence_share": 0.9556341064586198,
+     "type_share": 0.9888022561380225
+    },
+    "ru": {
+     "occurrence_share": 0.9997364715402574,
+     "type_share": 0.9997253376058595
+    },
+    "scn": {
+     "occurrence_share": 1.0,
+     "type_share": 1.0
+    },
+    "sd": {
+     "occurrence_share": 0.7467637712787485,
+     "type_share": 0.9522310891311678
+    },
+    "si": {
+     "occurrence_share": 0.7045931043490381,
+     "type_share": 0.952331336285491
+    },
+    "sk": {
+     "occurrence_share": 0.9588271594693157,
+     "type_share": 0.9885438075664155
+    },
+    "sl": {
+     "occurrence_share": 0.9758179849575302,
+     "type_share": 0.9912788392927931
+    },
+    "so": {
+     "occurrence_share": 0.8574847103302569,
+     "type_share": 0.9494564043487652
+    },
+    "sr": {
+     "occurrence_share": 0.9759480143356606,
+     "type_share": 0.9930873466398096
+    },
+    "su": {
+     "occurrence_share": 0.9650411183909016,
+     "type_share": 0.9979341626622356
+    },
+    "sv": {
+     "occurrence_share": 0.9734191544929649,
+     "type_share": 0.9913475470916995
+    },
+    "sw": {
+     "occurrence_share": 0.8660871423543018,
+     "type_share": 0.9590604026845637
+    },
+    "ta": {
+     "occurrence_share": 0.8973873023883446,
+     "type_share": 0.9741244334569428
+    },
+    "te": {
+     "occurrence_share": 0.8147440501959419,
+     "type_share": 0.965162816081499
+    },
+    "tg": {
+     "occurrence_share": 0.9044685053979242,
+     "type_share": 0.9691532714512112
+    },
+    "th": {
+     "occurrence_share": 0.8207625313726732,
+     "type_share": 0.9481757259865972
+    },
+    "tl": {
+     "occurrence_share": 0.9886929950752366,
+     "type_share": 0.9956973154990179
+    },
+    "tr": {
+     "occurrence_share": 0.9576095221583486,
+     "type_share": 0.9859540477472626
+    },
+    "tt": {
+     "occurrence_share": 0.9430955501449404,
+     "type_share": 0.9852379595326304
+    },
+    "ug": {
+     "occurrence_share": 0.753584078259403,
+     "type_share": 0.9577854671280277
+    },
+    "uk": {
+     "occurrence_share": 0.9417307697650062,
+     "type_share": 0.9834947778559446
+    },
+    "ur": {
+     "occurrence_share": 0.9235870683747519,
+     "type_share": 0.9728205128205129
+    },
+    "uz": {
+     "occurrence_share": 0.9157771994636166,
+     "type_share": 0.9725563574801747
+    },
+    "vi": {
+     "occurrence_share": 0.5904221254675218,
+     "type_share": 0.9436636214570157
+    },
+    "war": {
+     "occurrence_share": 0.9999656167265248,
+     "type_share": 0.9999218200297084
+    },
+    "wuu": {
+     "occurrence_share": 0.9999393769465683,
+     "type_share": 0.9994075829383886
+    },
+    "yi": {
+     "occurrence_share": 0.8949490008824798,
+     "type_share": 0.9740329997295104
+    },
+    "yo": {
+     "occurrence_share": 0.8879720754084809,
+     "type_share": 0.9921385657676083
+    },
+    "zh": {
+     "occurrence_share": 0.993630907235222,
+     "type_share": 0.9939889025893958
+    },
+    "en": {
+     "occurrence_share": 0.9999834025146699,
+     "type_share": 0.999957707760626
+    }
+   }
+  }
+ }
+}

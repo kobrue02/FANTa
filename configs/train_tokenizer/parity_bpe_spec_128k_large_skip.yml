@@ -1,0 +1,6 @@
+data_spec: configs/data/mix_mid_parity.yml
+data_role: tokenizer_train_text
+vocab_size: 128000
+data_dev_role: tokenizer_train_anchor
+use_wandb: true
+skip_exhausted_languages: true

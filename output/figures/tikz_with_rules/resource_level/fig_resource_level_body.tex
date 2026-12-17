@@ -1,0 +1,35 @@
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={Linguistic resource level (Joshi et al. 2020)},
+    ylabel={Mean token parity vs English},
+    xtick={0,1,2,3,4,5},
+    xticklabels={{0: Left-Behinds}, {1: Scraping-Bys}, {2: Hopefuls}, {3: Rising Stars}, {4: Underdogs}, {5: Winners}},
+]
+\addplot+[solid, color=openaiCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_with_rules/resource_level/resourcelevel_family_OpenAI_tiktoken.dat};
+\addlegendentry{OpenAI/tiktoken}
+\addplot+[solid, color=chinaCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_with_rules/resource_level/resourcelevel_family_Chinese_labs.dat};
+\addlegendentry{Chinese labs}
+\addplot+[solid, color=metaCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_with_rules/resource_level/resourcelevel_family_Meta_Llama.dat};
+\addlegendentry{Meta/Llama}
+\addplot+[solid, color=encCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_with_rules/resource_level/resourcelevel_family_Encoder-only.dat};
+\addlegendentry{Encoder-only}
+\addplot+[solid, color=anthropicCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_with_rules/resource_level/resourcelevel_family_Anthropic.dat};
+\addlegendentry{Anthropic}
+\addplot+[solid, color=otherCol, line width=0.8pt, mark=none] table [x=level, y=mean] {figures/tikz_with_rules/resource_level/resourcelevel_family_Other.dat};
+\addlegendentry{Other}
+\addplot+[hs ref, densely dotted] table [x=level, y=parity] {figures/tikz_with_rules/resource_level/resourcelevel_2.dat};
+\addlegendentry{Character splitter}
+\addplot+[hs ref, dashed] table [x=level, y=parity] {figures/tikz_with_rules/resource_level/resourcelevel_5.dat};
+\addlegendentry{Word splitter}
+\addplot+[hs parity, dashed] table [x=level, y=parity] {figures/tikz_with_rules/resource_level/resourcelevel_10.dat};
+\addlegendentry{Parity-BPE-ext}
+\addplot+[hs bpe] table [x=level, y=parity] {figures/tikz_with_rules/resource_level/resourcelevel_11.dat};
+\addlegendentry{BPE}
+\addplot+[hs superbpe] table [x=level, y=parity] {figures/tikz_with_rules/resource_level/resourcelevel_14.dat};
+\addlegendentry{SuperBPE}
+\addplot+[hs parity] table [x=level, y=parity] {figures/tikz_with_rules/resource_level/resourcelevel_27.dat};
+\addlegendentry{Parity-BPE}
+\addplot+[hs ours] table [x=level, y=parity] {figures/tikz_with_rules/resource_level/resourcelevel_0.dat};
+\addlegendentry{FANTa}
+\end{axis}
+\end{tikzpicture}
