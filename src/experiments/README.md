@@ -17,7 +17,7 @@ python -m experiments status --manifest configs/experiments/aligned_v3.yml
 python -m experiments decide --manifest configs/experiments/aligned_v3.yml --gate G1 [--apply]
 ```
 
-If the config changed after a run started, add `--accept-manifest-change`.
+`run_all.sh` always accepts config changes made after a run started. With `python -m experiments`, add `--accept-manifest-change`.
 
 ## Stages
 

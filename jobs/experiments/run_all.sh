@@ -11,7 +11,7 @@ if [ -f .venv/bin/activate ] && command -v uv >/dev/null 2>&1; then uv sync --fr
 
 MANIFEST=configs/experiments/aligned_v1.yml
 STAGES=(0a_sweep G0a_i 0a_grid G0a 0b G0b 1 G1 2)
-SELECT=""; FROM=""; DRY=0; PASS=()
+SELECT=""; FROM=""; DRY=0; PASS=(--accept-manifest-change)
 while [ $# -gt 0 ]; do
     case "$1" in
         --manifest) MANIFEST=$2; shift 2 ;;
@@ -27,7 +27,7 @@ while [ $# -gt 0 ]; do
 done
 
 if [ "$DRY" = 1 ]; then
-    ARGS=(--manifest "$MANIFEST" --dry-run)
+    ARGS=(--manifest "$MANIFEST" --dry-run "${PASS[@]}")
     [ -n "$SELECT" ] && ARGS+=(--stage "$SELECT")
     [ -n "$FROM" ] && ARGS+=(--from "$FROM")
     exec python -m experiments run "${ARGS[@]}"
