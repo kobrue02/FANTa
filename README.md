@@ -1,6 +1,6 @@
 # FANTa: Fair Adaptive Neural Tokenization
 
-Code for the master's thesis *Fairness-Aware Byte-Level Tokenization*. FANTa is a tokenizer that learns where to split text. Its goal is a similar token count for every language. The thesis text is in a separate repository.
+Code for the master's thesis *Fairness-Aware Byte-Level Tokenization*. FANTa is a neural tokenizer that learns where to split text with the goal of compressing every language equally.
 
 ## Folders
 
