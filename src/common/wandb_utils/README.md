@@ -13,7 +13,7 @@ Weights & Biases logging.
 
 `<exp>.<stage>.<kind>[.<settings>][.s<seed>][.slurm<jobid>]`
 
-Example: `v1.1.dec.tkfanta-lm3-af0.5.s0` is a model trained on a FANTA tokenizer with seed 0.
+Example: `v1.1.dec.tkfanta-lm3-af0.5.s0` is a model trained on a FANTa tokenizer with seed 0.
 
 The setting codes are listed in `FACTOR_CODES` in `naming.py`.
 

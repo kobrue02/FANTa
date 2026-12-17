@@ -1,13 +1,13 @@
 # systems/tokenization
 
-FANTA and the tokenizers it is compared with.
+FANTa and the tokenizers it is compared with.
 
 | Folder | Tokenizer |
 |---|---|
-| `fanta/` | FANTA, which learns where to cut bytes |
-| `manta/` | MANTA, the model FANTA builds on |
+| `fanta/` | FANTa, which learns where to cut bytes |
+| `manta/` | MANTA, the model FANTa builds on |
 | `bpe/`, `superbpe/`, `parity_bpe/` | BPE baselines |
-| `vocab_alloc/`, `fair_vocab/` | build FANTA's vocabulary |
+| `vocab_alloc/`, `fair_vocab/` | build FANTa's vocabulary |
 | `blt/`, `hf_frontier/`, `claude_tokenizer/` | outside tokenizers, evaluation only |
 | `common/` | shared code |
 

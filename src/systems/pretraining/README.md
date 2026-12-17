@@ -9,7 +9,7 @@ Trains language models on tokenized text.
 | Path | Contents |
 |---|---|
 | `cli.py`, `train.py` | training for BPE and other fixed vocabularies |
-| `oov/` | training and evaluation for FANTA, which can spell unknown words byte by byte |
+| `oov/` | training and evaluation for FANTa, which can spell unknown words byte by byte |
 | `model.py`, `model_configs.py` | model and sizes (`xl` is the 2.6B model) |
 | `tokenizer_adapter.py` | one interface for all tokenizers |
 | `lm_eval_adapter.py`, `lm_eval_tasks/` | evaluation tasks |
